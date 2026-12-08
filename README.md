@@ -4,35 +4,59 @@ An open-source, lightweight catalog of official LEGO parts, sets, colors, and in
 
 Built from the freely available [Rebrickable](https://rebrickable.com) CSV downloads. Includes part numbers, names/descriptions, categories, and pre-computed thumbnail image URLs (hotlinked from Rebrickable's CDN — images are not hosted in this repo).
 
-**This project is unofficial and not affiliated with, endorsed by, or sponsored by The LEGO Group.** LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this project.
+**Unofficial project.** LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site. This project is not affiliated with The LEGO Group.
 
 ## Attribution
 
-All catalog data is provided by Rebrickable and is free for any use (including commercial) with attribution:
+All catalog data is provided by [Rebrickable](https://rebrickable.com) and is used under their terms, with attribution:
 
-> Data from [Rebrickable](https://rebrickable.com). Used with permission under their terms. Please credit Rebrickable when redistributing or using this data.
+> Data from [Rebrickable](https://rebrickable.com). Used under their terms. Please credit Rebrickable when redistributing or using this data.
 
 ## What's included
 
 - Python script to download the latest CSVs and build a local SQLite database (`scripts/build_db.py`)
 - Useful views for querying parts with images, set inventories, etc.
-- GitHub Action that periodically rebuilds and publishes a fresh SQLite database as a release asset
-- Basic searchable web viewer in `docs/` (sample data for now; full JSON export planned)
+- GitHub Action that periodically rebuilds the catalog and publishes `catalog.db` and `parts.json` as release assets
+- Searchable static web viewer in `docs/` (no site build step)
+- Compact `docs/parts.json` export: one row per part, with category, up to 8 colors, and a Rebrickable image URL when the inventory data has one
 - Example queries
 
-The SQLite database is not committed to the repo (it can be large). Download the latest release asset or run the build script yourself.
+The SQLite database is not committed to the repo (it can be large). Download the latest release asset or run the build script yourself. `docs/parts.json` is committed so GitHub Pages can serve it.
 
-## Web Viewer
+## Web viewer
 
-A simple searchable demo lives in `docs/index.html`. To publish it:
+The viewer is plain HTML and JavaScript in `docs/index.html`. It fetches `docs/parts.json` and searches in the browser by part number, name, and category, with an optional color filter. Thumbnails are lazy-loaded from Rebrickable. If a photo is missing, the card keeps a placeholder.
 
-1. Go to the repo Settings → Pages
-2. Source: Deploy from a branch → `main` / `/docs`
-3. Save
+GitHub Pages should serve this repo from the `main` branch, folder `/docs`:
 
-Once live it will be at: https://matthewemerykeck24601.github.io/open-lego-catalog/
+https://matthewemerykeck24601.github.io/open-lego-catalog/
 
-(Currently uses sample parts; next step is exporting a full parts JSON from the build script.)
+`docs/.nojekyll` is present so Pages serves the folder as static files. The page does not need a build.
+
+`scripts/build_db.py` writes both `catalog.db` and `docs/parts.json`. The JSON uses short array rows (see `meta.parts_columns` in the file) and stores image paths relative to `meta.image_prefix` when every URL shares that prefix. Each part keeps at most 8 colors (`meta.colors_per_part_cap`); `color_count` is the full number before that cap. `meta.sample` is `false` for a full export.
+
+The `docs/parts.json` in this repo is a **full export, not a sample**: 65,058 parts, 8.5 MB (about 57,769 of them include a Rebrickable image URL). Re-running the script replaces it and prints the new size.
+
+Regenerate from the latest Rebrickable downloads:
+
+```bash
+pip install -r requirements.txt
+python scripts/build_db.py
+```
+
+That refreshes `catalog.db` and overwrites `docs/parts.json`. Commit `docs/parts.json` to update the site. The script prints the part count and the file size.
+
+A smaller preview, clearly marked `meta.sample: true` inside the file, uses the same export path:
+
+```bash
+python scripts/build_db.py --sample 400
+```
+
+To open the viewer locally, serve the folder (a `file://` page cannot fetch the JSON):
+
+```bash
+python -m http.server --directory docs 8000
+```
 
 ## Quick start
 
@@ -40,7 +64,7 @@ Once live it will be at: https://matthewemerykeck24601.github.io/open-lego-catal
 # Requires Python 3.9+ and requests
 pip install -r requirements.txt
 python scripts/build_db.py
-# Produces catalog.db in the current directory
+# Produces catalog.db and docs/parts.json
 ```
 
 Then query with any SQLite client:
