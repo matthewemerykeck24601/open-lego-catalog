@@ -1,0 +1,5 @@
+catalog.db
+__pycache__/
+*.pyc
+.venv/
+docs/parts.json.tmp
