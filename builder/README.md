@@ -1,8 +1,10 @@
-# Imagination to LEGO builder
+# ImagiDraft builder
+
+Imagine it. Draft it. Build it.
 
 Type an idea, or try the bundled example, and get a small brick model: a 3D view, a parts list, a BrickLink wanted list, and an LDraw file.
 
-This is unofficial and not made, endorsed, or sponsored by the LEGO Group. LEGO® is a trademark of the LEGO Group. Part numbers, names, colors, and element ids in `data/catalog.json` come from [Rebrickable](https://rebrickable.com) (free to use with attribution).
+LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site. ImagiDraft is an independent, unofficial project. Part numbers, names, colors, and element ids in `data/catalog.json` come from [Rebrickable](https://rebrickable.com) (free to use with attribution).
 
 The page is static. It can run from a local web server or from GitHub Pages. API keys, the daily counter, the Pro test switch, and a waitlist email stay in the browser (`localStorage`). Nothing in this folder is a payment backend.
 
@@ -11,7 +13,7 @@ The page is static. It can run from a local web server or from GitHub Pages. API
 The first screen is for a child.
 
 - One question: “What do you want to build?”
-- One big button: “Build my set”
+- One big button: “Build my brick model”
 - Idea chips (rocket, dragon, house, race car, castle, dinosaur) that build immediately
 - “Try an example” which needs no key and always finishes
 - Progress in three words: Imagine, Shape, Build
@@ -122,7 +124,7 @@ Colors are the nearest catalog color in the active palette (CIE76 in Lab). The b
 - A set number does not reproduce the official model.
 - Image-to-3D quality depends on fal and on the picture. Trellis is wired (`fal-ai/trellis`) but not something this repo can call without your key.
 - Supports can appear under overhangs from a scanned mesh.
-- BrickLink part ids for these basic parts match the Rebrickable design ids. That is not true for every LEGO part.
+- BrickLink part ids for these basic parts match the Rebrickable design ids. That is not true for every LEGO® part.
 - The catalog file is a subset, not the full database from `scripts/build_db.py`.
 
 ## Monetization
@@ -198,7 +200,7 @@ Every shop link is built by `withAffiliate()` / `shopLinks()` in `plans.js`. Pla
 | On the page | Function | Destination |
 | --- | --- | --- |
 | Buy these parts → Upload the shopping list on BrickLink | `shopLinks().bricklinkWanted` | BrickLink wanted-list upload |
-| Buy these parts → Look up pieces on LEGO Pick a Brick | `shopLinks().legoPickABrick` | LEGO Pick a Brick |
+| Buy these parts → Look up pieces on LEGO® Pick a Brick | `shopLinks().legoPickABrick` | LEGO® Pick a Brick |
 | Buy these parts → Open BrickLink | `shopLinks().bricklinkHome` | BrickLink home |
 | Piece-number links in the table (when ids are visible) | `shopLinks().part(partNum)` | BrickLink catalog item |
 

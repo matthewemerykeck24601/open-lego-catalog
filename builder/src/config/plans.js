@@ -287,7 +287,7 @@ export function saveBuildLocal(entry) {
   list.unshift({
     id: `${Date.now()}`,
     savedAt: new Date().toISOString(),
-    title: entry.title || "My set",
+    title: entry.title || "My brick model",
     pieces: entry.pieces || 0,
     source: entry.source || "",
   });

@@ -26,11 +26,11 @@ export function writeLdraw(parts, catalog, meta) {
     `0 FILE ${meta.filename}`,
     `0 ${meta.title}`,
     `0 Name: ${meta.filename}`,
-    "0 Author: Imagination to LEGO Builder",
+    "0 Author: ImagiDraft",
     "0 !LDRAW_ORG Unofficial_Model",
     "0 !LICENSE Redistributable",
     "0 BFC CERTIFY CCW",
-    "0 COMMENT Unofficial build. Not affiliated with the LEGO Group.",
+    "0 COMMENT LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this file. ImagiDraft is an independent, unofficial project.",
     "0 COMMENT Colors and part numbers checked against a Rebrickable subset.",
   ];
   if (meta.referenceSet) lines.push(`0 COMMENT Recreation reference: set ${meta.referenceSet}`);

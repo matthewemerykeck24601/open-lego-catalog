@@ -1,10 +1,12 @@
-# Open LEGO Catalog
+# ImagiDraft
 
-An open-source, lightweight catalog of official LEGO parts, sets, colors, and inventories.
+Imagine it. Draft it. Build it.
+
+An open-source, lightweight catalog of parts, colors, and set inventories compatible with LEGO® bricks.
 
 Built from the freely available [Rebrickable](https://rebrickable.com) CSV downloads. Includes part numbers, names/descriptions, categories, and pre-computed thumbnail image URLs (hotlinked from Rebrickable's CDN — images are not hosted in this repo).
 
-**Unofficial project.** LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site. This project is not affiliated with The LEGO Group.
+LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site. ImagiDraft is an independent, unofficial project.
 
 ## Attribution
 

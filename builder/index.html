@@ -3,16 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Make a LEGO set</title>
+  <title>Make a brick model | ImagiDraft</title>
+  <meta name="description" content="Tell me a toy. I'll turn it into bricks you can build. Imagine it. Draft it. Build it.">
+  <meta name="application-name" content="ImagiDraft">
+  <meta property="og:title" content="Make a brick model | ImagiDraft">
+  <meta property="og:description" content="Tell me a toy. I'll turn it into bricks you can build. Imagine it. Draft it. Build it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matthewemerykeck24601.github.io/open-lego-catalog/builder/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='10' y='3' fill='%23c91a09' stroke='%231c140c' stroke-width='1'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/builder.css">
 </head>
 <body>
   <a class="skip" href="#idea">Skip to the builder</a>
   <header>
-    <p class="eyebrow">Unofficial toy builder</p>
-    <h1>Make a LEGO set</h1>
+    <p class="eyebrow">ImagiDraft</p>
+    <h1>Make a brick model</h1>
     <p class="lede">Tell me a toy. I'll turn it into bricks you can build.</p>
+    <p class="lede">Imagine it. Draft it. Build it.</p>
     <div class="brick-row" aria-hidden="true"><span></span><span></span><span></span></div>
   </header>
 
@@ -21,7 +28,7 @@
       <label for="idea">What do you want to build?</label>
       <input id="idea" name="idea" type="text" maxlength="400" autocomplete="off" placeholder="a red rocket" required>
       <div class="chips" id="chips" role="group" aria-label="Example ideas"></div>
-      <button class="primary" type="submit" id="build-btn">Build my set</button>
+      <button class="primary" type="submit" id="build-btn">Build my brick model</button>
       <button class="secondary" type="button" id="example-btn">Try an example</button>
     </form>
 
@@ -37,7 +44,7 @@
     </section>
 
     <section id="result" hidden aria-labelledby="ready-title">
-      <h2 id="ready-title">Your set is ready</h2>
+      <h2 id="ready-title">Your brick model is ready</h2>
       <p id="piece-count"></p>
       <p id="support-note" hidden></p>
       <div class="result-grid">
@@ -73,14 +80,14 @@
 
       <details id="piece-details">
         <summary>Piece numbers <span class="pro-badge" id="id-badge" hidden>Pro</span></summary>
-        <p class="help">Part number, color, quantity, and LEGO element id when the catalog has one. The downloaded parts list always includes these, even before Collector tools.</p>
+        <p class="help">Part number, color, quantity, and official LEGO® element id when the catalog has one. The downloaded parts list always includes these, even before Collector tools.</p>
         <div id="piece-table"></div>
         <p class="help">Collector file names: parts-list.csv, bricklink-wanted.xml, and an LDraw .ldr file.</p>
       </details>
 
       <div id="upsell" class="upsell" hidden>
         <p><strong>Want more builds or Collector tools?</strong></p>
-        <p>You already have your set. A grown-up can look at extras. You can keep building either way.</p>
+        <p>You already have your brick model. A grown-up can look at extras. You can keep building either way.</p>
         <div class="turn">
           <button type="button" id="upsell-more">See options</button>
           <button type="button" id="upsell-no">No thanks</button>
@@ -198,8 +205,8 @@
   </main>
 
   <footer>
-    <p><strong>Unofficial.</strong> LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this. Part and color data is from <a href="https://rebrickable.com">Rebrickable</a>. Brick packing follows the pattern published by <a href="https://github.com/hamnaanaa/brickify">hamnaanaa/brickify</a> (MIT); this page is a separate JavaScript build.</p>
-    <p><a href="../index.html">Back to the catalog</a></p>
+    <p>LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site. ImagiDraft is an independent, unofficial project. Part and color data is from <a href="https://rebrickable.com">Rebrickable</a>. Brick packing follows the pattern published by <a href="https://github.com/hamnaanaa/brickify">hamnaanaa/brickify</a> (MIT); this page is a separate JavaScript build.</p>
+    <p><a href="../index.html">Back to the ImagiDraft catalog</a></p>
   </footer>
 
   <dialog id="upgrade" aria-labelledby="upgrade-title">

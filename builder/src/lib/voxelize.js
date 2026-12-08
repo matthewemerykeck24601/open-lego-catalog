@@ -1,5 +1,5 @@
 /**
- * Solid voxelization at LEGO scale.
+ * Solid voxelization at brick scale.
  * One cell is 1 stud in X/Z and 1 plate in Y (8 mm by 3.2 mm).
  * Closed meshes are filled with an even-odd slice test. Each color
  * group is filled on its own so neighboring pieces keep their colors.

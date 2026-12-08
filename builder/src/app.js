@@ -236,7 +236,7 @@ function busy(on) {
   running = on;
   $("build-btn").disabled = on;
   $("example-btn").disabled = on;
-  $("build-btn").textContent = on ? "Building…" : "Build my set";
+  $("build-btn").textContent = on ? "Building…" : "Build my brick model";
 }
 
 async function startSample() {
@@ -507,7 +507,7 @@ function showResult(result, source, title) {
   renderTable();
   maybeUpsell();
   $("save-note").textContent = "";
-  say("Your set is ready.");
+  say("Your brick model is ready.");
   $("result").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
@@ -517,7 +517,7 @@ function renderBuy() {
   box.replaceChildren();
   const links = [
     [shops.bricklinkWanted, "Upload the shopping list on BrickLink"],
-    [shops.legoPickABrick, "Look up pieces on LEGO Pick a Brick"],
+    [shops.legoPickABrick, "Look up pieces on LEGO® Pick a Brick"],
     [shops.bricklinkHome, "Open BrickLink"],
   ];
   for (const [href, text] of links) {
