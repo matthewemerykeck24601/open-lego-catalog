@@ -32,7 +32,11 @@ A simple searchable demo lives in `docs/index.html`. To publish it:
 
 Once live it will be at: https://matthewemerykeck24601.github.io/open-lego-catalog/
 
-(Currently uses sample parts; next step is exporting a full parts JSON from the build script.)
+The imagination builder is a separate static app in `builder/`. GitHub Actions (`.github/workflows/pages.yml`) publishes the catalog at `/` and the builder at `/builder/`. In the repo Settings → Pages, set the source to **GitHub Actions** (not “Deploy from a branch”).
+
+Builder: https://matthewemerykeck24601.github.io/open-lego-catalog/builder/
+
+(The catalog viewer currently uses sample parts; next step is exporting a full parts JSON from the build script. The builder ships its own small validated subset.)
 
 ## Quick start
 
