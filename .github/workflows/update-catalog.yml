@@ -1,0 +1,42 @@
+name: Update LEGO Catalog
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'  # Weekly on Monday at 06:00 UTC
+  workflow_dispatch:     # Allow manual runs
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build database
+        run: python scripts/build_db.py
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: catalog-${{ github.run_number }}
+          name: Catalog ${{ github.run_number }} (${{ github.event.repository.updated_at }})
+          body: |
+            Fresh SQLite catalog built from the latest Rebrickable CSVs.
+            Download `catalog.db` and query locally.
+
+            Attribution: Data from Rebrickable (https://rebrickable.com).
+          files: catalog.db
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
