@@ -17,9 +17,22 @@ All catalog data is provided by Rebrickable and is free for any use (including c
 - Python script to download the latest CSVs and build a local SQLite database (`scripts/build_db.py`)
 - Useful views for querying parts with images, set inventories, etc.
 - GitHub Action that periodically rebuilds and publishes a fresh SQLite database as a release asset
+- Basic searchable web viewer in `docs/` (sample data for now; full JSON export planned)
 - Example queries
 
 The SQLite database is not committed to the repo (it can be large). Download the latest release asset or run the build script yourself.
+
+## Web Viewer
+
+A simple searchable demo lives in `docs/index.html`. To publish it:
+
+1. Go to the repo Settings → Pages
+2. Source: Deploy from a branch → `main` / `/docs`
+3. Save
+
+Once live it will be at: https://matthewemerykeck24601.github.io/open-lego-catalog/
+
+(Currently uses sample parts; next step is exporting a full parts JSON from the build script.)
 
 ## Quick start
 
