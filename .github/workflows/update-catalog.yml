@@ -22,7 +22,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Build database
+      - name: Build database and parts export
         run: python scripts/build_db.py
 
       - name: Create Release
@@ -31,11 +31,17 @@ jobs:
           tag_name: catalog-${{ github.run_number }}
           name: Catalog ${{ github.run_number }} (${{ github.event.repository.updated_at }})
           body: |
-            Fresh SQLite catalog built from the latest Rebrickable CSVs.
-            Download `catalog.db` and query locally.
+            Fresh catalog built from the latest Rebrickable CSVs.
+            Download `catalog.db` to query locally, or `parts.json` for the static viewer shape.
+
+            The copy of `docs/parts.json` on `main` is what GitHub Pages serves.
+            Commit a regenerated `docs/parts.json` to refresh the site.
 
             Attribution: Data from Rebrickable (https://rebrickable.com).
-          files: catalog.db
+            Unofficial project. LEGO is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this project.
+          files: |
+            catalog.db
+            docs/parts.json
           draft: false
           prerelease: false
         env:

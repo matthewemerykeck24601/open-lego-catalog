@@ -4,73 +4,512 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Open LEGO Catalog</title>
+  <meta name="description" content="Unofficial searchable catalog of LEGO parts, built from Rebrickable data.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffcf00'/%3E%3Crect x='7' y='12' width='18' height='12' rx='1' fill='%23fff'/%3E%3Crect x='10' y='8' width='5' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='17' y='8' width='5' height='5' rx='2.5' fill='%23fff'/%3E%3C/svg%3E">
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
-    header { background: #ffcf00; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
-    h1 { margin: 0; color: #333; }
-    .search { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 4px; margin: 10px 0 20px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
-    .card { background: white; border-radius: 8px; padding: 12px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-    .card img { width: 100%; height: 140px; object-fit: contain; background: #eee; border-radius: 4px; }
-    .card h3 { margin: 8px 0 4px; font-size: 14px; }
-    .card p { margin: 2px 0; font-size: 12px; color: #555; }
-    .disclaimer { font-size: 12px; color: #666; margin-top: 40px; }
+    :root {
+      color-scheme: light;
+      --ink: #1c1c1c;
+      --muted: #4a4a4a;
+      --line: #e4e0d4;
+      --bg: #f6f4ee;
+      --card: #fff;
+      --yellow: #ffcf00;
+      --yellow-deep: #f5c400;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.4;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 48px; }
+    header {
+      background: var(--yellow);
+      border-radius: 12px;
+      padding: 18px 18px 14px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.7rem; letter-spacing: -0.02em; }
+    .lede { margin: 0; max-width: 70ch; }
+    .builder-link { margin: 10px 0 0; font-weight: 650; }
+    .disclaimer {
+      margin-top: 12px;
+      background: #fff8d6;
+      border: 1px solid #e0b400;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.95rem;
+    }
+    .disclaimer strong { font-weight: 700; }
+    .disclaimer a, footer a, .card a { color: #084c9e; }
+    .sample-banner {
+      display: none;
+      margin-bottom: 14px;
+      background: #fff;
+      border-left: 4px solid #b45309;
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .sample-banner.visible { display: block; }
+    .controls {
+      display: grid;
+      grid-template-columns: 1.6fr 0.8fr 0.8fr;
+      gap: 10px;
+      margin: 12px 0;
+    }
+    label { display: block; font-size: 0.78rem; font-weight: 650; margin-bottom: 4px; }
+    input, select, button {
+      font: inherit;
+      color: inherit;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cfcaba;
+      border-radius: 8px;
+      background: white;
+    }
+    input:focus, select:focus, button:focus {
+      outline: 2px solid #1c1c1c;
+      outline-offset: 1px;
+    }
+    .status {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      margin: 4px 0 12px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .pager { display: flex; gap: 8px; align-items: center; }
+    button {
+      background: white;
+      border: 1px solid #cfcaba;
+      border-radius: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.45; cursor: default; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+    .thumb {
+      height: 140px;
+      border-radius: 8px;
+      background: #eee center / 72px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Crect x='6' y='16' width='52' height='26' rx='2' fill='%23d0d0d0'/%3E%3Crect x='16' y='8' width='10' height='10' rx='5' fill='%23c4c4c4'/%3E%3Crect x='38' y='8' width='10' height='10' rx='5' fill='%23c4c4c4'/%3E%3C/svg%3E");
+    }
+    .thumb img { width: 100%; height: 140px; object-fit: contain; display: block; }
+    .card h2 { font-size: 0.98rem; margin: 8px 0 2px; word-break: break-word; }
+    .name { margin: 0; font-size: 0.92rem; }
+    .meta { margin: 2px 0 0; color: var(--muted); font-size: 0.82rem; }
+    .swatches { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+    .swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.28);
+    }
+    .card a { margin-top: auto; padding-top: 8px; font-size: 0.8rem; }
+    .empty, .error {
+      background: white;
+      border-radius: 10px;
+      padding: 18px;
+      border: 1px solid var(--line);
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer .disclaimer { background: white; }
+    @media (max-width: 800px) {
+      .controls { grid-template-columns: 1fr; }
+      .status { flex-direction: column; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Open LEGO Catalog</h1>
-    <p>Unofficial searchable viewer. Data from Rebrickable. Not affiliated with The LEGO Group.</p>
-    <p><a href="builder/">Make a set from an idea</a></p>
-    <input type="text" class="search" id="search" placeholder="Search by part number, name, or color..." autofocus>
-  </header>
+<div class="wrap">
+    <header>
+      <h1>Open LEGO Catalog</h1>
+      <p class="lede">Search official parts by number, name, or category. Photos and colors come from the Rebrickable catalog.</p>
+      <p class="builder-link"><a href="builder/">Make a set from an idea</a></p>
+      <div class="disclaimer" role="note">
+        <strong>Unofficial project.</strong>
+        LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site.
+        Data from <a href="https://rebrickable.com">Rebrickable</a> (rebrickable.com) is used under their terms.
+        Please attribute Rebrickable when you use this data.
+      </div>
+    </header>
 
-  <div class="grid" id="results"></div>
+    <div id="sample-banner" class="sample-banner" role="status"></div>
 
-  <div class="disclaimer">
-    <p><strong>Disclaimer:</strong> This is an unofficial project. LEGO® is a trademark of the LEGO Group. Data provided by <a href="https://rebrickable.com">Rebrickable</a> (free with attribution).</p>
-    <p>Full catalog DB and build scripts: <a href="https://github.com/matthewemerykeck24601/open-lego-catalog">GitHub repo</a></p>
+    <form id="filters" role="search">
+      <div class="controls">
+        <div>
+          <label for="search">Search part number, name, or category</label>
+          <input id="search" type="search" placeholder="e.g. 3001, brick 2 x 4, plates" autocomplete="off" autofocus>
+        </div>
+        <div>
+          <label for="category">Category</label>
+          <select id="category"><option value="">All categories</option></select>
+        </div>
+        <div>
+          <label for="color">Color</label>
+          <select id="color"><option value="">All colors</option></select>
+        </div>
+      </div>
+    </form>
+
+    <div class="status">
+      <p id="summary" aria-live="polite">Loading catalog…</p>
+      <div class="pager">
+        <button type="button" id="prev" disabled>Previous</button>
+        <span id="page-label"></span>
+        <button type="button" id="next" disabled>Next</button>
+      </div>
+    </div>
+
+    <div class="grid" id="results"></div>
+    <footer>
+      <div class="disclaimer">
+        <strong>Disclaimer.</strong>
+        This is an unofficial project. LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site.
+        Catalog data is from <a href="https://rebrickable.com">Rebrickable</a>, used under their terms, with attribution to Rebrickable.
+        Images are loaded from Rebrickable’s CDN and are not hosted here.
+        Source and the rebuild script: <a href="https://github.com/matthewemerykeck24601/open-lego-catalog">matthewemerykeck24601/open-lego-catalog</a>.
+      </div>
+    </footer>
   </div>
 
   <script>
-    // Sample data for the demo viewer. Full data comes from catalog.db / future JSON export.
-    const sampleParts = [
-      { part_num: "3001", name: "Brick 2 x 4", color: "Red", color_id: 4, img_url: "https://cdn.rebrickable.com/media/parts/elements/300126.jpg" },
-      { part_num: "3001", name: "Brick 2 x 4", color: "Blue", color_id: 1, img_url: "https://cdn.rebrickable.com/media/parts/elements/300123.jpg" },
-      { part_num: "3001", name: "Brick 2 x 4", color: "White", color_id: 15, img_url: "https://cdn.rebrickable.com/media/parts/elements/300101.jpg" },
-      { part_num: "3020", name: "Plate 2 x 4", color: "Black", color_id: 0, img_url: "https://cdn.rebrickable.com/media/parts/elements/302026.jpg" },
-      { part_num: "3069b", name: "Tile 1 x 2", color: "Yellow", color_id: 14, img_url: "https://cdn.rebrickable.com/media/parts/elements/306914.jpg" },
-      { part_num: "3003", name: "Brick 2 x 2", color: "Green", color_id: 2, img_url: "https://cdn.rebrickable.com/media/parts/elements/300328.jpg" },
-      { part_num: "3710", name: "Plate 1 x 4", color: "Light Bluish Gray", color_id: 71, img_url: "https://cdn.rebrickable.com/media/parts/elements/371071.jpg" },
-      { part_num: "3023", name: "Plate 1 x 2", color: "Tan", color_id: 19, img_url: "https://cdn.rebrickable.com/media/parts/elements/302319.jpg" }
-    ];
+    const PAGE_SIZE = 48;
+    const searchEl = document.getElementById("search");
+    const categoryEl = document.getElementById("category");
+    const colorEl = document.getElementById("color");
+    const resultsEl = document.getElementById("results");
+    const summaryEl = document.getElementById("summary");
+    const pageLabelEl = document.getElementById("page-label");
+    const prevBtn = document.getElementById("prev");
+    const nextBtn = document.getElementById("next");
+    const sampleBanner = document.getElementById("sample-banner");
+    const filtersForm = document.getElementById("filters");
 
-    const resultsEl = document.getElementById('results');
-    const searchEl = document.getElementById('search');
+    const state = {
+      parts: [],
+      filtered: [],
+      page: 0,
+      colors: [],
+      ready: false
+    };
 
-    function render(parts) {
-      resultsEl.innerHTML = parts.map(p => `
-        <div class="card">
-          <img src="${p.img_url}" alt="${p.name}" onerror="this.style.display='none'">
-          <h3>${p.part_num}</h3>
-          <p><strong>${p.name}</strong></p>
-          <p>${p.color}</p>
-        </div>
-      `).join('');
+    filtersForm.addEventListener("submit", (event) => event.preventDefault());
+
+    function esc(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      }[ch]));
     }
 
-    function filter(q) {
-      const query = q.toLowerCase();
-      const filtered = sampleParts.filter(p =>
-        p.part_num.toLowerCase().includes(query) ||
-        p.name.toLowerCase().includes(query) ||
-        p.color.toLowerCase().includes(query)
+    function safeImage(url) {
+      if (!url) return "";
+      try {
+        const parsed = new URL(url);
+        const host = parsed.hostname;
+        if (parsed.protocol !== "https:") return "";
+        if (host !== "cdn.rebrickable.com" && host !== "rebrickable.com") return "";
+        return parsed.href;
+      } catch (_err) {
+        return "";
+      }
+    }
+
+    function fillSelect(select, options, placeholder) {
+      const current = select.value;
+      select.replaceChildren();
+      const first = document.createElement("option");
+      first.value = "";
+      first.textContent = placeholder;
+      select.appendChild(first);
+      for (const option of options) {
+        const node = document.createElement("option");
+        node.value = String(option.value);
+        node.textContent = option.label;
+        select.appendChild(node);
+      }
+      if ([...select.options].some((option) => option.value === current)) {
+        select.value = current;
+      }
+    }
+
+    function prepare(data) {
+      const categories = data.categories || [];
+      const colors = (data.colors || []).map((row) => ({
+        name: row[0] || "",
+        rgb: row[1] || ""
+      }));
+      const prefix = (data.meta && data.meta.image_prefix) || "";
+      const usedCategories = new Set();
+      const usedColors = new Set();
+      const parts = (data.parts || []).map((row) => {
+        const partNum = row[0] || "";
+        const name = row[1] || "";
+        const categoryIndex = row[2];
+        const category = categoryIndex == null ? "" : (categories[categoryIndex] || "");
+        const imgUrl = safeImage(row[3] ? prefix + row[3] : "");
+        const colorIndexes = Array.isArray(row[4]) ? row[4] : [];
+        const colorCount = Number(row[5] || colorIndexes.length);
+        const colorNames = [];
+        for (const index of colorIndexes) {
+          const color = colors[index];
+          if (!color) continue;
+          usedColors.add(index);
+          colorNames.push(color.name);
+        }
+        if (categoryIndex != null) usedCategories.add(categoryIndex);
+        return {
+          partNum,
+          name,
+          category,
+          categoryIndex: categoryIndex == null ? null : categoryIndex,
+          imgUrl,
+          colorIndexes,
+          colorCount,
+          colorNames,
+          hay: [partNum, name, category, colorNames.join(" ")].join(" ").toLowerCase()
+        };
+      });
+
+      parts.sort((a, b) => {
+        const imageOrder = Number(!a.imgUrl) - Number(!b.imgUrl);
+        if (imageOrder) return imageOrder;
+        return a.partNum.localeCompare(b.partNum, undefined, { numeric: true, sensitivity: "base" });
+      });
+
+      fillSelect(
+        categoryEl,
+        [...usedCategories]
+          .map((index) => ({ value: index, label: categories[index] || "Uncategorized" }))
+          .sort((a, b) => a.label.localeCompare(b.label)),
+        "All categories"
       );
-      render(filtered.length ? filtered : sampleParts);
+      fillSelect(
+        colorEl,
+        [...usedColors]
+          .map((index) => ({ value: index, label: colors[index].name || "Color" }))
+          .sort((a, b) => a.label.localeCompare(b.label)),
+        "All colors"
+      );
+
+      state.colors = colors;
+      state.parts = parts;
+      const meta = data.meta || {};
+      if (meta.sample) {
+        sampleBanner.classList.add("visible");
+        sampleBanner.textContent =
+          "Sample data only: this file has " +
+          (meta.part_count ?? parts.length) +
+          " of " +
+          (meta.total_parts_in_source ?? "?") +
+          " parts. It was generated by scripts/build_db.py --sample. " +
+          "Regenerate the full catalog with: python scripts/build_db.py";
+      }
+      return meta;
     }
 
-    searchEl.addEventListener('input', e => filter(e.target.value));
-    render(sampleParts);
+    function score(part, query) {
+      const num = part.partNum.toLowerCase();
+      const name = part.name.toLowerCase();
+      if (num === query) return 0;
+      if (num.startsWith(query)) return 1;
+      if (name.startsWith(query)) return 2;
+      return 3;
+    }
+
+    function applyFilters() {
+      const query = searchEl.value.trim().toLowerCase();
+      const category = categoryEl.value;
+      const color = colorEl.value;
+      let filtered = state.parts;
+      if (query || category !== "" || color !== "") {
+        const colorIndex = color === "" ? null : Number(color);
+        const categoryIndex = category === "" ? null : Number(category);
+        filtered = state.parts.filter((part) => {
+          if (categoryIndex != null && part.categoryIndex !== categoryIndex) return false;
+          if (colorIndex != null && !part.colorIndexes.includes(colorIndex)) return false;
+          if (query && !part.hay.includes(query)) return false;
+          return true;
+        });
+        if (query) {
+          filtered.sort((a, b) => score(a, query) - score(b, query)
+            || a.partNum.localeCompare(b.partNum, undefined, { numeric: true }));
+        }
+      }
+      state.filtered = filtered;
+      state.page = 0;
+      render();
+    }
+
+    function render() {
+      const total = state.filtered.length;
+      const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+      if (state.page >= pages) state.page = pages - 1;
+      if (state.page < 0) state.page = 0;
+      const start = state.page * PAGE_SIZE;
+      const slice = state.filtered.slice(start, start + PAGE_SIZE);
+      resultsEl.replaceChildren();
+
+      if (!state.ready) return;
+
+      if (!total) {
+        const empty = document.createElement("p");
+        empty.className = "empty";
+        empty.textContent = "No parts match that search.";
+        resultsEl.appendChild(empty);
+      } else {
+        const fragment = document.createDocumentFragment();
+        for (const part of slice) {
+          fragment.appendChild(renderCard(part));
+        }
+        resultsEl.appendChild(fragment);
+      }
+
+      const from = total ? start + 1 : 0;
+      const to = Math.min(start + PAGE_SIZE, total);
+      if (!total) {
+        summaryEl.textContent = "No matching parts";
+      } else if (total === 1) {
+        summaryEl.textContent = "Showing 1 part";
+      } else {
+        summaryEl.textContent = "Showing " + from + "–" + to + " of " + total.toLocaleString() + " parts";
+      }
+      pageLabelEl.textContent = total ? "Page " + (state.page + 1) + " of " + pages : "";
+      prevBtn.disabled = state.page <= 0;
+      nextBtn.disabled = state.page >= pages - 1;
+    }
+
+    function renderCard(part) {
+      const card = document.createElement("article");
+      card.className = "card";
+
+      const thumb = document.createElement("div");
+      thumb.className = "thumb";
+      if (part.imgUrl) {
+        const img = document.createElement("img");
+        img.alt = part.name ? part.name + " (" + part.partNum + ")" : part.partNum;
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.src = part.imgUrl;
+        thumb.appendChild(img);
+      }
+      card.appendChild(thumb);
+
+      const heading = document.createElement("h2");
+      heading.textContent = part.partNum;
+      card.appendChild(heading);
+
+      const name = document.createElement("p");
+      name.className = "name";
+      name.textContent = part.name || "Unnamed part";
+      card.appendChild(name);
+
+      const meta = document.createElement("p");
+      meta.className = "meta";
+      const bits = [];
+      if (part.category) bits.push(part.category);
+      if (part.colorCount) {
+        const shown = part.colorNames.length;
+        bits.push(part.colorCount > shown
+          ? shown + " of " + part.colorCount + " colors"
+          : part.colorCount + (part.colorCount === 1 ? " color" : " colors"));
+      }
+      meta.textContent = bits.join(" · ");
+      card.appendChild(meta);
+
+      if (part.colorIndexes.length) {
+        const swatches = document.createElement("div");
+        swatches.className = "swatches";
+        part.colorIndexes.forEach((index, offset) => {
+          const color = state.colors[index];
+          if (!color) return;
+          const dot = document.createElement("span");
+          dot.className = "swatch";
+          dot.title = color.name;
+          const rgb = /^[0-9a-fA-F]{6}$/.test(color.rgb) ? "#" + color.rgb : "#ccc";
+          dot.style.background = rgb;
+          dot.setAttribute("aria-label", color.name || part.colorNames[offset] || "color");
+          swatches.appendChild(dot);
+        });
+        card.appendChild(swatches);
+      }
+
+      const link = document.createElement("a");
+      link.href = "https://rebrickable.com/parts/" + encodeURIComponent(part.partNum) + "/";
+      link.textContent = "View on Rebrickable";
+      link.rel = "noreferrer";
+      card.appendChild(link);
+      return card;
+    }
+
+    resultsEl.addEventListener("error", (event) => {
+      if (event.target && event.target.tagName === "IMG") event.target.remove();
+    }, true);
+
+    let timer = 0;
+    searchEl.addEventListener("input", () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(applyFilters, 120);
+    });
+    categoryEl.addEventListener("change", applyFilters);
+    colorEl.addEventListener("change", applyFilters);
+    prevBtn.addEventListener("click", () => {
+      state.page -= 1;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    nextBtn.addEventListener("click", () => {
+      state.page += 1;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    fetch("parts.json")
+      .then((response) => {
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        return response.json();
+      })
+      .then((data) => {
+        prepare(data);
+        state.ready = true;
+        state.filtered = state.parts;
+        render();
+      })
+      .catch((error) => {
+        summaryEl.textContent = "Could not load parts.json (" + error.message + ").";
+        const node = document.createElement("p");
+        node.className = "error";
+        node.textContent = "The catalog file did not load. If you opened this page as a local file, serve the docs folder instead (python -m http.server) so the browser can fetch parts.json.";
+        resultsEl.replaceChildren(node);
+      });
   </script>
 </body>
 </html>
