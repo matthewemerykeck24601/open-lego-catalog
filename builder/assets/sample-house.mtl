@@ -1,0 +1,16 @@
+# colors for the sample house
+newmtl c0
+Kd 0.137255 0.470588 0.254902
+
+newmtl c1
+Kd 0.788235 0.101961 0.035294
+
+newmtl c2
+Kd 1.000000 1.000000 1.000000
+
+newmtl c3
+Kd 0.345098 0.164706 0.070588
+
+newmtl c4
+Kd 0.949020 0.803922 0.215686
+

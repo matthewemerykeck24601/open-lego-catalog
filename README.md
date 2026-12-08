@@ -27,11 +27,12 @@ The SQLite database is not committed to the repo (it can be large). Download the
 
 The viewer is plain HTML and JavaScript in `docs/index.html`. It fetches `docs/parts.json` and searches in the browser by part number, name, and category, with an optional color filter. Thumbnails are lazy-loaded from Rebrickable. If a photo is missing, the card keeps a placeholder.
 
-GitHub Pages should serve this repo from the `main` branch, folder `/docs`:
+One GitHub Actions workflow, `.github/workflows/pages.yml`, publishes the site. In the repo Settings → Pages, set the source to **GitHub Actions** (not “Deploy from a branch”). That workflow copies `docs/` to the site root and `builder/` to `/builder/`. There is no second Pages workflow. The weekly catalog workflow only rebuilds the database and release assets; it does not deploy the site.
 
-https://matthewemerykeck24601.github.io/open-lego-catalog/
+- Catalog: https://matthewemerykeck24601.github.io/open-lego-catalog/
+- Builder: https://matthewemerykeck24601.github.io/open-lego-catalog/builder/
 
-`docs/.nojekyll` is present so Pages serves the folder as static files. The page does not need a build.
+`docs/.nojekyll` is included in that copy. The page itself has no build step. `parts.json` is fetched as `/parts.json`.
 
 `scripts/build_db.py` writes both `catalog.db` and `docs/parts.json`. The JSON uses short array rows (see `meta.parts_columns` in the file) and stores image paths relative to `meta.image_prefix` when every URL shares that prefix. Each part keeps at most 8 colors (`meta.colors_per_part_cap`); `color_count` is the full number before that cap. `meta.sample` is `false` for a full export.
 
@@ -52,11 +53,13 @@ A smaller preview, clearly marked `meta.sample: true` inside the file, uses the 
 python scripts/build_db.py --sample 400
 ```
 
-To open the viewer locally, serve the folder (a `file://` page cannot fetch the JSON):
+To open the catalog viewer locally, serve the folder (a `file://` page cannot fetch the JSON):
 
 ```bash
 python -m http.server --directory docs 8000
 ```
+
+That server does not include the builder. To preview the same layout Pages uses (catalog at `/`, builder at `/builder/`), see `builder/README.md`. The builder validates bricks against its own small parts subset in `builder/data/catalog.json`, not against the full `docs/parts.json`.
 
 ## Quick start
 

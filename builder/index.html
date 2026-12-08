@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make a LEGO set</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='10' y='3' fill='%23c91a09' stroke='%231c140c' stroke-width='1'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/builder.css">
+</head>
+<body>
+  <a class="skip" href="#idea">Skip to the builder</a>
+  <header>
+    <p class="eyebrow">Unofficial toy builder</p>
+    <h1>Make a LEGO set</h1>
+    <p class="lede">Tell me a toy. I'll turn it into bricks you can build.</p>
+    <div class="brick-row" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <main>
+    <form id="idea-form">
+      <label for="idea">What do you want to build?</label>
+      <input id="idea" name="idea" type="text" maxlength="400" autocomplete="off" placeholder="a red rocket" required>
+      <div class="chips" id="chips" role="group" aria-label="Example ideas"></div>
+      <button class="primary" type="submit" id="build-btn">Build my set</button>
+      <button class="secondary" type="button" id="example-btn">Try an example</button>
+    </form>
+
+    <section id="progress" hidden>
+      <ol class="steps" aria-label="Progress">
+        <li id="step-imagine">Imagine</li>
+        <li id="step-shape">Shape</li>
+        <li id="step-build">Build</li>
+      </ol>
+      <div class="stack" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p id="status" role="status"></p>
+      <img id="concept" alt="" hidden>
+    </section>
+
+    <section id="result" hidden aria-labelledby="ready-title">
+      <h2 id="ready-title">Your set is ready</h2>
+      <p id="piece-count"></p>
+      <p id="support-note" hidden></p>
+      <div class="result-grid">
+        <div class="stage">
+          <canvas id="view" tabindex="0" role="img" aria-label="Brick model. Drag to spin, or use the turn buttons."></canvas>
+          <div class="turn">
+            <button type="button" id="turn-left">Turn left</button>
+            <button type="button" id="turn-right">Turn right</button>
+          </div>
+          <p class="hint">Drag the picture to spin it. On a keyboard, click it and use the arrow keys.</p>
+        </div>
+        <div>
+          <h3>Get my parts list</h3>
+          <ul id="kid-list"></ul>
+          <div class="downloads">
+            <button type="button" class="primary" id="dl-csv">Parts list</button>
+            <button type="button" id="dl-xml">Shopping list</button>
+            <button type="button" id="dl-ldr">Builder file</button>
+          </div>
+          <p class="hint" id="file-hint">Save the parts list, a shopping list, or a builder file.</p>
+          <h3>Buy these parts</h3>
+          <div id="buy"></div>
+          <p class="fine">Some shop links may earn a small thank-you for this site. Ask a grown-up before you buy anything.</p>
+          <h3>Build it layer by layer</h3>
+          <canvas id="layer" width="480" height="320" aria-label="Top view of the current layer"></canvas>
+          <div class="turn">
+            <button type="button" id="layer-prev">Previous layer</button>
+            <button type="button" id="layer-next">Next layer</button>
+          </div>
+          <p id="layer-label"></p>
+        </div>
+      </div>
+
+      <details id="piece-details">
+        <summary>Piece numbers <span class="pro-badge" id="id-badge" hidden>Pro</span></summary>
+        <p class="help">Part number, color, quantity, and LEGO element id when the catalog has one. The downloaded parts list always includes these, even before Collector tools.</p>
+        <div id="piece-table"></div>
+        <p class="help">Collector file names: parts-list.csv, bricklink-wanted.xml, and an LDraw .ldr file.</p>
+      </details>
+
+      <div id="upsell" class="upsell" hidden>
+        <p><strong>Want more builds or Collector tools?</strong></p>
+        <p>You already have your set. A grown-up can look at extras. You can keep building either way.</p>
+        <div class="turn">
+          <button type="button" id="upsell-more">See options</button>
+          <button type="button" id="upsell-no">No thanks</button>
+        </div>
+      </div>
+      <button type="button" class="secondary" id="again">Start over</button>
+      <button type="button" class="ghost" id="save-build">Save on this device</button>
+      <p id="save-note" class="help"></p>
+    </section>
+
+    <details id="advanced">
+      <summary>Advanced — for grown-ups and collectors</summary>
+      <p>You can skip all of this. <strong>Try an example</strong> needs no key and does not count against the daily pictures. Keys stay in this browser. They are sent only to xAI or fal.ai, or to a proxy you run yourself.</p>
+
+      <form id="key-form" autocomplete="off">
+      <div class="field">
+        <label for="xai-key">Picture key (xAI)</label>
+        <input id="xai-key" type="password" autocomplete="off" spellcheck="false" placeholder="Optional">
+        <p class="help">Used for a new picture. Model: grok-imagine-image-2.0. As of December 2026 the xAI image API answered a browser preflight, but if that changes you will see a proxy note below.</p>
+      </div>
+      <div class="field">
+        <label for="fal-key">Shape key (fal.ai)</label>
+        <input id="fal-key" type="password" autocomplete="off" spellcheck="false" placeholder="Optional">
+        <p class="help">Turns the picture into a 3D file with TripoSR. The sharper model is a Collector option.</p>
+      </div>
+      <p id="quota" class="help"></p>
+      <button type="button" class="ghost" id="clear-keys">Forget keys on this browser</button>
+      </form>
+
+      <div class="field">
+        <label for="own-picture">Or use a picture you already have</label>
+        <input id="own-picture" type="file" accept="image/*">
+      </div>
+      <div class="field">
+        <label for="proxy">Local proxy, only if the browser blocks a key</label>
+        <input id="proxy" type="url" placeholder="http://127.0.0.1:8787" autocomplete="off">
+        <p class="help">Run <code>python builder/tools/dev-proxy.py</code> and paste that address. It forwards the key to xAI or fal.ai and does not save it. Leave this empty to call the services directly.</p>
+      </div>
+      <pre id="tech" class="help" hidden></pre>
+
+      <div id="collector">
+        <div class="row-head">
+          <h3>Collector tools</h3>
+          <button type="button" class="pro-badge" id="open-pro">Pro</button>
+        </div>
+        <div id="collector-fields">
+          <div class="field">
+            <label for="long-desc">More detail</label>
+            <textarea id="long-desc" maxlength="2000" placeholder="A retired racer, dark blue, number 12, chunky 1980s shape"></textarea>
+          </div>
+          <div class="field">
+            <label for="studs">Width in studs <output id="studs-out">16</output></label>
+            <input id="studs" type="range" min="8" max="32" value="16">
+          </div>
+          <div class="field">
+            <label for="plates">Tallest build in plates <output id="plates-out">30</output></label>
+            <input id="plates" type="range" min="6" max="72" value="30">
+          </div>
+          <div class="field">
+            <label for="detail">Detail</label>
+            <select id="detail">
+              <option value="simple">Simple</option>
+              <option value="more">More detail</option>
+              <option value="solid">Solid, no hollow</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="palette">Colors</label>
+            <select id="palette">
+              <option value="bright">Bright toy colors</option>
+              <option value="classic">Classic era, introduced by 2003</option>
+              <option value="modern">Colors introduced in 2004 or later</option>
+              <option value="all">All colors in this catalog subset</option>
+            </select>
+            <p class="help">Years come from the Rebrickable color table. This is not an official theme palette.</p>
+          </div>
+          <div class="field">
+            <label for="parts-mode">Parts</label>
+            <select id="parts-mode">
+              <option value="any">Bricks and plates</option>
+              <option value="bricks">Bricks only</option>
+              <option value="plates">Plates only</option>
+            </select>
+            <p class="help">Slopes and curved parts are not placed. Every piece is a plain brick or plate from the catalog.</p>
+          </div>
+          <div class="field">
+            <label for="set-number">Set number you are trying to recreate</label>
+            <input id="set-number" type="text" maxlength="21" placeholder="60252-1" autocomplete="off">
+            <p class="help">Best effort only. The number is printed on the file. This builder does not have the official instructions, so the model comes from your description.</p>
+          </div>
+          <div class="field">
+            <label for="mesh-model">3D model</label>
+            <select id="mesh-model">
+              <option value="standard">Standard shape (TripoSR)</option>
+              <option value="better">Sharper shape (Trellis)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <details class="testing">
+        <summary>Testing</summary>
+        <label for="dev-pro">
+          <input id="dev-pro" type="checkbox">
+          Unlock Collector tools on this browser
+        </label>
+        <p class="help">Same as adding <code>?pro=1</code> to the address. <code>?pro=0</code> locks them again. Nothing is charged.</p>
+      </details>
+
+      <h3>Saves</h3>
+      <p class="help">Builds can be remembered on this device. Sign-in for an account is not hooked up yet.</p>
+      <button type="button" class="ghost" id="login-stub">Sign in (coming soon)</button>
+      <ul id="saved"></ul>
+    </details>
+  </main>
+
+  <footer>
+    <p><strong>Unofficial.</strong> LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this. Part and color data is from <a href="https://rebrickable.com">Rebrickable</a>. Brick packing follows the pattern published by <a href="https://github.com/hamnaanaa/brickify">hamnaanaa/brickify</a> (MIT); this page is a separate JavaScript build.</p>
+    <p><a href="../index.html">Back to the catalog</a></p>
+  </footer>
+
+  <dialog id="upgrade" aria-labelledby="upgrade-title">
+    <h2 id="upgrade-title">Collector tools</h2>
+    <p id="upgrade-lead"></p>
+    <div id="plan-list"></div>
+    <div class="turn">
+      <button type="button" id="checkout">Coming soon</button>
+      <button type="button" id="upgrade-close">Close</button>
+    </div>
+    <p id="checkout-note" class="help" hidden></p>
+    <form id="waitlist">
+      <label for="wait-email">A grown-up's email, if they want a note later</label>
+      <input id="wait-email" type="email" autocomplete="email" placeholder="name@example.com">
+      <button type="submit" class="secondary">Save email on this device</button>
+      <p id="wait-note" class="help"></p>
+    </form>
+  </dialog>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
