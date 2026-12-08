@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open LEGO Catalog</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+    header { background: #ffcf00; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+    h1 { margin: 0; color: #333; }
+    .search { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 4px; margin: 10px 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: white; border-radius: 8px; padding: 12px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .card img { width: 100%; height: 140px; object-fit: contain; background: #eee; border-radius: 4px; }
+    .card h3 { margin: 8px 0 4px; font-size: 14px; }
+    .card p { margin: 2px 0; font-size: 12px; color: #555; }
+    .disclaimer { font-size: 12px; color: #666; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Open LEGO Catalog</h1>
+    <p>Unofficial searchable viewer. Data from Rebrickable. Not affiliated with The LEGO Group.</p>
+    <input type="text" class="search" id="search" placeholder="Search by part number, name, or color..." autofocus>
+  </header>
+
+  <div class="grid" id="results"></div>
+
+  <div class="disclaimer">
+    <p><strong>Disclaimer:</strong> This is an unofficial project. LEGO® is a trademark of the LEGO Group. Data provided by <a href="https://rebrickable.com">Rebrickable</a> (free with attribution).</p>
+    <p>Full catalog DB and build scripts: <a href="https://github.com/matthewemerykeck24601/open-lego-catalog">GitHub repo</a></p>
+  </div>
+
+  <script>
+    // Sample data for the demo viewer. Full data comes from catalog.db / future JSON export.
+    const sampleParts = [
+      { part_num: "3001", name: "Brick 2 x 4", color: "Red", color_id: 4, img_url: "https://cdn.rebrickable.com/media/parts/elements/300126.jpg" },
+      { part_num: "3001", name: "Brick 2 x 4", color: "Blue", color_id: 1, img_url: "https://cdn.rebrickable.com/media/parts/elements/300123.jpg" },
+      { part_num: "3001", name: "Brick 2 x 4", color: "White", color_id: 15, img_url: "https://cdn.rebrickable.com/media/parts/elements/300101.jpg" },
+      { part_num: "3020", name: "Plate 2 x 4", color: "Black", color_id: 0, img_url: "https://cdn.rebrickable.com/media/parts/elements/302026.jpg" },
+      { part_num: "3069b", name: "Tile 1 x 2", color: "Yellow", color_id: 14, img_url: "https://cdn.rebrickable.com/media/parts/elements/306914.jpg" },
+      { part_num: "3003", name: "Brick 2 x 2", color: "Green", color_id: 2, img_url: "https://cdn.rebrickable.com/media/parts/elements/300328.jpg" },
+      { part_num: "3710", name: "Plate 1 x 4", color: "Light Bluish Gray", color_id: 71, img_url: "https://cdn.rebrickable.com/media/parts/elements/371071.jpg" },
+      { part_num: "3023", name: "Plate 1 x 2", color: "Tan", color_id: 19, img_url: "https://cdn.rebrickable.com/media/parts/elements/302319.jpg" }
+    ];
+
+    const resultsEl = document.getElementById('results');
+    const searchEl = document.getElementById('search');
+
+    function render(parts) {
+      resultsEl.innerHTML = parts.map(p => `
+        <div class="card">
+          <img src="${p.img_url}" alt="${p.name}" onerror="this.style.display='none'">
+          <h3>${p.part_num}</h3>
+          <p><strong>${p.name}</strong></p>
+          <p>${p.color}</p>
+        </div>
+      `).join('');
+    }
+
+    function filter(q) {
+      const query = q.toLowerCase();
+      const filtered = sampleParts.filter(p =>
+        p.part_num.toLowerCase().includes(query) ||
+        p.name.toLowerCase().includes(query) ||
+        p.color.toLowerCase().includes(query)
+      );
+      render(filtered.length ? filtered : sampleParts);
+    }
+
+    searchEl.addEventListener('input', e => filter(e.target.value));
+    render(sampleParts);
+  </script>
+</body>
+</html>
