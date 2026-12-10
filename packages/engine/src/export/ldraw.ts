@@ -3,15 +3,14 @@
  * LDraw -y is up. Each part's origin is the centre of its top face, which
  * matches LDraw's convention for standard bricks and plates.
  *
- * LDRAW_ROT_FIX lists parts whose LDraw orientation differs from the
- * ImagiDraft rotation-0 orientation. It is empty until checked against the
- * LDraw library (see docs/ARCHITECTURE.md, open decisions).
+ * Parts whose LDraw origin or orientation differs from ImagiDraft's frame
+ * carry `ldrawFrame` (measured from the LDraw library by
+ * packages/parts/scripts/import-ldraw.ts): e.g. LDraw slopes face -z, and
+ * corner parts have their origin on a stud rather than the centre.
  */
 import { COLOR_BY_ID, getPart } from "@imagidraft/parts";
 import { rotatedSize } from "../geometry.ts";
 import type { Model } from "../model.ts";
-
-export const LDRAW_ROT_FIX: Record<string, number> = {};
 
 function mat(rotDeg: number): number[] {
   const r = (rotDeg * Math.PI) / 180;
@@ -26,11 +25,15 @@ export function toLDraw(model: Model, steps?: string[][]): string {
     const p = model.placements.get(uid)!;
     const def = getPart(p.part);
     const s = rotatedSize(def, p.rot);
-    const x = (p.x + s.w / 2) * 20;
-    const z = (p.z + s.d / 2) * 20;
-    const y = -(p.y + def.size.h) * 8;
+    const fix = def.ldrawFrame?.rot ?? 0;
+    const m = mat(p.rot + fix);
+    const [ox, oy, oz] = def.ldrawFrame?.offset ?? [0, 0, 0];
+    // body centre-top in LDraw world units, then move to where LDraw's origin is
+    const x = (p.x + s.w / 2) * 20 + m[0] * ox + m[2] * oz;
+    const y = -(p.y + def.size.h) * 8 + oy;
+    const z = (p.z + s.d / 2) * 20 + m[6] * ox + m[8] * oz;
     const color = COLOR_BY_ID.get(p.color)?.ldraw ?? 16;
-    lines.push(`1 ${color} ${x} ${y} ${z} ${mat(p.rot + (LDRAW_ROT_FIX[p.part] ?? 0)).join(" ")} ${def.ldraw}`);
+    lines.push(`1 ${color} ${r(x)} ${r(y)} ${r(z)} ${m.join(" ")} ${def.ldraw}`);
   };
   if (steps) {
     for (const st of steps) {
@@ -39,6 +42,10 @@ export function toLDraw(model: Model, steps?: string[][]): string {
     }
   } else for (const uid of model.placements.keys()) emit(uid);
   return lines.join("\n") + "\n";
+}
+
+function r(n: number) {
+  return Math.round(n * 100) / 100;
 }
 
 function slug(s: string) {

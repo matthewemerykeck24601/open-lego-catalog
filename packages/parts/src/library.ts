@@ -75,7 +75,7 @@ function slope(
   w: number,
   d: number,
   h: number,
-  o: { studRows?: number; tags?: string[]; note?: string; category?: PartCategory; curved?: boolean } = {},
+  o: { studRows?: number; studXs?: number[]; tags?: string[]; note?: string; category?: PartCategory; curved?: boolean } = {},
 ) {
   const rows = o.studRows ?? 1;
   const lip = h >= 3 ? 0.33 : 0.2;
@@ -98,7 +98,7 @@ function slope(
     category: o.category ?? (o.curved ? "curved" : "slope"),
     size: { w, d, h },
     cells: grid(w, d, h, (_x, y, z) => y + 0.5 < surface(z + 0.5) || z < rows),
-    studs: face(w, d, h, (_x, z) => z < rows),
+    studs: face(w, d, h, (x, z) => z < rows && (!o.studXs || o.studXs.includes(x))),
     sockets: face(w, d, 0),
     directional: true,
     render: { kind: "slope", profile },
@@ -212,7 +212,7 @@ function frame(id: string, name: string, category: PartCategory, w: number, h: n
     category,
     size: { w, d: 1, h },
     cells: grid(w, 1, h),
-    studs: face(w, 1, h),
+    studs: face(w, 1, h, (x) => w < 4 || x === 1 || x === 2), // 1x4 frames have 2 centre studs
     sockets: face(w, 1, 0),
     slot,
     directional: true,
@@ -300,7 +300,7 @@ slope("4286", "Brick Sloped 33° 3 x 1", 1, 3, 3, { note: "33° roof slope, 3 de
 slope("3298", "Brick Sloped 33° 3 x 2", 2, 3, 3, { note: "33° roof slope, 3 deep." });
 slope("4161", "Brick Sloped 33° 3 x 3", 3, 3, 3, { note: "33° roof slope, 3 deep." });
 slope("3297", "Brick Sloped 33° 3 x 4", 4, 3, 3, { note: "33° roof slope, 3 deep." });
-slope("3939", "Brick Sloped 33° 3 x 6", 6, 3, 3, { note: "33° roof slope, 3 deep, 6 wide." });
+slope("3939", "Brick Sloped 33° 3 x 6", 6, 3, 3, { studXs: [0, 5], note: "33° roof slope, 3 deep, 6 wide; studs only at the two ends." });
 slope("30363", "Brick Sloped 18° 4 x 2", 2, 4, 3, { note: "Shallow 18° slope, 4 deep.", tags: ["roof", "vehicle", "wing"] });
 slope("4460b", "Brick Sloped 75° 2 x 1 x 3 with Hollow Stud", 1, 2, 9, { note: "Steep 75° slope, 3 bricks tall (spires, steep roofs).", tags: ["roof", "spire", "tower"] });
 smoothSlope("54200", "Brick Sloped 30° 1 x 1 x 2/3 (Cheese Slope)", 1, 1, 2, false, ["detail", "roof", "vehicle"], "Small 1x1 cheese slope, no studs.");
@@ -311,7 +311,7 @@ add({
   category: "slope",
   size: { w: 4, d: 3, h: 4 },
   cells: grid(4, 3, 4, (_x, y, z) => z === 0 || y < 4 - z * 1.4),
-  studs: [[1.5, 4, 0.5], [2.5, 4, 0.5]],
+  studs: [[0.5, 4, 1.5], [3.5, 4, 1.5]],
   sockets: face(4, 3, 0, (x, z) => z === 0 || x === 0 || x === 3),
   directional: true,
   render: { kind: "slope", profile: [[0, 0], [3, 0], [3, 0.3], [1, 4], [0, 4]] },
@@ -343,7 +343,7 @@ add({
   category: "slope-corner",
   size: { w: 2, d: 2, h: 3 },
   cells: grid(2, 2, 3, (x, y, z) => (x === 0 && z === 0) || y === 0),
-  studs: [],
+  studs: [[0.5, 3, 0.5]],
   sockets: face(2, 2, 0),
   directional: true,
   render: { kind: "cells" },
@@ -356,7 +356,7 @@ add({
   category: "slope-corner",
   size: { w: 2, d: 2, h: 3 },
   cells: grid(2, 2, 3, (x, y, z) => !(x === 1 && z === 1) || y === 0),
-  studs: face(2, 2, 3, (x, z) => x === 0 && z === 0),
+  studs: face(2, 2, 3, (x, z) => !(x === 1 && z === 1)),
   sockets: face(2, 2, 0),
   directional: true,
   render: { kind: "cells" },
@@ -370,9 +370,10 @@ invSlope("3747b", "Brick Sloped Inverted 33° 3 x 2, Connections between Studs, 
 // curved slopes (no studs on the curve)
 smoothSlope("11477", "Brick Curved 2 x 1 No Studs [1/2 Bow]", 1, 2, 2, true, ["vehicle", "curve", "smooth"]);
 smoothSlope("15068", "Brick Curved 2 x 2 x 2/3", 2, 2, 2, true, ["vehicle", "curve", "smooth"]);
-smoothSlope("50950", "Brick Curved 3 x 1 No Studs", 1, 3, 2, true, ["vehicle", "curve", "smooth"]);
+smoothSlope("50950", "Brick Curved 3 x 1 No Studs", 1, 3, 3, true, ["vehicle", "curve", "smooth"]);
 smoothSlope("61678", "Brick Curved 4 x 1 No Studs [Stud Holder with Asymmetric Ridges]", 1, 4, 3, true, ["vehicle", "curve", "smooth"]);
-smoothSlope("6091", "Brick Curved 1 x 2 x 1 1/3 with Curved Top", 1, 2, 4, true, ["vehicle", "curve", "detail"]);
+smoothSlope("6091", "Brick Curved 1 x 2 x 1 1/3 with Curved Top", 1, 2, 4, true, ["vehicle", "curve", "detail"], "One stud on the low end.");
+drafts[drafts.length - 1].studs = [[0.5, 2, 1.5]];
 smoothSlope("6191", "Brick Curved 1 x 4 x 1 1/3 No Studs, Lowered Inside Support", 1, 4, 4, true, ["vehicle", "curve", "arch-top"]);
 slope("30165", "Brick Curved 2 x 2, Two Top Studs", 2, 2, 3, { curved: true, tags: ["vehicle", "curve", "roof"] });
 add({
@@ -413,8 +414,16 @@ round("3943b", "Cone 4 x 4 x 2, Axle Hole [Plain]", 4, 6, {
 });
 round("30367c", "Brick Round 2 x 2 Dome Top, Hollow Stud", 2, 3, { studs: [[1, 3, 1]], render: { kind: "dome" }, tags: ["round", "dome", "tower", "space"] });
 round("4740", "Dish 2 x 2 Inverted [Radar]", 2, 1, { studs: [[1, 1, 1]], sockets: [[1, 0, 1]], render: { kind: "dome" }, tags: ["detail", "space", "dish"] });
-rect("85080", "Brick Round Corner 2 x 2 Macaroni with Stud Notch and Reinforced Underside [New Style]", "round", 2, 2, 3, {
-  mask: (x, z) => !(x === 1 && z === 1),
+add({
+  id: "85080",
+  name: "Brick Round Corner 2 x 2 Macaroni with Stud Notch and Reinforced Underside [New Style]",
+  category: "round",
+  size: { w: 2, d: 2, h: 3 },
+  cells: grid(2, 2, 3, (x, _y, z) => !(x === 0 && z === 1)),
+  studs: [[0.5, 3, 0.5], [1.5, 3, 1.5]],
+  sockets: [[0.5, 0, 0.5], [1.5, 0, 1.5]],
+  render: { kind: "cells" },
+  note: "Quarter-circle corner; studs at the two ends of the curve.",
   tags: ["round", "wall", "corner", "tower"],
 });
 
@@ -429,7 +438,7 @@ frame("60596", "Door Frame 1 x 4 x 6 Type 2", "door-frame", 4, 18, "door-1x4x6",
 insert("60623", "Door 1 x 4 x 6 with 4 Panes and Stud Handle", "door", 4, 18, "door-1x4x6", { kind: "door" }, ["door"]);
 
 // panels (thin walls with a floor lip)
-rect("4865b", "Panel 1 x 2 x 1 [Rounded Corners]", "panel", 2, 1, 3, { tags: ["wall", "panel", "vehicle"] });
+rect("4865b", "Panel 1 x 2 x 1 [Rounded Corners]", "panel", 2, 1, 3, { studs: false, tags: ["wall", "panel", "vehicle"], note: "No studs on top." });
 rect("4864b", "Panel 1 x 2 x 2 [Hollow Studs]", "panel", 2, 1, 6, { tags: ["wall", "panel"] });
 rect("4215b", "Panel 1 x 4 x 3 [Hollow Studs]", "panel", 4, 1, 9, { tags: ["wall", "panel", "garage"] });
 
@@ -449,11 +458,27 @@ add({
 });
 
 // ---------------------------------------------------------------- wedge plates
-rect("41769", "Wedge Plate 4 x 2 Right", "wedge", 2, 4, 1, { mask: (x, z) => !(x === 1 && z === 3), tags: ["wing", "vehicle", "space"], note: "Wing plate; the cut corner is front-right at rotation 0." });
-rect("41770", "Wedge Plate 4 x 2 Left", "wedge", 2, 4, 1, { mask: (x, z) => !(x === 0 && z === 3), tags: ["wing", "vehicle", "space"], note: "Wing plate; the cut corner is front-left at rotation 0." });
-rect("43722", "Wedge Plate 3 x 2 Right", "wedge", 2, 3, 1, { mask: (x, z) => !(x === 1 && z === 2), tags: ["wing", "vehicle", "space"] });
-rect("43723", "Wedge Plate 3 x 2 Left", "wedge", 2, 3, 1, { mask: (x, z) => !(x === 0 && z === 2), tags: ["wing", "vehicle", "space"] });
-rect("2450", "Wedge Plate 3 x 3 Cut Corner", "wedge", 3, 3, 1, { mask: (x, z) => !(x === 2 && z === 2), tags: ["wing", "corner", "vehicle"] });
+/** Wing-shaped wedge plate: one full row of studs along z, the other column tapers. */
+function wedge(id: string, name: string, len: number, studCol: 0 | 1, note: string) {
+  const other = 1 - studCol;
+  add({
+    id,
+    name,
+    category: "wedge",
+    size: { w: 2, d: len, h: 1 },
+    cells: grid(2, len, 1, (x, _y, z) => x === studCol || z < len - 1),
+    studs: face(2, len, 1, (x) => x === studCol),
+    sockets: face(2, len, 0, (x, z) => x === studCol || (x === other && z < len - 1)),
+    render: { kind: "cells" },
+    tags: ["wing", "vehicle", "space"],
+    note,
+  });
+}
+wedge("41769", "Wedge Plate 4 x 2 Right", 4, 1, "Wing plate; studs along the east column, tapers on the west side.");
+wedge("41770", "Wedge Plate 4 x 2 Left", 4, 0, "Wing plate; studs along the west column, tapers on the east side.");
+wedge("43722", "Wedge Plate 3 x 2 Right", 3, 1, "Wing plate; studs along the east column.");
+wedge("43723", "Wedge Plate 3 x 2 Left", 3, 0, "Wing plate; studs along the west column.");
+rect("2450", "Wedge Plate 3 x 3 Cut Corner", "wedge", 3, 3, 1, { mask: (x, z) => x + z < 3, tags: ["wing", "corner", "vehicle"] });
 rect("26601", "Wedge Plate 2 x 2 Cut Corner", "wedge", 2, 2, 1, { mask: (x, z) => !(x === 1 && z === 1), tags: ["corner", "vehicle"] });
 
 // ---------------------------------------------------------------- brackets (side studs stored, not yet connected)

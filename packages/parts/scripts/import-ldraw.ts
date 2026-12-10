@@ -7,6 +7,7 @@
  * references (cached on disk), then:
  *  - finds top studs (stud primitives whose axis points up) and side studs,
  *  - measures the bounding box of the part body (studs excluded),
+ *  - records where the LDraw origin sits relative to the body (offsets),
  *  - finds the rotation that maps the LDraw part onto ImagiDraft's rotation-0
  *    frame (same footprint and same top studs).
  * Node's fetch needs NODE_USE_ENV_PROXY=1 behind an HTTPS proxy.
@@ -93,6 +94,7 @@ async function load(name: string, top: boolean): Promise<string | null> {
 const STUD_RE = /^(stud|stud2|stud2a|stud6|stud6a|stud10|stud15|stud17a|studp01|studel)\.dat$/;
 
 interface Scan {
+  verts: number[][];
   studs: number[][]; // [x, y, z, upness]
   min: number[];
   max: number[];
@@ -118,6 +120,7 @@ async function scan(text: string, m: M, out: Scan, depth = 0) {
       const nums = t.slice(2).map(Number);
       for (let k = 0; k + 2 < nums.length; k += 3) {
         const v = apply(m, nums.slice(k, k + 3));
+        out.verts.push(v);
         for (let j = 0; j < 3; j++) {
           out.min[j] = Math.min(out.min[j], v[j]);
           out.max[j] = Math.max(out.max[j], v[j]);
@@ -135,44 +138,97 @@ function rotLocal(x: number, z: number, rot: number): [number, number] {
   return [c * x - s * z, s * x + c * z];
 }
 
+export { load, scan, ID, mul, apply, STUD_RE };
+if (process.argv[1]?.endsWith("import-ldraw.ts")) await main();
+
+async function main() {
 const results: Record<string, unknown> = {};
 const rotFix: Record<string, number> = {};
+const offsets: Record<string, number[]> = {};
+const files: Record<string, string> = {};
 let ok = 0;
 for (const d of partDrafts()) {
-  const text = await load(`${d.id}.dat`, true);
+  const ldrawName = d.ldraw ?? `${d.id}.dat`;
+  let text = await load(ldrawName, true);
+  if (!text && /[a-z]$/.test(d.id)) {
+    const alt = `${d.id.replace(/[a-z]$/, "")}.dat`;
+    text = await load(alt, true);
+    if (text) files[d.id] = alt;
+  }
   if (!text) {
     results[d.id] = { status: "not-in-ldraw" };
     continue;
   }
-  const s: Scan = { studs: [], min: [Infinity, Infinity, Infinity], max: [-Infinity, -Infinity, -Infinity], missing: new Set() };
+  const s: Scan = { verts: [], studs: [], min: [Infinity, Infinity, Infinity], max: [-Infinity, -Infinity, -Infinity], missing: new Set() };
   await scan(text, ID, s);
   const top = s.studs.filter((v) => v[3] === 1);
   const side = s.studs.filter((v) => v[3] === 0).length;
   const sizeLDU = [s.max[0] - s.min[0], s.max[1] - s.min[1], s.max[2] - s.min[2]];
   // Our top studs relative to the footprint centre, in LDU, with height from the part top.
-  const ours = d.studs.map(([x, y, z]) => [Math.round((x - d.size.w / 2) * 20), Math.round((d.size.h - y) * 8), Math.round((z - d.size.d / 2) * 20)]);
+  // Compare stud positions in x/z: some studs sit a little below the top
+  // surface (groove bricks, inverted slopes, curved tops).
+  const ours = d.studs.map(([x, , z]) => [Math.round((x - d.size.w / 2) * 20), 0, Math.round((z - d.size.d / 2) * 20)]);
   const key = (v: number[]) => v.map((n) => Math.round(n)).join(",");
   const oursSet = new Set(ours.map(key));
   const topY = s.min[1];
+  // LDraw origins sit at a stud or edge for many parts: compare against the body centre.
+  const cx = (s.min[0] + s.max[0]) / 2;
+  const cz = (s.min[2] + s.max[2]) / 2;
   let match: number | null = null;
   const matches: number[] = [];
   for (const rot of [0, 90, 180, 270]) {
     const theirs = top.map((v) => {
-      const [x, z] = rotLocal(v[0], v[2], rot);
-      return [x, v[1] - topY, z];
+      const [x, z] = rotLocal(v[0] - cx, v[2] - cz, rot);
+      return [x, 0, z];
     });
     const [w, dd] = rot % 180 ? [sizeLDU[2], sizeLDU[0]] : [sizeLDU[0], sizeLDU[2]];
     const footprint = Math.abs(w - d.size.w * 20) <= 4 && Math.abs(dd - d.size.d * 20) <= 4;
     const same = theirs.length === ours.length && theirs.every((v) => oursSet.has(key(v)));
     if (footprint && same) matches.push(rot);
   }
+  if (process.env.LDRAW_DETAIL?.split(",").includes(d.id)) {
+    console.log(d.id, "ldraw top studs (x, depth below top, z):", top.map((v) => [v[0], v[1] - topY, v[2]]), "bbox", s.min, s.max);
+    console.log(d.id, "ours:", ours);
+  }
+  // Studs alone cannot tell which way a stud-less or symmetric slope faces.
+  // Tiebreak: the body's high side (vertices near the top) must be at -z
+  // (the back) in ImagiDraft's rotation-0 frame; for inverted slopes, the
+  // low side (vertices near the bottom).
+  let tiebroken = false;
+  if (matches.length > 1 && ["slope", "curved", "slope-inverted"].includes(d.category)) {
+    const H = s.max[1] - s.min[1];
+    const inv = d.category === "slope-inverted";
+    const band = s.verts.filter((v) => (inv ? v[1] > s.max[1] - H * 0.15 : v[1] < s.min[1] + H * 0.15));
+    if (band.length) {
+      const mx = band.reduce((a, v) => a + v[0], 0) / band.length - cx;
+      const mz = band.reduce((a, v) => a + v[2], 0) / band.length - cz;
+      const best = matches
+        .map((rot) => ({ rot, z: rotLocal(mx, mz, rot)[1] }))
+        .sort((a, b) => a.z - b.z)[0];
+      if (best && best.z < -1) {
+        matches.splice(0, matches.length, best.rot);
+        tiebroken = true;
+      }
+    }
+  }
   match = matches.includes(0) ? 0 : (matches[0] ?? null);
   if (match !== null) {
     ok++;
     if (match !== 0) rotFix[d.id] = match;
   }
+  // Where the LDraw origin sits relative to the body: centre in x/z, top in y (LDraw units, LDraw axes).
+  const offset = [-cx, -topY, -cz].map((n) => Math.round(n * 100) / 100 || 0);
+  if (offset.some((n) => n !== 0)) offsets[d.id] = offset;
   results[d.id] = {
-    status: match === null ? "mismatch" : matches.length > 1 && d.directional ? "ambiguous-orientation" : "ok",
+    status:
+      match === null
+        ? d.insert
+          ? "insert-shape-differs"
+          : "mismatch"
+        : matches.length > 1 && d.directional
+          ? "ambiguous-orientation"
+          : "ok",
+    ...(tiebroken ? { orientationFrom: "geometry" } : {}),
     rotations: matches,
     ldrawSize: { w: +(sizeLDU[0] / 20).toFixed(2), d: +(sizeLDU[2] / 20).toFixed(2), h: +(sizeLDU[1] / 8).toFixed(2) },
     ours: d.size,
@@ -184,7 +240,8 @@ for (const d of partDrafts()) {
 }
 
 const outFile = path.resolve(import.meta.dirname, "../data/ldraw-check.json");
-fs.writeFileSync(outFile, JSON.stringify({ source: "LDraw official library (CC BY 4.0), library.ldraw.org", checkedAt: new Date().toISOString().slice(0, 10), rotFix, parts: results }, null, 1) + "\n");
+fs.writeFileSync(outFile, JSON.stringify({ source: "LDraw official library (CC BY 4.0), library.ldraw.org", checkedAt: new Date().toISOString().slice(0, 10), rotFix, offsets, files, parts: results }, null, 1) + "\n");
 const counts: Record<string, number> = {};
 for (const r of Object.values(results) as Array<{ status: string }>) counts[r.status] = (counts[r.status] ?? 0) + 1;
 console.log(counts, "rotation fixes:", rotFix);
+}

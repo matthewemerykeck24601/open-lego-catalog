@@ -58,6 +58,12 @@ export interface PartDef {
   bricklinkId: string;
   /** LDraw file name, e.g. "3001.dat". */
   ldraw: string;
+  /**
+   * How the LDraw part sits relative to ImagiDraft's rotation-0 frame, from
+   * scripts/import-ldraw.ts: extra rotation about y (degrees) and where the
+   * LDraw origin is relative to the body's centre-top, in LDraw units/axes.
+   */
+  ldrawFrame?: { rot: number; offset: [number, number, number] };
   name: string;
   category: PartCategory;
   /** Footprint width (x studs), depth (z studs), height (y plates) at rotation 0. */

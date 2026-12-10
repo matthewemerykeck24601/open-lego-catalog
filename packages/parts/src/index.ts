@@ -1,6 +1,7 @@
 import { estimatePrice, partDrafts } from "./library.ts";
 import availability from "../data/availability.json" with { type: "json" };
 import colorsJson from "../data/colors.json" with { type: "json" };
+import ldrawCheck from "../data/ldraw-check.json" with { type: "json" };
 import type { ColorDef, PartDef, PartsLibrary } from "./types.ts";
 
 export * from "./types.ts";
@@ -8,6 +9,7 @@ export * from "./types.ts";
 export const LIBRARY_ID = "imagidraft-parts";
 export const LIBRARY_VERSION = "1.0.0";
 
+const ldraw = ldrawCheck as { rotFix: Record<string, number>; offsets: Record<string, number[]>; files?: Record<string, string> };
 const avail = availability as Record<string, { colors: number[]; colorCount: number; colorsComplete: boolean; name: string }>;
 
 export const COLORS: ColorDef[] = colorsJson as ColorDef[];
@@ -18,7 +20,10 @@ export const PARTS: PartDef[] = partDrafts().map((d) => {
   return {
     ...d,
     bricklinkId: d.bricklinkId ?? d.id,
-    ldraw: d.ldraw ?? `${d.id}.dat`,
+    ldraw: d.ldraw ?? ldraw.files?.[d.id] ?? `${d.id}.dat`,
+    ...(ldraw.rotFix[d.id] || ldraw.offsets[d.id]
+      ? { ldrawFrame: { rot: ldraw.rotFix[d.id] ?? 0, offset: (ldraw.offsets[d.id] ?? [0, 0, 0]) as [number, number, number] } }
+      : {}),
     colors: a?.colors ?? [],
     colorsComplete: a?.colorsComplete ?? false,
     colorCount: a?.colorCount ?? 0,

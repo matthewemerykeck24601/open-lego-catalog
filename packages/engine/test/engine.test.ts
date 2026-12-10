@@ -293,6 +293,15 @@ describe("outputs", () => {
     expect(merged.size).toBeLessThan(m.size);
     expect(runChecks(merged).errors).toEqual([]);
   });
+  it("applies the measured LDraw frame (slopes face -z in LDraw)", () => {
+    const m = new Model();
+    m.add({ part: "3039", color: "Red", x: 0, y: 0, z: 0 });
+    const line = toLDraw(m).split("\n").find((l) => l.startsWith("1 "))!;
+    // rotation 0 in ImagiDraft is 180 degrees in LDraw, and the origin is on the stud row
+    expect(line).toContain("-1 0 0 0 1 0 0 0 -1 3039.dat");
+    const [, , x, y, z] = line.split(" ").map(Number);
+    expect([x, y, z]).toEqual([20, -24, 10]);
+  });
   it("round-trips the design file and writes LDraw and BrickLink lists", () => {
     const m = new Model();
     m.meta.title = "Test hut";

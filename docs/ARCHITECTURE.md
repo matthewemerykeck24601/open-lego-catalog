@@ -48,8 +48,9 @@ Families in v1: bricks (incl. tall bricks and corner), plates, tiles (incl. roun
 
 Sources and licences:
 
-- Part numbers, names and color availability come from the Rebrickable export already in `docs/parts.json` (`scripts/import-rebrickable.ts`). That export lists at most 8 colors per part, so most parts are marked `colorsComplete: false` and only get a color warning when the list is complete.
-- Geometry is hand-entered for v1. Curved and angled surfaces are approximated at the cell level. The next step is an LDraw import (LDraw parts are CC BY 4.0): read `stud*.dat` references for studs and the part's bounding geometry for cells, keep hand-entered sockets where LDraw has no explicit data. `library.ldraw.org` is blocked from this cloud environment, so the import is not written yet.
+- Part numbers and names come from the Rebrickable export in `docs/parts.json`. Color availability comes from Rebrickable's `inventory_parts` download (`scripts/import-rebrickable.ts --inventory`): every palette color each part appeared in, in any official set, with how many sets used it. The color check warns when a design uses a part/color pair that never appeared in a set, and the roof macro only picks slopes and ridge pieces that exist in the chosen color.
+- Geometry is hand-entered and checked against the official LDraw library (CC BY 4.0) by `scripts/import-ldraw.ts`. It downloads each part and its subfiles (cached, paced for the server's rate limit), finds the top studs, measures the body, and finds the rotation and origin offset that map the LDraw part onto ImagiDraft's frame. Results are in `packages/parts/data/ldraw-check.json`: 136 of 151 parts match exactly (studs, footprint, orientation). The rest are known approximations: the glass and door inserts are thin panes inside our frame-sized cells, bracket side plates are not modelled, the bush and pine tree shapes are rough, the 2x2 curved brick with two studs (30165) differs, and window frames are front/back symmetric. That check found and fixed 15 hand-entry errors (stud counts and positions on the 33° 3x6 slope, four wedge plates, the 3x3 cut-corner plate, macaroni brick, 1x4 window and door frames, panel, hip and valley corners, windscreen, curved top brick, a curved slope's height).
+- Curved and angled surfaces are still approximated at the cell level for collisions. Sockets (anti-studs) are hand-entered: LDraw has no explicit anti-stud data.
 - Prices are size-based estimates labelled `estimate` everywhere. They are placeholders for the BrickLink price guide.
 
 Growing to 300-800 parts means adding rows to `library.ts` (or generating them from LDraw) and re-running `npm run parts:build`, which writes `packages/parts/data/parts-v1.json` for clients.
@@ -114,7 +115,7 @@ Bottom-up build order in which every part attaches to something already built; w
 ### Exporters
 
 - Design file (below), `toDesignFile` / `fromDesignFile`
-- LDraw `.ldr` with `0 STEP` lines (1 stud = 20 LDU, 1 plate = 8 LDU, -y up)
+- LDraw `.ldr` with `0 STEP` lines (1 stud = 20 LDU, 1 plate = 8 LDU, -y up). Each part uses its measured LDraw rotation and origin offset (e.g. LDraw slopes face -z, corner parts have their origin on a stud). `packages/engine/scripts/verify-ldraw.ts` exports designs, reads them back with the real LDraw files and compares stud positions: 558 of 560 parts in the four demo designs match (the 2 that differ are bushes, whose shape is approximate).
 - BrickLink wanted-list XML and CSV
 - PDF manual: still produced by the web client (the prototype uses jsPDF); the server will render step images with `packages/render` later.
 
@@ -193,7 +194,7 @@ Measured numbers go here once the first small eval has run.
 1. **BrickLink API terms for brokered ordering.** The BrickLink API is for sellers managing their own store; a third party building carts or orders for buyers may need their approval. The safe first version is a prefilled wanted list the family uploads, or an XML download. Brick Owl has a buyer-side wishlist API; LEGO Pick a Brick has no public API.
 2. **In-app checkout or prefilled handoff.** Handoff keeps ImagiDraft out of payments and seller disputes. In-app checkout needs seller agreements and a payments partner.
 3. **Cost per design and app pricing.** Depends on the measured cost of draft and full runs; it decides whether designs are metered (credits), capped per month, or bundled in a subscription.
-4. **LDraw licence and connection data.** LDraw parts are CC BY 4.0 (attribution needed in the app). Studs are easy to extract; anti-studs, clips, bars and side studs need a connection layer (LDCad's snap metadata is the best source; check its licence) or hand data for the 300-800 parts we keep.
+4. **LDraw licence and connection data.** LDraw parts are CC BY 4.0 (attribution needed in the app). Studs, sizes and orientation are now checked from LDraw automatically. Anti-studs, clips, bars and side studs need a connection layer (LDCad's snap metadata is the best source; check its licence) or hand data for the 300-800 parts we keep. The LDraw site rate-limits; a full-library import should use their complete.zip (137 MB) instead of per-file downloads.
 5. **Parts gaps.** No garage-door part yet (garages are open gaps with lintels), no SNOT connections (brackets store side studs but the engine does not connect them), no hinges, wheels or clips.
 6. **BrickLink ids.** v1 assumes the Rebrickable id equals the BrickLink id. Some differ (e.g. suffix letters); import the mapping from Rebrickable's part relationships before ordering.
 7. **Real prices and stock.** The price guide needs BrickLink API credentials and caching rules from their terms.
