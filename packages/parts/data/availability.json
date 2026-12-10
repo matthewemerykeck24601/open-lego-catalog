@@ -1,0 +1,2253 @@
+{
+ "2339": {
+  "name": "Brick Arch 1 x 5 x 4 [Continuous Bow]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 17,
+  "colorsComplete": false
+ },
+ "2357": {
+  "name": "Brick 2 x 2 Corner",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 54,
+  "colorsComplete": false
+ },
+ "2420": {
+  "name": "Plate 2 x 2 Corner",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "2431": {
+  "name": "Tile 1 x 4 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 73,
+  "colorsComplete": false
+ },
+ "2432": {
+  "name": "Tile Special 1 x 2 with Handle",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 29,
+  "colorsComplete": false
+ },
+ "2437": {
+  "name": "Windscreen 3 x 4 x 1 1/3 with 2 Studs on Top",
+  "colors": [
+   0,
+   1,
+   4,
+   14,
+   15,
+   25,
+   27,
+   378
+  ],
+  "colorCount": 16,
+  "colorsComplete": false
+ },
+ "2445": {
+  "name": "Plate 2 x 12",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 32,
+  "colorsComplete": false
+ },
+ "2450": {
+  "name": "Wedge Plate 3 x 3 Cut Corner",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 38,
+  "colorsComplete": false
+ },
+ "2456": {
+  "name": "Brick 2 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 71,
+  "colorsComplete": false
+ },
+ "2465": {
+  "name": "Brick 1 x 16",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 25,
+  "colorsComplete": false
+ },
+ "2653": {
+  "name": "Brick Special 1 x 4 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 18,
+  "colorsComplete": false
+ },
+ "2877": {
+  "name": "Brick Special 1 x 2 with Grille",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 23,
+  "colorsComplete": false
+ },
+ "3001": {
+  "name": "Brick 2 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 89,
+  "colorsComplete": false
+ },
+ "3002": {
+  "name": "Brick 2 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 64,
+  "colorsComplete": false
+ },
+ "3003": {
+  "name": "Brick 2 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 72,
+  "colorsComplete": false
+ },
+ "3004": {
+  "name": "Brick 1 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 78,
+  "colorsComplete": false
+ },
+ "3005": {
+  "name": "Brick 1 x 1",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 83,
+  "colorsComplete": false
+ },
+ "3006": {
+  "name": "Brick 2 x 10",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 26,
+  "colorsComplete": false
+ },
+ "3007": {
+  "name": "Brick 2 x 8",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "3008": {
+  "name": "Brick 1 x 8",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 55,
+  "colorsComplete": false
+ },
+ "3009": {
+  "name": "Brick 1 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 71,
+  "colorsComplete": false
+ },
+ "3010": {
+  "name": "Brick 1 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 74,
+  "colorsComplete": false
+ },
+ "3020": {
+  "name": "Plate 2 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 75,
+  "colorsComplete": false
+ },
+ "3021": {
+  "name": "Plate 2 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 72,
+  "colorsComplete": false
+ },
+ "3022": {
+  "name": "Plate 2 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 74,
+  "colorsComplete": false
+ },
+ "3023": {
+  "name": "Plate 1 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 86,
+  "colorsComplete": false
+ },
+ "3024": {
+  "name": "Plate 1 x 1",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 84,
+  "colorsComplete": false
+ },
+ "3028": {
+  "name": "Plate 6 x 12",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 31,
+  "colorsComplete": false
+ },
+ "3029": {
+  "name": "Plate 4 x 12",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 30,
+  "colorsComplete": false
+ },
+ "3030": {
+  "name": "Plate 4 x 10",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 38,
+  "colorsComplete": false
+ },
+ "3031": {
+  "name": "Plate 4 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 43,
+  "colorsComplete": false
+ },
+ "3032": {
+  "name": "Plate 4 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 48,
+  "colorsComplete": false
+ },
+ "3033": {
+  "name": "Plate 6 x 10",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 34,
+  "colorsComplete": false
+ },
+ "3034": {
+  "name": "Plate 2 x 8",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 46,
+  "colorsComplete": false
+ },
+ "3035": {
+  "name": "Plate 4 x 8",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 44,
+  "colorsComplete": false
+ },
+ "3036": {
+  "name": "Plate 6 x 8",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 45,
+  "colorsComplete": false
+ },
+ "3037": {
+  "name": "Brick Sloped 45° 2 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 31,
+  "colorsComplete": false
+ },
+ "3038": {
+  "name": "Brick Sloped 45° 2 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 21,
+  "colorsComplete": false
+ },
+ "3039": {
+  "name": "Brick Sloped 45° 2 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 54,
+  "colorsComplete": false
+ },
+ "3043": {
+  "name": "Brick Sloped 45° 2 x 2 Double",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 24,
+  "colorsComplete": false
+ },
+ "3045": {
+  "name": "Brick Sloped 45° 2 x 2 Double Convex",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 29,
+  "colorsComplete": false
+ },
+ "3185": {
+  "name": "Fence Lattice 1 x 4 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 20,
+  "colorsComplete": false
+ },
+ "3297": {
+  "name": "Brick Sloped 33° 3 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 29,
+  "colorsComplete": false
+ },
+ "3298": {
+  "name": "Brick Sloped 33° 3 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 39,
+  "colorsComplete": false
+ },
+ "3299": {
+  "name": "Brick Sloped 33° 2 x 4 Double",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   19,
+   72
+  ],
+  "colorCount": 15,
+  "colorsComplete": false
+ },
+ "3300": {
+  "name": "Brick Sloped 33° 2 x 2 Double",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 18,
+  "colorsComplete": false
+ },
+ "3307": {
+  "name": "Brick Arch 1 x 6 x 2 - Thick Top with Reinforced Underside",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 22,
+  "colorsComplete": false
+ },
+ "3308": {
+  "name": "Brick Arch 1 x 8 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 21,
+  "colorsComplete": false
+ },
+ "3455": {
+  "name": "Brick Arch 1 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 18,
+  "colorsComplete": false
+ },
+ "3460": {
+  "name": "Plate 1 x 8",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 48,
+  "colorsComplete": false
+ },
+ "3471": {
+  "name": "Plant, Pine Tree, Large, 4 x 4 x 6 2/3",
+  "colors": [
+   2
+  ],
+  "colorCount": 1,
+  "colorsComplete": true
+ },
+ "3622": {
+  "name": "Brick 1 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 72,
+  "colorsComplete": false
+ },
+ "3623": {
+  "name": "Plate 1 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 66,
+  "colorsComplete": false
+ },
+ "3633": {
+  "name": "Fence Lattice 1 x 4 x 1",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 20,
+  "colorsComplete": false
+ },
+ "3659": {
+  "name": "Brick Arch 1 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 38,
+  "colorsComplete": false
+ },
+ "3660": {
+  "name": "Brick Sloped Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 43,
+  "colorsComplete": false
+ },
+ "3665": {
+  "name": "Brick Sloped Inverted 45° 2 x 1",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 51,
+  "colorsComplete": false
+ },
+ "3666": {
+  "name": "Plate 1 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 60,
+  "colorsComplete": false
+ },
+ "3710": {
+  "name": "Plate 1 x 4",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 75,
+  "colorsComplete": false
+ },
+ "3795": {
+  "name": "Plate 2 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 57,
+  "colorsComplete": false
+ },
+ "3811": {
+  "name": "Baseplate 32 x 32",
+  "colors": [
+   1,
+   2,
+   4,
+   15,
+   19,
+   70,
+   71,
+   72
+  ],
+  "colorCount": 14,
+  "colorsComplete": false
+ },
+ "3832": {
+  "name": "Plate 2 x 10",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 34,
+  "colorsComplete": false
+ },
+ "3867": {
+  "name": "Baseplate 16 x 16",
+  "colors": [
+   1,
+   2,
+   14,
+   15,
+   19,
+   25,
+   71,
+   72
+  ],
+  "colorCount": 15,
+  "colorsComplete": false
+ },
+ "3939": {
+  "name": "Brick Sloped 33° 3 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   19,
+   72
+  ],
+  "colorCount": 19,
+  "colorsComplete": false
+ },
+ "3941": {
+  "name": "Brick Round 2 x 2 with Axle Hole",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 53,
+  "colorsComplete": false
+ },
+ "3958": {
+  "name": "Plate 6 x 6",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 47,
+  "colorsComplete": false
+ },
+ "4070": {
+  "name": "Brick Special 1 x 1 with Headlight",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 41,
+  "colorsComplete": false
+ },
+ "4150": {
+  "name": "Tile Round 2 x 2 with Bottom Cross",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 34,
+  "colorsComplete": false
+ },
+ "4161": {
+  "name": "Brick Sloped 33° 3 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   19,
+   71
+  ],
+  "colorCount": 19,
+  "colorsComplete": false
+ },
+ "4162": {
+  "name": "Tile 1 x 8 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 46,
+  "colorsComplete": false
+ },
+ "4216": {
+  "name": "Brick Special 1 x 2 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 24,
+  "colorsComplete": false
+ },
+ "4286": {
+  "name": "Brick Sloped 33° 3 x 1",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 46,
+  "colorsComplete": false
+ },
+ "4477": {
+  "name": "Plate 1 x 10",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 35,
+  "colorsComplete": false
+ },
+ "4490": {
+  "name": "Brick Arch 1 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 18,
+  "colorsComplete": false
+ },
+ "4589": {
+  "name": "Cone 1 x 1 [No Top Groove]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "4740": {
+  "name": "Dish 2 x 2 Inverted [Radar]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 53,
+  "colorsComplete": false
+ },
+ "6064": {
+  "name": "Plant, Bush 2 x 2 x 4",
+  "colors": [
+   1,
+   2,
+   4,
+   14,
+   19,
+   27,
+   28,
+   70
+  ],
+  "colorCount": 11,
+  "colorsComplete": false
+ },
+ "6091": {
+  "name": "Brick Curved 1 x 2 x 1 1/3 with Curved Top",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 46,
+  "colorsComplete": false
+ },
+ "6111": {
+  "name": "Brick 1 x 10",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 32,
+  "colorsComplete": false
+ },
+ "6112": {
+  "name": "Brick 1 x 12",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 27,
+  "colorsComplete": false
+ },
+ "6141": {
+  "name": "Plate Round 1 x 1 with Solid Stud",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 70,
+  "colorsComplete": false
+ },
+ "6182": {
+  "name": "Brick Arch 1 x 4 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 31,
+  "colorsComplete": false
+ },
+ "6191": {
+  "name": "Brick Curved 1 x 4 x 1 1/3 No Studs, Lowered Inside Support",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   19,
+   71
+  ],
+  "colorCount": 23,
+  "colorsComplete": false
+ },
+ "6636": {
+  "name": "Tile 1 x 6 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 56,
+  "colorsComplete": false
+ },
+ "11477": {
+  "name": "Brick Curved 2 x 1 No Studs [1/2 Bow]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 58,
+  "colorsComplete": false
+ },
+ "14716": {
+  "name": "Brick 1 x 1 x 3",
+  "colors": [
+   0,
+   1,
+   4,
+   14,
+   15,
+   19,
+   71,
+   72
+  ],
+  "colorCount": 27,
+  "colorsComplete": false
+ },
+ "14769": {
+  "name": "Tile Round 2 x 2 with Bottom Stud Holder",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 39,
+  "colorsComplete": false
+ },
+ "15068": {
+  "name": "Brick Curved 2 x 2 x 2/3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 46,
+  "colorsComplete": false
+ },
+ "15533": {
+  "name": "Brick Special 1 x 4 with Masonry Brick Profile",
+  "colors": [
+   0,
+   19,
+   28,
+   71,
+   72,
+   84,
+   92
+  ],
+  "colorCount": 10,
+  "colorsComplete": false
+ },
+ "15573": {
+  "name": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "22388": {
+  "name": "Brick Sloped 45° 1 x 1 x 2/3 Quadruple Convex [Pyramid]",
+  "colors": [
+   0,
+   4,
+   15,
+   19,
+   27,
+   28,
+   70,
+   71
+  ],
+  "colorCount": 21,
+  "colorsComplete": false
+ },
+ "22886": {
+  "name": "Brick 1 x 2 x 3 with Bottom Stud Holder",
+  "colors": [
+   0,
+   14,
+   15,
+   19,
+   27,
+   28,
+   70,
+   71
+  ],
+  "colorCount": 16,
+  "colorsComplete": false
+ },
+ "26601": {
+  "name": "Wedge Plate 2 x 2 Cut Corner",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 40,
+  "colorsComplete": false
+ },
+ "26603": {
+  "name": "Tile 2 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 30,
+  "colorsComplete": false
+ },
+ "30055": {
+  "name": "Fence Spindled 1 x 4 x 2 [2 Top Studs]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 17,
+  "colorsComplete": false
+ },
+ "30136": {
+  "name": "Brick Special 1 x 2 Palisade [aka Log]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 22,
+  "colorsComplete": false
+ },
+ "30165": {
+  "name": "Brick Curved 2 x 2, Two Top Studs",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 30,
+  "colorsComplete": false
+ },
+ "30363": {
+  "name": "Brick Sloped 18° 4 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 25,
+  "colorsComplete": false
+ },
+ "33291": {
+  "name": "Plant, Flower, Plate Round 1 x 1 with 4 Petals",
+  "colors": [
+   1,
+   2,
+   4,
+   14,
+   15,
+   25,
+   70,
+   71
+  ],
+  "colorCount": 25,
+  "colorsComplete": false
+ },
+ "41539": {
+  "name": "Plate 8 x 8",
+  "colors": [
+   0,
+   2,
+   4,
+   15,
+   19,
+   28,
+   71,
+   72
+  ],
+  "colorCount": 38,
+  "colorsComplete": false
+ },
+ "41769": {
+  "name": "Wedge Plate 4 x 2 Right",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 40,
+  "colorsComplete": false
+ },
+ "41770": {
+  "name": "Wedge Plate 4 x 2 Left",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 40,
+  "colorsComplete": false
+ },
+ "43722": {
+  "name": "Wedge Plate 3 x 2 Right",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 39,
+  "colorsComplete": false
+ },
+ "43723": {
+  "name": "Wedge Plate 3 x 2 Left",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 40,
+  "colorsComplete": false
+ },
+ "44728": {
+  "name": "Bracket 1 x 2 - 2 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 39,
+  "colorsComplete": false
+ },
+ "50950": {
+  "name": "Brick Curved 3 x 1 No Studs",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "54200": {
+  "name": "Brick Sloped 30° 1 x 1 x 2/3 (Cheese Slope)",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 62,
+  "colorsComplete": false
+ },
+ "60479": {
+  "name": "Plate 1 x 12",
+  "colors": [
+   0,
+   1,
+   4,
+   14,
+   15,
+   19,
+   71,
+   72
+  ],
+  "colorCount": 22,
+  "colorsComplete": false
+ },
+ "60592": {
+  "name": "Window 1 x 2 x 2 Flat Front",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 30,
+  "colorsComplete": false
+ },
+ "60593": {
+  "name": "Window 1 x 2 x 3 Flat Front",
+  "colors": [
+   0,
+   2,
+   4,
+   15,
+   19,
+   28,
+   71,
+   72
+  ],
+  "colorCount": 25,
+  "colorsComplete": false
+ },
+ "60594": {
+  "name": "Window 1 x 4 x 3 without Shutter Tabs",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 22,
+  "colorsComplete": false
+ },
+ "60596": {
+  "name": "Door Frame 1 x 4 x 6 Type 2",
+  "colors": [
+   0,
+   1,
+   4,
+   14,
+   15,
+   19,
+   71,
+   72
+  ],
+  "colorCount": 27,
+  "colorsComplete": false
+ },
+ "60601": {
+  "name": "Glass for Window 1 x 2 x 2 Flat",
+  "colors": [
+   1,
+   15,
+   19,
+   27,
+   71,
+   272,
+   288,
+   308
+  ],
+  "colorCount": 18,
+  "colorsComplete": false
+ },
+ "60602": {
+  "name": "Glass for Window 1 x 2 x 3 Flat Front",
+  "colors": [
+   0,
+   43,
+   47,
+   71,
+   308
+  ],
+  "colorCount": 9,
+  "colorsComplete": false
+ },
+ "60603": {
+  "name": "Glass for Window 1 x 4 x 3 [Opening]",
+  "colors": [
+   0,
+   43,
+   47,
+   71,
+   378
+  ],
+  "colorCount": 6,
+  "colorsComplete": true
+ },
+ "60623": {
+  "name": "Door 1 x 4 x 6 with 4 Panes and Stud Handle",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   25,
+   70
+  ],
+  "colorCount": 19,
+  "colorsComplete": false
+ },
+ "61678": {
+  "name": "Brick Curved 4 x 1 No Studs [Stud Holder with Asymmetric Ridges]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 24,
+  "colorsComplete": false
+ },
+ "63864": {
+  "name": "Tile 1 x 3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "85080": {
+  "name": "Brick Round Corner 2 x 2 Macaroni with Stud Notch and Reinforced Underside [New Style]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 38,
+  "colorsComplete": false
+ },
+ "85984": {
+  "name": "Brick Sloped 30° 1 x 2 x 2/3",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 49,
+  "colorsComplete": false
+ },
+ "87079": {
+  "name": "Tile 2 x 4 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 45,
+  "colorsComplete": false
+ },
+ "87081": {
+  "name": "Brick Round 4 x 4 Centre Hole",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   19,
+   72
+  ],
+  "colorCount": 18,
+  "colorsComplete": false
+ },
+ "87087": {
+  "name": "Brick Special 1 x 1 with Stud on 1 Side",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 40,
+  "colorsComplete": false
+ },
+ "93273": {
+  "name": "Brick Curved 4 x 1 Double, No Studs",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 41,
+  "colorsComplete": false
+ },
+ "98138": {
+  "name": "Tile Round 1 x 1",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 69,
+  "colorsComplete": false
+ },
+ "98283": {
+  "name": "Brick Special 1 x 2 with Masonry Brick Profile",
+  "colors": [
+   0,
+   4,
+   14,
+   15,
+   19,
+   28,
+   71,
+   72
+  ],
+  "colorCount": 24,
+  "colorsComplete": false
+ },
+ "99780": {
+  "name": "Bracket 1 x 2 - 1 x 2 Inverted",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 30,
+  "colorsComplete": false
+ },
+ "99781": {
+  "name": "Bracket 1 x 2 - 1 x 2",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 25,
+  "colorsComplete": false
+ },
+ "3245c": {
+  "name": "Brick 1 x 2 x 2 with Inside Stud Holder",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 26,
+  "colorsComplete": false
+ },
+ "2453b": {
+  "name": "Brick 1 x 1 x 5 with Solid Stud",
+  "colors": [
+   0,
+   1,
+   4,
+   14,
+   15,
+   19,
+   71,
+   72
+  ],
+  "colorCount": 33,
+  "colorsComplete": false
+ },
+ "2454a": {
+  "name": "Brick 1 x 2 x 5 with Blocked Open Studs and Bottom Stud Holder with Asymmetric Ridges",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 33,
+  "colorsComplete": false
+ },
+ "3070b": {
+  "name": "Tile 1 x 1 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 73,
+  "colorsComplete": false
+ },
+ "3069b": {
+  "name": "Tile 1 x 2 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 80,
+  "colorsComplete": false
+ },
+ "3068b": {
+  "name": "Tile 2 x 2 with Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 59,
+  "colorsComplete": false
+ },
+ "2412b": {
+  "name": "Tile Special 1 x 2 Grille with Bottom Groove",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 48,
+  "colorsComplete": false
+ },
+ "3040b": {
+  "name": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 54,
+  "colorsComplete": false
+ },
+ "4460b": {
+  "name": "Brick Sloped 75° 2 x 1 x 3 with Hollow Stud",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 31,
+  "colorsComplete": false
+ },
+ "3044c": {
+  "name": "Brick Sloped 45° 2 x 1 Double with Inside Stud Holder",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 16,
+  "colorsComplete": false
+ },
+ "3048c": {
+  "name": "Brick Sloped 45° 2 x 1 Triple with Ovoid Bottom Pin",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 24,
+  "colorsComplete": false
+ },
+ "3046a": {
+  "name": "Brick Sloped 45° 2 x 2 Double Concave",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 19,
+  "colorsComplete": false
+ },
+ "3747b": {
+  "name": "Brick Sloped Inverted 33° 3 x 2, Connections between Studs, Ovoid Bottom Pin",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 25,
+  "colorsComplete": false
+ },
+ "3062b": {
+  "name": "Brick Round 1 x 1 Open Stud",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 59,
+  "colorsComplete": false
+ },
+ "4032a": {
+  "name": "Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "3942c": {
+  "name": "Cone 2 x 2 x 2, Open Stud",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 42,
+  "colorsComplete": false
+ },
+ "3943b": {
+  "name": "Cone 4 x 4 x 2, Axle Hole [Plain]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 25,
+  "colorsComplete": false
+ },
+ "30367c": {
+  "name": "Brick Round 2 x 2 Dome Top, Hollow Stud",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 38,
+  "colorsComplete": false
+ },
+ "4865b": {
+  "name": "Panel 1 x 2 x 1 [Rounded Corners]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 39,
+  "colorsComplete": false
+ },
+ "4864b": {
+  "name": "Panel 1 x 2 x 2 [Hollow Studs]",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   19,
+   71
+  ],
+  "colorCount": 17,
+  "colorsComplete": false
+ },
+ "4215b": {
+  "name": "Panel 1 x 4 x 3 [Hollow Studs]",
+  "colors": [
+   0,
+   1,
+   4,
+   14,
+   15,
+   19,
+   28,
+   71
+  ],
+  "colorCount": 21,
+  "colorsComplete": false
+ },
+ "3794b": {
+  "name": "Plate Special 1 x 2 with 1 Stud with Groove (Jumper)",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 20,
+  "colorsComplete": false
+ },
+ "3957a": {
+  "name": "Antenna 1 x 4 with Rounded Top",
+  "colors": [
+   0,
+   1,
+   2,
+   4,
+   14,
+   15,
+   71,
+   72
+  ],
+  "colorCount": 29,
+  "colorsComplete": false
+ }
+}

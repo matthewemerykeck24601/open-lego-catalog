@@ -1,0 +1,24 @@
+{
+  "name": "imagidraft",
+  "private": true,
+  "type": "module",
+  "description": "ImagiDraft monorepo: design engine, parts library, renderer and the design-AI loop.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "parts:build": "tsx packages/parts/scripts/build-library.ts",
+    "design": "tsx apps/designer/src/cli.ts",
+    "demo": "tsx apps/designer/src/demo.ts",
+    "eval": "tsx apps/designer/src/eval/run-eval.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.20.0",
+    "typescript": "5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

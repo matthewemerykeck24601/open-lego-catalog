@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .venv/
 docs/parts.json.tmp
+node_modules/
+runs/
+*.tsbuildinfo
