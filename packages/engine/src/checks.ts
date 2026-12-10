@@ -273,7 +273,7 @@ export function checkColors(model: Model): Issue[] {
       issues.push({
         severity: "warning",
         code: "color-not-made",
-        message: `${def.id} "${def.name}" was not made in ${col.name}. Known colors: ${def.colors.map((c) => COLOR_BY_ID.get(c)?.name ?? c).join(", ")}.`,
+        message: `${def.id} "${def.name}" has not appeared in ${col.name} in any official set (Rebrickable inventories). Colors it was made in: ${def.colors.map((c) => COLOR_BY_ID.get(c)?.name ?? c).join(", ")}.`,
         parts: [p.uid],
       });
     }

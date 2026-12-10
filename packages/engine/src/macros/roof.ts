@@ -5,6 +5,23 @@
 import type { Model } from "../model.ts";
 import { emptyResult, packArea, packLine, placeAll, type MacroResult } from "../pack.ts";
 import type { Rotation } from "../types.ts";
+import { getPart, resolveColor } from "@imagidraft/parts";
+
+/** True unless set inventories show the part was never made in this color. */
+export function madeIn(part: string, color: string | number): boolean {
+  const def = getPart(part);
+  const id = resolveColor(color).id;
+  return !def.colorsComplete || def.colors.includes(id);
+}
+
+/** Keep the pieces that exist in the color; always keep a 1-wide piece so a row can be finished. */
+function tableFor(table: Map<number, string>, color: string | number, res: MacroResult): Map<number, string> | null {
+  const out = new Map([...table].filter(([, id]) => madeIn(id, color)));
+  const dropped = [...table.values()].filter((id) => !madeIn(id, color));
+  if (dropped.length) res.notes.push(`not made in ${resolveColor(color).name}: ${dropped.join(", ")}${out.size ? "; used the other sizes" : ""}`);
+  if (!out.has(1)) return out.size ? new Map([...out, [1, table.get(1)!]]) : null;
+  return out;
+}
 
 export interface RoofSpec {
   type: "gable" | "hip" | "flat";
@@ -57,6 +74,16 @@ export function buildRoof(model: Model, spec: RoofSpec): MacroResult {
   const group = spec.group ?? `roof:${spec.type}`;
   let { x0, z0, x1, z1 } = spec;
   if (x1 < x0 || z1 < z0) throw new Error("Roof footprint is empty.");
+  const SLOPES = tableFor(SLOPE_BY_WIDTH, spec.color, res) ?? SLOPE_BY_WIDTH;
+  const RIDGES = tableFor(RIDGE_BY_WIDTH, spec.color, res);
+  if (!RIDGES) res.notes.push("no ridge piece in this color: capped the ridge with plates and tiles");
+  const ridgeRow = (axis: "x" | "z", from: number, to: number, across: number, y: number, rot: Rotation, parity: number) => {
+    if (RIDGES) return row(model, axis, from, to, across, y, rot, parity, RIDGES, spec.color, group, res);
+    const cells: Array<[number, number]> = [];
+    for (let a = from; a <= to; a++) for (const b of [across, across + 1]) cells.push(axis === "x" ? [a, b] : [b, a]);
+    placeAll(model, packArea(cells, "plate", 0).map((p) => ({ ...p, y, color: spec.color, group })), res);
+    placeAll(model, packArea(cells, "tile", 1).map((p) => ({ ...p, y: y + 1, color: spec.color, group })), res);
+  };
 
   if (spec.type === "flat") {
     const cells: Array<[number, number]> = [];
@@ -89,8 +116,8 @@ export function buildRoof(model: Model, spec: RoofSpec): MacroResult {
       const y = spec.y + 3 * k;
       if (rem >= 4) {
         // A 2-deep slope's footprint starts at its min corner across the ridge.
-        row(model, ridge, a0, a1, lo, y, rotLow, k, SLOPE_BY_WIDTH, spec.color, group, res);
-        row(model, ridge, a0, a1, hi - 1, y, rotHigh, k + 1, SLOPE_BY_WIDTH, spec.color, group, res);
+        row(model, ridge, a0, a1, lo, y, rotLow, k, SLOPES, spec.color, group, res);
+        row(model, ridge, a0, a1, hi - 1, y, rotHigh, k + 1, SLOPES, spec.color, group, res);
         if (spec.gableColor !== undefined && rem > 4) {
           for (const end of [a0, a1]) {
             const cells: Array<[number, number]> = [];
@@ -99,7 +126,7 @@ export function buildRoof(model: Model, spec: RoofSpec): MacroResult {
           }
         }
       } else if (rem >= 2) {
-        row(model, ridge, a0, a1, lo, y, ridge === "x" ? 0 : 90, k, RIDGE_BY_WIDTH, spec.color, group, res);
+        ridgeRow(ridge, a0, a1, lo, y, ridge === "x" ? 0 : 90, k);
         break;
       } else break;
     }
@@ -107,6 +134,7 @@ export function buildRoof(model: Model, spec: RoofSpec): MacroResult {
   }
 
   // hip roof
+  if (!madeIn("3045", spec.color)) res.notes.push(`hip corner 3045 was not made in ${resolveColor(spec.color).name}; pick another roof color or a gable roof`);
   if ((x1 - x0 + 1) % 2) {
     x1 += 1;
     res.notes.push("odd roof width: extended 1 stud east");
@@ -136,12 +164,12 @@ export function buildRoof(model: Model, spec: RoofSpec): MacroResult {
         res,
       );
       if (w > 4) {
-        row(model, "x", ax0 + 2, ax1 - 2, az0, y, 180, k, SLOPE_BY_WIDTH, spec.color, group, res);
-        row(model, "x", ax0 + 2, ax1 - 2, az1 - 1, y, 0, k + 1, SLOPE_BY_WIDTH, spec.color, group, res);
+        row(model, "x", ax0 + 2, ax1 - 2, az0, y, 180, k, SLOPES, spec.color, group, res);
+        row(model, "x", ax0 + 2, ax1 - 2, az1 - 1, y, 0, k + 1, SLOPES, spec.color, group, res);
       }
       if (d > 4) {
-        row(model, "z", az0 + 2, az1 - 2, ax0, y, 90, k + 1, SLOPE_BY_WIDTH, spec.color, group, res);
-        row(model, "z", az0 + 2, az1 - 2, ax1 - 1, y, 270, k, SLOPE_BY_WIDTH, spec.color, group, res);
+        row(model, "z", az0 + 2, az1 - 2, ax0, y, 90, k + 1, SLOPES, spec.color, group, res);
+        row(model, "z", az0 + 2, az1 - 2, ax1 - 1, y, 270, k, SLOPES, spec.color, group, res);
       }
       continue;
     }
@@ -149,8 +177,8 @@ export function buildRoof(model: Model, spec: RoofSpec): MacroResult {
     if (w >= 2 && d >= 2) {
       // Parity 0 keeps 2-long ridge pieces at the ends, so each end also
       // rests on a studded slope next to the stud-less corner piece.
-      if (w >= d) row(model, "x", ax0, ax1, az0, y, 0, 0, RIDGE_BY_WIDTH, spec.color, group, res);
-      else row(model, "z", az0, az1, ax0, y, 90, 0, RIDGE_BY_WIDTH, spec.color, group, res);
+      if (w >= d) ridgeRow("x", ax0, ax1, az0, y, 0, 0);
+      else ridgeRow("z", az0, az1, ax0, y, 90, 0);
     }
     break;
   }

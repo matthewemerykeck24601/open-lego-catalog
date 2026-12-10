@@ -200,13 +200,23 @@ describe("macros", () => {
       openings: { south: [{ kind: "door", at: 4 }], east: [{ kind: "window", at: 3 }], north: [{ kind: "wide-window", at: 4 }] },
     });
     expect(r.skipped).toEqual([]);
-    const roof = buildRoof(m, { type: "gable", x0: 1, z0: 1, x1: 14, z1: 12, y: 18, color: "Dark Red", gableColor: "White" });
+    const roof = buildRoof(m, { type: "gable", x0: 1, z0: 1, x1: 14, z1: 12, y: 18, color: "Red", gableColor: "White" });
     expect(roof.skipped).toEqual([]);
     const rep = runChecks(m);
     expect(rep.errors).toEqual([]);
     expect(rep.warnings.filter((w) => w.code === "aligned-seams")).toEqual([]);
     const ids = new Set(m.list().map((p) => p.part));
     for (const id of ["60596", "60623", "60592", "60601", "60594", "60603", "3037", "3043"]) expect(ids.has(id), id).toBe(true);
+  });
+  it("caps the ridge with plates and tiles when no ridge piece exists in the color", () => {
+    const m = new Model();
+    base(m);
+    buildRoom(m, { x0: 2, z0: 2, x1: 9, z1: 7, courses: 3, color: "White" });
+    const r = buildRoof(m, { type: "gable", x0: 2, z0: 2, x1: 9, z1: 7, y: 9, color: "Dark Red" });
+    expect(r.notes.join(" ")).toContain("capped the ridge");
+    const rep = runChecks(m);
+    expect(rep.errors).toEqual([]);
+    expect(rep.warnings.filter((w) => w.code === "color-not-made")).toEqual([]);
   });
   it("builds a straight wall with a gap and a lintel", () => {
     const m = new Model();

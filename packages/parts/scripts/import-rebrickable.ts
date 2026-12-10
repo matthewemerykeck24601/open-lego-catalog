@@ -3,7 +3,12 @@
  * that already ships with the GitHub Pages catalog (docs/parts.json), and the
  * color table (with LDraw and BrickLink ids) from builder/data/catalog.json.
  *
- *   npx tsx packages/parts/scripts/import-rebrickable.ts
+ *   npx tsx packages/parts/scripts/import-rebrickable.ts [--inventory inventory_parts.csv.gz]
+ *
+ * With --inventory (Rebrickable's inventory_parts.csv.gz download), color
+ * availability is complete: every palette color the part appeared in, in any
+ * official set, plus how many set inventories used each color (a rough
+ * "how easy to buy" signal). Without it, the capped export is used.
  *
  * Writes packages/parts/data/availability.json and colors.json.
  * docs/parts.json lists at most 8 colors per part (colors_per_part_cap), so
@@ -11,6 +16,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import zlib from "node:zlib";
 import { partDrafts } from "../src/library.ts";
 
 const root = path.resolve(import.meta.dirname, "../../..");
@@ -45,6 +51,33 @@ for (const d of partDrafts()) {
     .map((i) => byName.get(String(rb.colors[i][0]).toLowerCase()))
     .filter((x): x is number => x !== undefined);
   availability[d.id] = { name, colors: [...new Set(ids)].sort((a, b) => a - b), colorCount, colorsComplete: colorCount <= cap };
+}
+
+// Full availability from set inventories, when given.
+const invIdx = process.argv.indexOf("--inventory");
+if (invIdx > 0) {
+  const want = new Set(partDrafts().map((d) => d.id));
+  const palette = new Set(colors.map((c: any) => c.id as number));
+  const seen = new Map<string, Map<number, number>>();
+  const text = zlib.gunzipSync(fs.readFileSync(process.argv[invIdx + 1])).toString("utf8");
+  for (const line of text.split("\n").slice(1)) {
+    const [, part, color, , spare] = line.split(",");
+    if (!want.has(part) || spare === "True") continue;
+    const c = Number(color);
+    if (!palette.has(c)) continue;
+    const m = seen.get(part) ?? new Map<number, number>();
+    m.set(c, (m.get(c) ?? 0) + 1);
+    seen.set(part, m);
+  }
+  for (const d of partDrafts()) {
+    const m = seen.get(d.id);
+    const a = availability[d.id];
+    if (!m || !a) continue;
+    a.colors = [...m.keys()].sort((x, y) => x - y);
+    (a as any).setCounts = Object.fromEntries([...m].sort((x, y) => y[1] - x[1]));
+    a.colorsComplete = true;
+  }
+  console.log(`inventory: full color lists for ${seen.size} parts`);
 }
 
 fs.mkdirSync(out, { recursive: true });
