@@ -187,7 +187,16 @@ interface Seller {
 
 Each run writes `metrics.json` (turns, tool calls, renders, input / cache read / cache write / output tokens, dollars, seconds) and the eval writes `summary.md`. `--max-usd` stops the eval when spend reaches a cap.
 
-Measured numbers go here once the first small eval has run.
+### First measured runs (2026-12-10)
+
+| run | mode | turns | tool calls | renders | output tokens | cache read | cache write | cost | time | result |
+|---|---|---|---|---|---|---|---|---|---|---|
+| dog house | draft | 2 | 5 | 0 | 721 | 16k | 17k | $0.10 | 7 s | 55 pieces, 0 errors |
+| red fire station with two garage doors | full | 9 | 20 | 2 | 9.3k | 199k | 14k | $0.29 | 90 s | 271 pieces, ~$41, look 4/5, score 0.88 |
+| medieval tower with arched windows | full | 11 | 24 | 3 | 9.1k | 248k | 15k | $0.30 | 82 s | 176 pieces, ~$19, look 5/5, score 0.96 |
+| small space shuttle | full | 9 | 15 | 2 | 9.3k | 211k | 13k | $0.29 | 90 s | 58 pieces, ~$5, look 3/5, score 0.80 |
+
+A full design costs about $0.30 and takes about 1.5 minutes; grading adds about $0.01. Prompt caching does most of the work: about 90% of input tokens are cache reads. Renders: `docs/img/eval1-*.png`. Weakest area so far: vehicles (the grader wanted engines, cockpit windows and a delta wing).
 
 ## Open decisions
 
