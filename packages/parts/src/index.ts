@@ -61,5 +61,31 @@ export function library(): PartsLibrary {
       "Part numbers, names and colors from Rebrickable (https://rebrickable.com), used with attribution. Geometry hand-entered for ImagiDraft v1; LDraw import planned (CC BY 4.0).",
     parts: PARTS,
     colors: COLORS,
+    themes: themesForClients(),
   };
+}
+
+export { THEMES, THEME_BY_ID, type ThemeDef } from "./themes.ts";
+export { RECIPES, type Recipe } from "./recipes.ts";
+export { PartIndex, themeColors, type SearchHit, type SearchOptions } from "./search.ts";
+import { PartIndex, themeColors } from "./search.ts";
+import { THEMES } from "./themes.ts";
+
+let index: PartIndex | null = null;
+/** Shared in-memory part index over the library. */
+export function partIndex(): PartIndex {
+  return (index ??= new PartIndex(PARTS));
+}
+
+/** Theme list for client pickers (the dropdown at the start of a session). */
+export function themesForClients() {
+  return THEMES.map((t) => ({
+    id: t.id,
+    label: t.label,
+    description: t.description,
+    colors: themeColors(t.id)
+      .filter((c) => COLOR_BY_ID.has(c.id))
+      .slice(0, 6)
+      .map((c) => ({ id: c.id, name: COLOR_BY_ID.get(c.id)!.name, rgb: COLOR_BY_ID.get(c.id)!.rgb })),
+  }));
 }

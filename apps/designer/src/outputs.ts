@@ -8,11 +8,13 @@ import type { RunResult } from "./loop.ts";
 export interface RunSummary {
   description: string;
   mode: string;
+  theme?: string;
   finished: boolean;
   stopReason: string;
   turns: number;
   toolCalls: number;
   renders: number;
+  partSearches: number;
   seconds: number;
   usage: RunResult["usage"];
   costUsd: number;
@@ -24,10 +26,11 @@ export interface RunSummary {
   optimizer: string[];
 }
 
-export async function writeRun(dir: string, r: RunResult, meta: { description: string; mode: string }, renderer: HeadlessRenderer | null): Promise<RunSummary> {
+export async function writeRun(dir: string, r: RunResult, meta: { description: string; mode: string; theme?: string }, renderer: HeadlessRenderer | null): Promise<RunSummary> {
   fs.mkdirSync(dir, { recursive: true });
   const { model: m, report } = optimize(r.session.model);
   m.meta.brief = r.brief;
+  m.meta.theme = meta.theme;
   const design = toDesignFile(m);
   fs.writeFileSync(path.join(dir, "design.json"), JSON.stringify(design, null, 1));
   const steps = generateInstructions(m).steps.map((s) => s.parts);
@@ -41,11 +44,13 @@ export async function writeRun(dir: string, r: RunResult, meta: { description: s
   const summary: RunSummary = {
     description: meta.description,
     mode: meta.mode,
+    theme: meta.theme,
     finished: r.finished,
     stopReason: r.stopReason,
     turns: r.turns.length,
     toolCalls: r.turns.reduce((s, t) => s + t.tools.length, 0),
     renders: r.session.renders,
+    partSearches: r.session.searches,
     seconds: Math.round(r.ms / 100) / 10,
     usage: r.usage,
     costUsd: Math.round(r.costUsd * 10000) / 10000,

@@ -12,6 +12,7 @@
     "title": { "type": "string" },
     "description": { "type": "string" },
     "brief": { "type": "string", "description": "The designer's brief (plain text)." },
+    "theme": { "type": "string", "description": "Theme the family picked at the start (id from the parts library's themes list, e.g. city, knights, space)." },
     "createdAt": { "type": "string", "format": "date-time" },
     "units": {
       "type": "object",

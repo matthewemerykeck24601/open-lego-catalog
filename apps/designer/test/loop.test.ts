@@ -7,7 +7,7 @@ import { systemPrompt } from "../src/prompt.ts";
 describe("design tools", () => {
   it("exposes JSON schemas for every tool", () => {
     const defs = toolDefinitions();
-    expect(defs.length).toBe(18);
+    expect(defs.length).toBe(19);
     for (const d of defs) expect(d.input_schema.type).toBe("object");
   });
   it("rejects invalid input instead of running it", async () => {

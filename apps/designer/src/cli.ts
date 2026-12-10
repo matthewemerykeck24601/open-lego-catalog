@@ -12,11 +12,11 @@ import { writeRun } from "./outputs.ts";
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { mode: { type: "string", default: "full" }, budget: { type: "string" }, out: { type: "string" }, "no-render": { type: "boolean", default: false }, quiet: { type: "boolean", default: false } },
+  options: { theme: { type: "string" }, mode: { type: "string", default: "full" }, budget: { type: "string" }, out: { type: "string" }, "no-render": { type: "boolean", default: false }, quiet: { type: "boolean", default: false } },
 });
 const description = positionals.join(" ").trim();
 if (!description) {
-  console.error('usage: cli.ts "<set description>" [--mode draft|full] [--budget 40] [--out dir]');
+  console.error('usage: cli.ts "<set description>" [--theme city|knights|space|homes|racing|trains|pirates|ninjas] [--mode draft|full] [--budget 40] [--out dir]');
   process.exit(2);
 }
 const mode = values.mode === "draft" ? "draft" : "full";
@@ -27,11 +27,12 @@ try {
     description,
     mode,
     budgetUsd: values.budget ? Number(values.budget) : undefined,
+    theme: values.theme,
     renderer,
     caller: new ApiCaller(values.quiet ? undefined : (t) => process.stdout.write(t)),
     log: (l) => console.log(l),
   });
-  const s = await writeRun(out, r, { description, mode }, renderer);
+  const s = await writeRun(out, r, { description, mode, theme: values.theme }, renderer);
   console.log(JSON.stringify(s, null, 1));
   console.log(`wrote ${out}`);
 } finally {

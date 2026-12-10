@@ -18,6 +18,7 @@ export interface EvalCase {
   features: string[];
   pieces: [number, number];
   budgetUsd: number;
+  theme?: string;
 }
 
 /** Which part categories/tags count as each feature. */
@@ -64,6 +65,26 @@ export function autoScore(c: EvalCase, model: Model, checks: CheckReport, pieces
     parts: c.features.length ? (c.features.length - missing.length) / c.features.length : 1,
     size: (inRange ? 0.5 : 0) + (inBudget ? 0.5 : 0),
     missingFeatures: missing,
+  };
+}
+
+/**
+ * How sophisticated the part usage is (reported next to the score, not in it):
+ *  distinct    - number of different part ids
+ *  special     - share of pieces that are not plain bricks, plates or tiles
+ *  detail      - share of pieces placed one by one (place_parts), not by macros
+ */
+export function sophistication(model: Model): { distinct: number; special: number; detail: number } {
+  const list = model.list().filter((p) => getPart(p.part).category !== "baseplate");
+  if (!list.length) return { distinct: 0, special: 0, detail: 0 };
+  const basic = (id: string) => {
+    const d = getPart(id);
+    return (d.category === "brick" || d.category === "plate" || d.category === "tile") && d.cells.length === d.size.w * d.size.d * d.size.h && d.render.kind === "cells";
+  };
+  return {
+    distinct: new Set(list.map((p) => p.part)).size,
+    special: Math.round((list.filter((p) => !basic(p.part)).length / list.length) * 100) / 100,
+    detail: Math.round((list.filter((p) => p.group === "detail").length / list.length) * 100) / 100,
   };
 }
 

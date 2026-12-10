@@ -12,6 +12,8 @@ export interface ModelMeta {
   description: string;
   brief?: string;
   budgetUsd?: number;
+  /** Design theme id (city, knights, space...). */
+  theme?: string;
 }
 
 export type AddResult = { ok: true; uid: string } | { ok: false; reason: string; conflicts: string[] };

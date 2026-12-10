@@ -482,9 +482,9 @@ rect("2450", "Wedge Plate 3 x 3 Cut Corner", "wedge", 3, 3, 1, { mask: (x, z) =>
 rect("26601", "Wedge Plate 2 x 2 Cut Corner", "wedge", 2, 2, 1, { mask: (x, z) => !(x === 1 && z === 1), tags: ["corner", "vehicle"] });
 
 // ---------------------------------------------------------------- brackets (side studs stored, not yet connected)
-rect("99781", "Bracket 1 x 2 - 1 x 2", "bracket", 2, 1, 1, { sideStuds: [[0.5, 3, 1], [1.5, 3, 1]], tags: ["bracket", "snot"], note: "Side studs are not connected by the v1 engine." });
-rect("99780", "Bracket 1 x 2 - 1 x 2 Inverted", "bracket", 2, 1, 1, { sideStuds: [[0.5, -2, 1], [1.5, -2, 1]], tags: ["bracket", "snot"], note: "Side studs are not connected by the v1 engine." });
-rect("44728", "Bracket 1 x 2 - 2 x 2", "bracket", 2, 1, 1, { sideStuds: [[0.5, 3, 1], [1.5, 3, 1], [0.5, 8, 1], [1.5, 8, 1]], tags: ["bracket", "snot"], note: "Side studs are not connected by the v1 engine." });
+rect("99781", "Bracket 1 x 2 - 1 x 2", "bracket", 2, 1, 1, { sideStuds: [[0.5, 3, 1], [1.5, 3, 1]], tags: ["bracket", "snot"], note: "Side studs are not connected yet: only use it on top-stud connections." });
+rect("99780", "Bracket 1 x 2 - 1 x 2 Inverted", "bracket", 2, 1, 1, { sideStuds: [[0.5, -2, 1], [1.5, -2, 1]], tags: ["bracket", "snot"], note: "Side studs are not connected yet: only use it on top-stud connections." });
+rect("44728", "Bracket 1 x 2 - 2 x 2", "bracket", 2, 1, 1, { sideStuds: [[0.5, 3, 1], [1.5, 3, 1], [0.5, 8, 1], [1.5, 8, 1]], tags: ["bracket", "snot"], note: "Side studs are not connected yet: only use it on top-stud connections." });
 
 // ---------------------------------------------------------------- special bricks and plates
 rect("4070", "Brick Special 1 x 1 with Headlight", "special", 1, 1, 3, { sideStuds: [[0.5, 1.5, 1]], tags: ["detail", "light", "vehicle"] });

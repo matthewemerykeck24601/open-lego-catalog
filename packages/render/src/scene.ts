@@ -14,6 +14,8 @@ export interface RenderPart {
   size: { w: number; d: number; h: number };
   cells: Array<[number, number, number]>;
   studs: Array<[number, number, number]>;
+  /** Studs on a side face (headlight bricks, brackets): drawn pointing outward. */
+  sideStuds?: Array<[number, number, number]>;
   render: { kind: string; profile?: Array<[number, number]>; topRadius?: number; style?: string; door?: boolean; openH?: number };
 }
 
@@ -210,7 +212,7 @@ export function buildScene(placements: RenderPlacement[], parts: Record<string, 
       const c = colors[cid];
       const col = new THREE.Color(`#${c?.rgb ?? "888888"}`);
       m = c?.transparent
-        ? new THREE.MeshStandardMaterial({ color: col, transparent: true, opacity: 0.45, roughness: 0.1, metalness: 0 })
+        ? new THREE.MeshStandardMaterial({ color: col, transparent: true, opacity: 0.62, roughness: 0.05, metalness: 0.1, emissive: col.clone().multiplyScalar(0.15) })
         : new THREE.MeshStandardMaterial({ color: col, roughness: 0.55, metalness: 0 });
       matCache.set(cid, m);
     }
@@ -244,6 +246,14 @@ export function buildScene(placements: RenderPlacement[], parts: Record<string, 
       list.push(new THREE.Matrix4().multiplyMatrices(holder.matrixWorld, m));
     }
     studMats.set(p.color, list);
+    // side studs: point along the outward normal of the face they sit on
+    for (const [sx, sy, sz] of def.sideStuds ?? []) {
+      const { w, d } = def.size;
+      const n = sz >= d ? [0, 0, 1] : sz <= 0 ? [0, 0, -1] : sx >= w ? [1, 0, 0] : [-1, 0, 0];
+      const m = new THREE.Matrix4().makeRotationFromQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(n[0], n[1], n[2])));
+      m.setPosition(sx - w / 2 + (n[0] * STUD_H) / 2, sy * PLATE, sz - d / 2 + (n[2] * STUD_H) / 2);
+      list.push(new THREE.Matrix4().multiplyMatrices(holder.matrixWorld, m));
+    }
     group.add(holder);
   }
   const studGeo = new THREE.CylinderGeometry(STUD_R, STUD_R, STUD_H, 12);

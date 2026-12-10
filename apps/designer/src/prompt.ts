@@ -2,7 +2,7 @@
  * System prompt for the set designer. Kept byte-stable across requests so
  * the tools + system prefix is served from the prompt cache.
  */
-import { COLORS, PARTS } from "@imagidraft/parts";
+import { COLORS, PARTS, THEME_BY_ID, partIndex, themeColors } from "@imagidraft/parts";
 
 function palette(): string {
   const rows = PARTS.filter((p) => p.category !== "baseplate").map((p) => {
@@ -28,7 +28,7 @@ export function systemPrompt(): string {
 # How to work
 1. Start with a short design brief in plain text: what the set is, footprint and height in studs, color scheme, the key features a child would expect, and a piece/price target that fits the budget.
 2. Build the big structure with macros: set_base, build_room / build_wall (with openings), add_roof, build_tower, fill_box, paint_layers.
-3. Add details with place_parts: trim, signs, lights, plants, fences, chimneys, cones, wedges. Details make it look like the real thing.
+3. Add details with place_parts: trim, signs, lights, plants, fences, chimneys, cones, wedges. Details make it look like the real thing. Use find_parts to look up the right special parts and building recipes for each feature ("engine", "cockpit", "awning", "battlements") instead of falling back to plain bricks.
 4. Check: check_connections, check_collisions, check_stability, check_price. Render with render_views and look hard at the images: does it read as the description? Fix what is wrong.
 5. Call finish_design when the model is connected, sturdy, within budget and looks right.
 
@@ -61,4 +61,31 @@ This is the fast preview step: write a 2-3 line brief, then block out the main s
 
 ${budget}
 This is the full design: write the brief, build it, add the details that make it recognisable, render and critique it at least once, fix problems, then finish.`;
+}
+
+/**
+ * Second system block: the theme the family picked (or none). Kept separate
+ * from the main prompt so the main prompt's cache is shared by every theme.
+ */
+export function themePrompt(theme?: string): string {
+  const t = theme ? THEME_BY_ID.get(theme) : undefined;
+  if (!t) return "# Theme\nNo theme was chosen. Design in whatever style best fits the description.";
+  const colors = themeColors(t.id)
+    .filter((c) => COLORS.some((x) => x.id === c.id))
+    .slice(0, 10)
+    .map((c) => `${COLORS.find((x) => x.id === c.id)!.name} ${(c.share * 100).toFixed(0)}%`)
+    .join(", ");
+  const parts = partIndex()
+    .themeParts(t.id, 30)
+    .map((p) => `${p.id} ${p.name}`)
+    .join("; ");
+  return `# Theme: ${t.label}
+The family chose the ${t.label} theme (${t.description}). Design the set as it would appear in that theme, even when the description is generic.
+
+${t.guidance}
+
+Colors used most in real ${t.label} sets (share of pieces): ${colors}. Prefer these unless the description asks for other colors.
+
+Palette parts most typical of real ${t.label} sets (most typical first): ${parts}.
+`;
 }

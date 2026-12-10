@@ -12,7 +12,7 @@ import { HeadlessRenderer } from "@imagidraft/render";
 import { fromDesignFile, runChecks } from "@imagidraft/engine";
 import { ApiCaller, costUsd, runDesign } from "../loop.ts";
 import { writeRun } from "../outputs.ts";
-import { autoScore, combine, gradeLook, type EvalCase } from "./score.ts";
+import { autoScore, combine, gradeLook, sophistication, type EvalCase } from "./score.ts";
 
 const { values } = parseArgs({
   options: {
@@ -22,6 +22,7 @@ const { values } = parseArgs({
     out: { type: "string" },
     "max-usd": { type: "string", default: "10" },
     "no-grade": { type: "boolean", default: false },
+    "no-theme": { type: "boolean", default: false },
   },
 });
 const all: EvalCase[] = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, "../../eval/cases.json"), "utf8")).cases;
@@ -49,8 +50,9 @@ try {
     console.log(`\n=== ${c.id}: ${c.prompt}`);
     const dir = path.join(out, c.id);
     try {
-      const r = await runDesign({ description: c.prompt, mode, budgetUsd: c.budgetUsd, renderer, caller: new ApiCaller(), log: (l) => console.log(l) });
-      const sum = await writeRun(dir, r, { description: c.prompt, mode }, renderer);
+      const theme = values["no-theme"] ? undefined : c.theme;
+      const r = await runDesign({ description: c.prompt, mode, budgetUsd: c.budgetUsd, theme, renderer, caller: new ApiCaller(), log: (l) => console.log(l) });
+      const sum = await writeRun(dir, r, { description: c.prompt, mode, theme }, renderer);
       const model = fromDesignFile(JSON.parse(fs.readFileSync(path.join(dir, "design.json"), "utf8")));
       const checks = runChecks(model);
       const garageGapOk = c.features.includes("garage") && (r.turns.some((t) => t.tools.some((x) => JSON.stringify(x.input).includes('"gap"'))) ?? false);
@@ -64,7 +66,7 @@ try {
         look = (g.grade.score - 1) / 4;
         gradeCost = costUsd(g.usage);
       }
-      const score = { ...auto, look, grader, total: combine({ ...auto, look }) };
+      const score = { ...auto, look, grader, total: combine({ ...auto, look }), sophistication: sophistication(model) };
       fs.writeFileSync(path.join(dir, "score.json"), JSON.stringify(score, null, 1));
       spent += sum.costUsd + gradeCost;
       rows.push({ id: c.id, ...sum, gradeCostUsd: Math.round(gradeCost * 10000) / 10000, score });
@@ -84,9 +86,9 @@ const avg = (f: (r: any) => number) => (ok.length ? ok.reduce((s, r) => s + f(r)
 const md = [
   `# Eval ${path.basename(out)} (${mode})`,
   "",
-  "| case | score | look | checks | parts | pieces | est. $ | turns | tools | renders | in tok | cache read | cache write | out tok | design $ | seconds |",
-  "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|",
-  ...ok.map((r) => `| ${r.id} | ${r.score.total} | ${r.score.grader?.score ?? "-"} | ${r.errors ? `${r.errors} err` : "ok"} | ${r.score.missingFeatures.length ? `missing ${r.score.missingFeatures.join(", ")}` : "all"} | ${r.pieces} | ${r.totalUsd} | ${r.turns} | ${r.toolCalls} | ${r.renders} | ${r.usage.input} | ${r.usage.cacheRead} | ${r.usage.cacheWrite} | ${r.usage.output} | ${r.costUsd.toFixed(3)} | ${r.seconds} |`),
+  "| case | theme | score | look | checks | parts | distinct | special | detail | searches | pieces | est. $ | turns | tools | renders | in tok | cache read | cache write | out tok | design $ | seconds |",
+  "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|",
+  ...ok.map((r) => `| ${r.id} | ${r.theme ?? "-"} | ${r.score.total} | ${r.score.grader?.score ?? "-"} | ${r.errors ? `${r.errors} err` : "ok"} | ${r.score.missingFeatures.length ? `missing ${r.score.missingFeatures.join(", ")}` : "all"} | ${r.score.sophistication.distinct} | ${r.score.sophistication.special} | ${r.score.sophistication.detail} | ${r.partSearches} | ${r.pieces} | ${r.totalUsd} | ${r.turns} | ${r.toolCalls} | ${r.renders} | ${r.usage.input} | ${r.usage.cacheRead} | ${r.usage.cacheWrite} | ${r.usage.output} | ${r.costUsd.toFixed(3)} | ${r.seconds} |`),
   "",
   `Average score ${avg((r) => r.score.total).toFixed(3)}, design cost $${avg((r) => r.costUsd).toFixed(3)} per set, ${avg((r) => r.seconds).toFixed(0)} s per set. Total spent $${spent.toFixed(2)}.`,
   ...rows.filter((r) => r.error).map((r) => `- ${r.id} failed: ${r.error}`),

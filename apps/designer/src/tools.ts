@@ -4,7 +4,7 @@
  * code against the session's model.
  */
 import { z } from "zod";
-import { COLORS, getPart, resolveColor } from "@imagidraft/parts";
+import { COLORS, getPart, partIndex, resolveColor, type ColorDef } from "@imagidraft/parts";
 import {
   FACING_TO_ROT,
   Model,
@@ -152,6 +152,12 @@ export const schemas = {
     uids: z.array(z.string()).optional(),
     box: z.object({ min: z.tuple([z.number(), z.number(), z.number()]), max: z.tuple([z.number(), z.number(), z.number()]) }).optional().describe("Remove everything in [min, max) (x, y, z)."),
   }),
+  find_parts: z.object({
+    query: z.string().describe('What you need, in plain words: "engine nozzle", "cockpit", "wing", "arched window", "garden fence", "roof ridge".'),
+    category: z.string().optional().describe("Optional category filter, e.g. slope, wedge, round, tile, window, arch, plant."),
+    color: Color.optional().describe("Only rank parts that were made in this color first."),
+    limit: z.number().int().min(1).max(20).optional(),
+  }),
   describe_layer: z.object({
     y: z.number().int().describe("Plate level to slice."),
     x0: z.number().int().optional(),
@@ -186,6 +192,7 @@ const DESCRIPTIONS: Record<ToolName, string> = {
   paint_layers: "Sculpt free-form shapes layer by layer from character grids (one character per stud). Each color region becomes bricks/plates with overlapping seams. Best for vehicles, animals, statues and curved outlines.",
   place_parts: "Place individual parts for details (slopes, tiles, round parts, plants, fences, cones, wedges...). Each placement is checked for collisions.",
   remove_parts: "Remove parts by uid or by box.",
+  find_parts: "Search the parts palette and building recipes by what you need. Ranks by relevance, fit with the chosen theme, how common the part is in real sets, and (if given) whether it exists in the color. Use it before detailing to find the right special parts.",
   describe_layer: "Text slice of the model at one plate level: a top-down grid showing which cells are filled, to check alignment.",
   check_collisions: "Report overlapping parts.",
   check_connections: "Report parts that are not attached to anything and groups not connected to the base.",
@@ -220,17 +227,20 @@ export interface ToolOutcome {
 export class DesignSession {
   model = new Model();
   budgetUsd?: number;
+  theme?: string;
+  searches = 0;
   renders = 0;
   lastRender?: Buffer;
   finishAttempts = 0;
 
   constructor(
     private renderer: HeadlessRenderer | null,
-    opts: { title?: string; description?: string; budgetUsd?: number } = {},
+    opts: { title?: string; description?: string; budgetUsd?: number; theme?: string } = {},
   ) {
     this.model.meta.title = opts.title ?? "Untitled";
     this.model.meta.description = opts.description ?? "";
     this.budgetUsd = opts.budgetUsd;
+    this.theme = opts.theme;
   }
 
   async call(name: string, raw: unknown): Promise<ToolOutcome> {
@@ -290,6 +300,21 @@ export class DesignSession {
         for (const u of a.uids ?? []) if (m.remove(u)) n++;
         if (a.box) for (const u of m.inBox(a.box.min, a.box.max)) if (getPart(m.placements.get(u)!.part).category !== "baseplate" && m.remove(u)) n++;
         return ok(`removed ${n} parts. ${this.status()}`);
+      }
+      case "find_parts": {
+        this.searches++;
+        let color: ColorDef | undefined;
+        if (a.color) color = resolveColor(a.color);
+        const idx = partIndex();
+        const hits = idx.search(a.query, { theme: this.theme, color, category: a.category, limit: a.limit ?? 10 });
+        const lines = hits.map((h) => {
+          const p = h.part;
+          const made = h.madeInColor === false ? ` NOT made in ${color!.name}` : "";
+          const fit = this.theme && h.themeFit > 0 ? `, ${this.theme} fit ${h.themeFit.toFixed(2)}` : "";
+          return `${p.id} | ${p.category} | ${p.size.w}x${p.size.d}x${p.size.h} | ${p.name}${p.note ? ` - ${p.note}` : ""} | ${p.studs.length} studs on top, ~$${p.priceUsd.toFixed(2)}${fit}${made}`;
+        });
+        const recipes = idx.recipes(a.query, this.theme).map((r) => `* ${r.title}: ${r.how} (parts ${r.parts.join(", ")})`);
+        return ok([`Parts for "${a.query}" (id | category | w x d x h | name):`, ...(lines.length ? lines : ["(no matching parts)"]), ...(recipes.length ? ["Recipes:", ...recipes] : [])].join("\n"));
       }
       case "describe_layer":
         return ok(this.layerText(a));

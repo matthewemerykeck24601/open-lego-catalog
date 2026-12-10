@@ -57,7 +57,7 @@ export class HeadlessRenderer {
     for (const p of placements) {
       if (parts[p.part]) continue;
       const d = getPart(p.part);
-      parts[p.part] = { id: d.id, category: d.category, size: d.size, cells: d.cells, studs: d.studs, render: d.render as RenderPart["render"] };
+      parts[p.part] = { id: d.id, category: d.category, size: d.size, cells: d.cells, studs: d.studs, sideStuds: d.sideStuds, render: d.render as RenderPart["render"] };
     }
     const colors: Record<number, RenderColor> = {};
     for (const c of COLORS) colors[c.id] = { id: c.id, rgb: c.rgb, transparent: c.transparent };

@@ -55,6 +55,17 @@ Sources and licences:
 
 Growing to 300-800 parts means adding rows to `library.ts` (or generating them from LDraw) and re-running `npm run parts:build`, which writes `packages/parts/data/parts-v1.json` for clients.
 
+### Themes and part search
+
+At the start of a session the family picks a theme from a dropdown: City, Knights & Castles, Space, Homes & Village, Race Cars, Trains, Pirates, Ninjas & Dragons (or none). Themes are defined in `packages/parts/src/themes.ts` and measured from real sets by `scripts/import-themes.ts`. For every theme it scores each part by how common and how typical it is in that theme's sets (share of sets using it x log of its lift over all sets), and lists the theme's main colors. Results are in `data/themes.json`, including the most typical parts that are *not* in the library yet: the shopping list for growing it.
+
+The theme steers the designer in two ways:
+
+- a second system block (after the main prompt, with its own cache breakpoint, so the main prompt's cache is shared by every theme) with the theme's design guidance, its real color mix and the palette parts most typical of it;
+- `find_parts`, a search tool over the library and a small recipe library (`src/recipes.ts`: jet engines, cockpits, wings, battlements, awnings, garages...). It ranks parts by keyword relevance (BM25 over names, tags, notes and a table of what parts are used for) blended with theme fit, how many official sets use the part, and whether it was made in the requested color. It runs in memory on our server; no external search or embedding service. With search in place, the library can grow to hundreds of parts while the prompt keeps a fixed size.
+
+Clients get the theme list (id, label, description, 6 swatch colors) in `parts-v1.json` under `themes`, and send the chosen id with the design request; it is stored in the design file as `theme`.
+
 ## Layer 2: design tools and the Claude loop
 
 Claude is the set designer; the engine is the engineer. Claude never writes thousands of coordinates. It writes a short brief, then calls tools:
@@ -70,6 +81,7 @@ Claude is the set designer; the engine is the engineer. Claude never writes thou
 | `fill_box` | floors, platforms and solid blocks from bricks, plates or tiles |
 | `paint_layers` | free-form sculpting from per-layer character grids (vehicles, animals) |
 | `place_parts` | details, one collision-checked part at a time |
+| `find_parts` | search parts and building recipes by need ("engine", "cockpit"), ranked by relevance, theme fit, popularity and color |
 | `remove_parts`, `describe_layer` | edit, and a text slice of one layer |
 | `check_collisions`, `check_connections`, `check_stability`, `check_price` | the checks |
 | `render_views` | a 2x2 grid of rendered views returned as an image, so Claude can critique its model visually |
@@ -157,7 +169,8 @@ Build-along: show parts from steps 1..n-1 normally, the parts of step n dropping
 ## Server API (next, `apps/server`)
 
 ```
-POST /designs            { description, image?, mode: "draft" | "full", budgetUsd? }  -> 202 { id }
+GET  /themes             theme picker list (also in parts-v1.json)
+POST /designs            { description, theme?, image?, mode: "draft" | "full", budgetUsd? }  -> 202 { id }
 GET  /designs/:id/events  server-sent events: brief, tool progress, preview renders, done
 GET  /designs/:id         design file (format above)
 POST /designs/:id/fit-budget { budgetUsd }

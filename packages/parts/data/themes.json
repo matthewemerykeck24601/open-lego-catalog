@@ -1,0 +1,9278 @@
+{
+ "source": "Rebrickable set inventories (sets with 50+ parts)",
+ "generatedAt": "2026-12-10",
+ "themes": {
+  "city": {
+   "sets": 995,
+   "libraryScores": [
+    [
+     "3710",
+     1.109
+    ],
+    [
+     "3023",
+     1.059
+    ],
+    [
+     "2412b",
+     1.04
+    ],
+    [
+     "3020",
+     1.017
+    ],
+    [
+     "2432",
+     0.94
+    ],
+    [
+     "3022",
+     0.875
+    ],
+    [
+     "3666",
+     0.858
+    ],
+    [
+     "6141",
+     0.852
+    ],
+    [
+     "3004",
+     0.831
+    ],
+    [
+     "3010",
+     0.824
+    ],
+    [
+     "3795",
+     0.808
+    ],
+    [
+     "3024",
+     0.785
+    ],
+    [
+     "3069b",
+     0.762
+    ],
+    [
+     "2431",
+     0.743
+    ],
+    [
+     "3021",
+     0.729
+    ],
+    [
+     "3460",
+     0.6
+    ],
+    [
+     "3062b",
+     0.596
+    ],
+    [
+     "3009",
+     0.588
+    ],
+    [
+     "3068b",
+     0.564
+    ],
+    [
+     "3005",
+     0.559
+    ],
+    [
+     "3034",
+     0.551
+    ],
+    [
+     "3001",
+     0.52
+    ],
+    [
+     "3003",
+     0.515
+    ],
+    [
+     "4162",
+     0.514
+    ],
+    [
+     "3623",
+     0.509
+    ],
+    [
+     "6636",
+     0.491
+    ],
+    [
+     "3070b",
+     0.488
+    ],
+    [
+     "3031",
+     0.471
+    ],
+    [
+     "3660",
+     0.452
+    ],
+    [
+     "54200",
+     0.451
+    ],
+    [
+     "4477",
+     0.435
+    ],
+    [
+     "3032",
+     0.432
+    ],
+    [
+     "98138",
+     0.417
+    ],
+    [
+     "3622",
+     0.417
+    ],
+    [
+     "3040b",
+     0.416
+    ],
+    [
+     "3665",
+     0.412
+    ],
+    [
+     "3832",
+     0.411
+    ],
+    [
+     "2877",
+     0.401
+    ],
+    [
+     "2437",
+     0.38
+    ],
+    [
+     "85984",
+     0.378
+    ],
+    [
+     "4070",
+     0.369
+    ],
+    [
+     "3039",
+     0.369
+    ],
+    [
+     "2445",
+     0.355
+    ],
+    [
+     "87079",
+     0.353
+    ],
+    [
+     "3008",
+     0.332
+    ],
+    [
+     "3002",
+     0.304
+    ],
+    [
+     "15068",
+     0.292
+    ],
+    [
+     "2456",
+     0.28
+    ],
+    [
+     "3037",
+     0.275
+    ],
+    [
+     "2465",
+     0.273
+    ],
+    [
+     "3035",
+     0.272
+    ],
+    [
+     "4032a",
+     0.271
+    ],
+    [
+     "3245c",
+     0.27
+    ],
+    [
+     "3941",
+     0.258
+    ],
+    [
+     "93273",
+     0.256
+    ],
+    [
+     "3958",
+     0.245
+    ],
+    [
+     "4286",
+     0.24
+    ],
+    [
+     "44728",
+     0.239
+    ],
+    [
+     "4740",
+     0.222
+    ],
+    [
+     "2420",
+     0.215
+    ],
+    [
+     "4865b",
+     0.204
+    ],
+    [
+     "4589",
+     0.195
+    ],
+    [
+     "15573",
+     0.192
+    ],
+    [
+     "11477",
+     0.191
+    ],
+    [
+     "63864",
+     0.189
+    ],
+    [
+     "6111",
+     0.185
+    ],
+    [
+     "3957a",
+     0.184
+    ],
+    [
+     "6112",
+     0.182
+    ],
+    [
+     "3033",
+     0.178
+    ],
+    [
+     "3036",
+     0.176
+    ],
+    [
+     "3030",
+     0.172
+    ],
+    [
+     "60479",
+     0.168
+    ],
+    [
+     "2454a",
+     0.155
+    ],
+    [
+     "3298",
+     0.153
+    ],
+    [
+     "60596",
+     0.153
+    ],
+    [
+     "99780",
+     0.152
+    ],
+    [
+     "6091",
+     0.15
+    ],
+    [
+     "3029",
+     0.149
+    ],
+    [
+     "2357",
+     0.146
+    ],
+    [
+     "60601",
+     0.146
+    ],
+    [
+     "60594",
+     0.146
+    ],
+    [
+     "3028",
+     0.13
+    ],
+    [
+     "3633",
+     0.128
+    ],
+    [
+     "87087",
+     0.126
+    ],
+    [
+     "4215b",
+     0.12
+    ],
+    [
+     "50950",
+     0.106
+    ],
+    [
+     "30136",
+     0.106
+    ],
+    [
+     "26603",
+     0.106
+    ],
+    [
+     "3007",
+     0.102
+    ],
+    [
+     "3006",
+     0.096
+    ],
+    [
+     "30363",
+     0.091
+    ],
+    [
+     "3794b",
+     0.089
+    ],
+    [
+     "3747b",
+     0.087
+    ],
+    [
+     "41770",
+     0.079
+    ],
+    [
+     "4864b",
+     0.076
+    ],
+    [
+     "3185",
+     0.073
+    ],
+    [
+     "4150",
+     0.073
+    ],
+    [
+     "3297",
+     0.072
+    ],
+    [
+     "41539",
+     0.071
+    ],
+    [
+     "99781",
+     0.07
+    ],
+    [
+     "14716",
+     0.069
+    ],
+    [
+     "3038",
+     0.068
+    ],
+    [
+     "3942c",
+     0.067
+    ],
+    [
+     "14769",
+     0.065
+    ],
+    [
+     "43723",
+     0.06
+    ],
+    [
+     "3939",
+     0.059
+    ],
+    [
+     "30165",
+     0.058
+    ],
+    [
+     "87081",
+     0.058
+    ],
+    [
+     "41769",
+     0.055
+    ],
+    [
+     "43722",
+     0.054
+    ],
+    [
+     "60603",
+     0.054
+    ],
+    [
+     "2453b",
+     0.053
+    ],
+    [
+     "30367c",
+     0.052
+    ],
+    [
+     "22886",
+     0.051
+    ],
+    [
+     "3867",
+     0.049
+    ],
+    [
+     "4460b",
+     0.045
+    ],
+    [
+     "98283",
+     0.043
+    ],
+    [
+     "4216",
+     0.042
+    ],
+    [
+     "3659",
+     0.039
+    ],
+    [
+     "2653",
+     0.035
+    ],
+    [
+     "26601",
+     0.035
+    ],
+    [
+     "3471",
+     0.034
+    ],
+    [
+     "60592",
+     0.03
+    ],
+    [
+     "3455",
+     0.029
+    ],
+    [
+     "6064",
+     0.028
+    ],
+    [
+     "2450",
+     0.025
+    ],
+    [
+     "85080",
+     0.021
+    ],
+    [
+     "3045",
+     0.018
+    ],
+    [
+     "30055",
+     0.017
+    ],
+    [
+     "3307",
+     0.017
+    ],
+    [
+     "60623",
+     0.016
+    ],
+    [
+     "15533",
+     0.016
+    ],
+    [
+     "3308",
+     0.015
+    ],
+    [
+     "61678",
+     0.015
+    ],
+    [
+     "60593",
+     0.013
+    ],
+    [
+     "3043",
+     0.012
+    ],
+    [
+     "3300",
+     0.012
+    ],
+    [
+     "3299",
+     0.011
+    ],
+    [
+     "3943b",
+     0.011
+    ],
+    [
+     "6191",
+     0.01
+    ],
+    [
+     "60602",
+     0.007
+    ],
+    [
+     "3044c",
+     0.007
+    ],
+    [
+     "3046a",
+     0.006
+    ],
+    [
+     "6182",
+     0.006
+    ],
+    [
+     "2339",
+     0.005
+    ],
+    [
+     "4161",
+     0.005
+    ],
+    [
+     "4490",
+     0.003
+    ],
+    [
+     "22388",
+     0.003
+    ],
+    [
+     "3811",
+     0.002
+    ],
+    [
+     "3048c",
+     0.001
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.864,
+     "lift": 1.4
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.899,
+     "lift": 1.3
+    },
+    {
+     "id": "2412b",
+     "name": "Tile Special 1 x 2 Grille with Bottom Groove",
+     "inLibrary": true,
+     "share": 0.679,
+     "lift": 1.9
+    },
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.839,
+     "lift": 1.3
+    },
+    {
+     "id": "2432",
+     "name": "Tile Special 1 x 2 with Handle",
+     "inLibrary": true,
+     "share": 0.475,
+     "lift": 2.9
+    },
+    {
+     "id": "3022",
+     "name": "Plate 2 x 2",
+     "inLibrary": true,
+     "share": 0.759,
+     "lift": 1.2
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.658,
+     "lift": 1.5
+    },
+    {
+     "id": "6141",
+     "name": "Plate Round 1 x 1 with Solid Stud",
+     "inLibrary": true,
+     "share": 0.725,
+     "lift": 1.3
+    },
+    {
+     "id": "3004",
+     "name": "Brick 1 x 2",
+     "inLibrary": true,
+     "share": 0.702,
+     "lift": 1.3
+    },
+    {
+     "id": "3010",
+     "name": "Brick 1 x 4",
+     "inLibrary": true,
+     "share": 0.635,
+     "lift": 1.5
+    },
+    {
+     "id": "3795",
+     "name": "Plate 2 x 6",
+     "inLibrary": true,
+     "share": 0.645,
+     "lift": 1.4
+    },
+    {
+     "id": "3822",
+     "name": "Door 1 x 3 x 1 Left",
+     "inLibrary": false,
+     "share": 0.265,
+     "lift": 7.2
+    },
+    {
+     "id": "3821",
+     "name": "Door 1 x 3 x 1 Right",
+     "inLibrary": false,
+     "share": 0.264,
+     "lift": 7.2
+    },
+    {
+     "id": "3024",
+     "name": "Plate 1 x 1",
+     "inLibrary": true,
+     "share": 0.628,
+     "lift": 1.4
+    },
+    {
+     "id": "3069b",
+     "name": "Tile 1 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.64,
+     "lift": 1.3
+    },
+    {
+     "id": "2431",
+     "name": "Tile 1 x 4 with Groove",
+     "inLibrary": true,
+     "share": 0.578,
+     "lift": 1.4
+    },
+    {
+     "id": "3021",
+     "name": "Plate 2 x 3",
+     "inLibrary": true,
+     "share": 0.643,
+     "lift": 1.2
+    },
+    {
+     "id": "6014b",
+     "name": "Wheel 11 x 12 with Hole Notched for Wheels Holder Pin",
+     "inLibrary": false,
+     "share": 0.243,
+     "lift": 5.2
+    },
+    {
+     "id": "3823",
+     "name": "Windscreen 2 x 4 x 2",
+     "inLibrary": false,
+     "share": 0.243,
+     "lift": 5
+    },
+    {
+     "id": "3460",
+     "name": "Plate 1 x 8",
+     "inLibrary": true,
+     "share": 0.463,
+     "lift": 1.5
+    },
+    {
+     "id": "3062b",
+     "name": "Brick Round 1 x 1 Open Stud",
+     "inLibrary": true,
+     "share": 0.488,
+     "lift": 1.3
+    },
+    {
+     "id": "3009",
+     "name": "Brick 1 x 6",
+     "inLibrary": true,
+     "share": 0.454,
+     "lift": 1.5
+    },
+    {
+     "id": "3068b",
+     "name": "Tile 2 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.476,
+     "lift": 1.3
+    },
+    {
+     "id": "3005",
+     "name": "Brick 1 x 1",
+     "inLibrary": true,
+     "share": 0.509,
+     "lift": 1.1
+    },
+    {
+     "id": "3034",
+     "name": "Plate 2 x 8",
+     "inLibrary": true,
+     "share": 0.458,
+     "lift": 1.3
+    },
+    {
+     "id": "3001",
+     "name": "Brick 2 x 4",
+     "inLibrary": true,
+     "share": 0.448,
+     "lift": 1.2
+    },
+    {
+     "id": "3003",
+     "name": "Brick 2 x 2",
+     "inLibrary": true,
+     "share": 0.461,
+     "lift": 1.2
+    },
+    {
+     "id": "4162",
+     "name": "Tile 1 x 8 with Groove",
+     "inLibrary": true,
+     "share": 0.361,
+     "lift": 1.7
+    },
+    {
+     "id": "4488",
+     "name": "Plate Special 2 x 2 with Wheel Holder",
+     "inLibrary": false,
+     "share": 0.184,
+     "lift": 5.9
+    },
+    {
+     "id": "3623",
+     "name": "Plate 1 x 3",
+     "inLibrary": true,
+     "share": 0.465,
+     "lift": 1.1
+    },
+    {
+     "id": "52031",
+     "name": "Brick Wedged, Curved Triple 4 x 6 x 2/3 with 4 Studs",
+     "inLibrary": false,
+     "share": 0.19,
+     "lift": 5.2
+    },
+    {
+     "id": "4624",
+     "name": "Wheel 8 x 6",
+     "inLibrary": false,
+     "share": 0.191,
+     "lift": 5
+    },
+    {
+     "id": "4079",
+     "name": "Seat / Chair 2 x 2",
+     "inLibrary": false,
+     "share": 0.204,
+     "lift": 4.3
+    },
+    {
+     "id": "6636",
+     "name": "Tile 1 x 6 with Groove",
+     "inLibrary": true,
+     "share": 0.386,
+     "lift": 1.4
+    },
+    {
+     "id": "50745",
+     "name": "Wheel Arch, Mudguard 4 x 2 1/2 x 2 with 2 x 2 Plate",
+     "inLibrary": false,
+     "share": 0.171,
+     "lift": 6.3
+    },
+    {
+     "id": "3070b",
+     "name": "Tile 1 x 1 with Groove",
+     "inLibrary": true,
+     "share": 0.413,
+     "lift": 1.3
+    },
+    {
+     "id": "3031",
+     "name": "Plate 4 x 4",
+     "inLibrary": true,
+     "share": 0.393,
+     "lift": 1.3
+    },
+    {
+     "id": "4865a",
+     "name": "Panel 1 x 2 x 1 [Square Corners]",
+     "inLibrary": false,
+     "share": 0.225,
+     "lift": 3.1
+    },
+    {
+     "id": "4079b",
+     "name": "Seat / Chair 2 x 2 with Center Sprue Mark",
+     "inLibrary": false,
+     "share": 0.207,
+     "lift": 3.6
+    },
+    {
+     "id": "3660",
+     "name": "Brick Sloped Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+     "inLibrary": true,
+     "share": 0.35,
+     "lift": 1.4
+    },
+    {
+     "id": "54200",
+     "name": "Brick Sloped 30° 1 x 1 x 2/3 (Cheese Slope)",
+     "inLibrary": true,
+     "share": 0.436,
+     "lift": 1
+    },
+    {
+     "id": "3788",
+     "name": "Wheel Arch, Mudguard 2 x 4 Studded",
+     "inLibrary": false,
+     "share": 0.147,
+     "lift": 7.3
+    },
+    {
+     "id": "6015",
+     "name": "Tyre 21 x 12 with Offset Tread Small Wide",
+     "inLibrary": false,
+     "share": 0.145,
+     "lift": 7.3
+    },
+    {
+     "id": "6157",
+     "name": "Plate Special 2 x 2 with Wheels Holder Wide",
+     "inLibrary": false,
+     "share": 0.164,
+     "lift": 5.4
+    },
+    {
+     "id": "4477",
+     "name": "Plate 1 x 10",
+     "inLibrary": true,
+     "share": 0.316,
+     "lift": 1.6
+    },
+    {
+     "id": "4083",
+     "name": "Bar 1 x 4 x 2 with Studs",
+     "inLibrary": false,
+     "share": 0.168,
+     "lift": 5
+    },
+    {
+     "id": "3032",
+     "name": "Plate 4 x 6",
+     "inLibrary": true,
+     "share": 0.357,
+     "lift": 1.3
+    },
+    {
+     "id": "3794a",
+     "name": "Plate Special 1 x 2 with 1 Stud without Groove (Jumper)",
+     "inLibrary": false,
+     "share": 0.249,
+     "lift": 2.3
+    },
+    {
+     "id": "98138",
+     "name": "Tile Round 1 x 1",
+     "inLibrary": true,
+     "share": 0.355,
+     "lift": 1.3
+    },
+    {
+     "id": "3622",
+     "name": "Brick 1 x 3",
+     "inLibrary": true,
+     "share": 0.358,
+     "lift": 1.2
+    },
+    {
+     "id": "3040b",
+     "name": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+     "inLibrary": true,
+     "share": 0.369,
+     "lift": 1.2
+    },
+    {
+     "id": "3665",
+     "name": "Brick Sloped Inverted 45° 2 x 1",
+     "inLibrary": true,
+     "share": 0.335,
+     "lift": 1.3
+    },
+    {
+     "id": "3832",
+     "name": "Plate 2 x 10",
+     "inLibrary": true,
+     "share": 0.315,
+     "lift": 1.5
+    },
+    {
+     "id": "2877",
+     "name": "Brick Special 1 x 2 with Grille",
+     "inLibrary": true,
+     "share": 0.25,
+     "lift": 2
+    },
+    {
+     "id": "45677",
+     "name": "Brick Wedged, Curved Triple 4 x 4 x 2/3, 2 Studs",
+     "inLibrary": false,
+     "share": 0.155,
+     "lift": 4.6
+    },
+    {
+     "id": "2437",
+     "name": "Windscreen 3 x 4 x 1 1/3 with 2 Studs on Top",
+     "inLibrary": true,
+     "share": 0.135,
+     "lift": 6.1
+    },
+    {
+     "id": "85984",
+     "name": "Brick Sloped 30° 1 x 2 x 2/3",
+     "inLibrary": true,
+     "share": 0.349,
+     "lift": 1.1
+    },
+    {
+     "id": "2540",
+     "name": "Plate Special 1 x 2 Side Handle [Free Ends]",
+     "inLibrary": false,
+     "share": 0.292,
+     "lift": 1.4
+    },
+    {
+     "id": "4070",
+     "name": "Brick Special 1 x 1 with Headlight",
+     "inLibrary": true,
+     "share": 0.318,
+     "lift": 1.2
+    },
+    {
+     "id": "3039",
+     "name": "Brick Sloped 45° 2 x 2",
+     "inLibrary": true,
+     "share": 0.336,
+     "lift": 1.1
+    },
+    {
+     "id": "87697",
+     "name": "Tyre 21 x 12 with Offset Tread Small Wide and Center Band",
+     "inLibrary": false,
+     "share": 0.141,
+     "lift": 5
+    },
+    {
+     "id": "2445",
+     "name": "Plate 2 x 12",
+     "inLibrary": true,
+     "share": 0.251,
+     "lift": 1.7
+    },
+    {
+     "id": "87079",
+     "name": "Tile 2 x 4 with Groove",
+     "inLibrary": true,
+     "share": 0.316,
+     "lift": 1.2
+    },
+    {
+     "id": "6014a",
+     "name": "Wheel 11 x 12 with Hole Round for Wheels Holder Pin",
+     "inLibrary": false,
+     "share": 0.105,
+     "lift": 8.9
+    },
+    {
+     "id": "3641",
+     "name": "Tyre 15 x 6 Offset Tread Small",
+     "inLibrary": false,
+     "share": 0.138,
+     "lift": 4.7
+    },
+    {
+     "id": "4213",
+     "name": "Hinge Vehicle Roof 4 x 4",
+     "inLibrary": false,
+     "share": 0.126,
+     "lift": 5.5
+    },
+    {
+     "id": "4315",
+     "name": "Hinge Vehicle Roof Holder 1 x 4",
+     "inLibrary": false,
+     "share": 0.133,
+     "lift": 4.9
+    },
+    {
+     "id": "30414",
+     "name": "Brick Special 1 x 4 with 4 Studs on One Side",
+     "inLibrary": false,
+     "share": 0.257,
+     "lift": 1.5
+    },
+    {
+     "id": "48336",
+     "name": "Plate Special 1 x 2 [Side Handle Closed Ends]",
+     "inLibrary": false,
+     "share": 0.278,
+     "lift": 1.3
+    },
+    {
+     "id": "3008",
+     "name": "Brick 1 x 8",
+     "inLibrary": true,
+     "share": 0.268,
+     "lift": 1.4
+    },
+    {
+     "id": "4085c",
+     "name": "Plate Special 1 x 1 with Clip Vertical [Thick U Clip]",
+     "inLibrary": false,
+     "share": 0.175,
+     "lift": 2.7
+    },
+    {
+     "id": "2436",
+     "name": "Bracket 1 x 2 - 1 x 4 [Square Corners]",
+     "inLibrary": false,
+     "share": 0.16,
+     "lift": 3.2
+    },
+    {
+     "id": "4282",
+     "name": "Plate 2 x 16",
+     "inLibrary": false,
+     "share": 0.206,
+     "lift": 1.9
+    },
+    {
+     "id": "52501",
+     "name": "Brick Sloped Inverted 45° 6 x 1 Double with 1 x 4 Recessed",
+     "inLibrary": false,
+     "share": 0.137,
+     "lift": 4
+    },
+    {
+     "id": "15207",
+     "name": "Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]",
+     "inLibrary": false,
+     "share": 0.169,
+     "lift": 2.6
+    },
+    {
+     "id": "4600",
+     "name": "Plate Special 2 x 2 with Wheel Holders",
+     "inLibrary": false,
+     "share": 0.149,
+     "lift": 3.2
+    },
+    {
+     "id": "4214",
+     "name": "Hinge Vehicle Roof Holder 1 x 4 x 2",
+     "inLibrary": false,
+     "share": 0.091,
+     "lift": 9.1
+    },
+    {
+     "id": "3002",
+     "name": "Brick 2 x 3",
+     "inLibrary": true,
+     "share": 0.275,
+     "lift": 1.2
+    },
+    {
+     "id": "2569",
+     "name": "Antenna 8H Whip",
+     "inLibrary": false,
+     "share": 0.136,
+     "lift": 3.6
+    },
+    {
+     "id": "57783",
+     "name": "Windscreen 3 x 4 x 1 1/3 Large Glass Surface",
+     "inLibrary": false,
+     "share": 0.094,
+     "lift": 7.8
+    }
+   ],
+   "colors": [
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.186
+    },
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.165
+    },
+    {
+     "id": 71,
+     "name": "Light Bluish Gray",
+     "share": 0.112
+    },
+    {
+     "id": 72,
+     "name": "Dark Bluish Gray",
+     "share": 0.093
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.089
+    },
+    {
+     "id": 14,
+     "name": "Yellow",
+     "share": 0.061
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.044
+    },
+    {
+     "id": 7,
+     "name": "Light Gray",
+     "share": 0.027
+    },
+    {
+     "id": 2,
+     "name": "Green",
+     "share": 0.017
+    },
+    {
+     "id": 19,
+     "name": "Tan",
+     "share": 0.016
+    },
+    {
+     "id": 25,
+     "name": "Orange",
+     "share": 0.016
+    },
+    {
+     "id": 41,
+     "name": "Trans-Light Blue",
+     "share": 0.014
+    },
+    {
+     "id": 47,
+     "name": "Trans-Clear",
+     "share": 0.013
+    },
+    {
+     "id": 36,
+     "name": "Trans-Red",
+     "share": 0.012
+    }
+   ]
+  },
+  "knights": {
+   "sets": 127,
+   "libraryScores": [
+    [
+     "3957a",
+     1.378
+    ],
+    [
+     "3048c",
+     1.286
+    ],
+    [
+     "2339",
+     1.223
+    ],
+    [
+     "3308",
+     1.216
+    ],
+    [
+     "3004",
+     1.128
+    ],
+    [
+     "3455",
+     1.104
+    ],
+    [
+     "3660",
+     1.01
+    ],
+    [
+     "3023",
+     0.933
+    ],
+    [
+     "3659",
+     0.919
+    ],
+    [
+     "3665",
+     0.909
+    ],
+    [
+     "3307",
+     0.901
+    ],
+    [
+     "2454a",
+     0.855
+    ],
+    [
+     "4070",
+     0.85
+    ],
+    [
+     "3040b",
+     0.848
+    ],
+    [
+     "3062b",
+     0.835
+    ],
+    [
+     "3005",
+     0.818
+    ],
+    [
+     "3622",
+     0.811
+    ],
+    [
+     "3710",
+     0.795
+    ],
+    [
+     "4589",
+     0.763
+    ],
+    [
+     "3010",
+     0.698
+    ],
+    [
+     "3666",
+     0.669
+    ],
+    [
+     "4490",
+     0.667
+    ],
+    [
+     "3020",
+     0.665
+    ],
+    [
+     "3795",
+     0.651
+    ],
+    [
+     "2357",
+     0.613
+    ],
+    [
+     "3034",
+     0.58
+    ],
+    [
+     "3022",
+     0.57
+    ],
+    [
+     "3623",
+     0.567
+    ],
+    [
+     "3039",
+     0.565
+    ],
+    [
+     "3009",
+     0.543
+    ],
+    [
+     "3460",
+     0.504
+    ],
+    [
+     "3032",
+     0.475
+    ],
+    [
+     "30055",
+     0.475
+    ],
+    [
+     "3036",
+     0.452
+    ],
+    [
+     "3003",
+     0.449
+    ],
+    [
+     "4286",
+     0.439
+    ],
+    [
+     "6141",
+     0.42
+    ],
+    [
+     "3024",
+     0.404
+    ],
+    [
+     "2431",
+     0.402
+    ],
+    [
+     "3031",
+     0.396
+    ],
+    [
+     "3029",
+     0.382
+    ],
+    [
+     "3008",
+     0.381
+    ],
+    [
+     "3021",
+     0.357
+    ],
+    [
+     "3069b",
+     0.354
+    ],
+    [
+     "3001",
+     0.348
+    ],
+    [
+     "3035",
+     0.335
+    ],
+    [
+     "3002",
+     0.335
+    ],
+    [
+     "4477",
+     0.331
+    ],
+    [
+     "3832",
+     0.329
+    ],
+    [
+     "6112",
+     0.328
+    ],
+    [
+     "3941",
+     0.325
+    ],
+    [
+     "3030",
+     0.317
+    ],
+    [
+     "4032a",
+     0.289
+    ],
+    [
+     "4162",
+     0.254
+    ],
+    [
+     "4460b",
+     0.252
+    ],
+    [
+     "2420",
+     0.229
+    ],
+    [
+     "3028",
+     0.227
+    ],
+    [
+     "3958",
+     0.222
+    ],
+    [
+     "6111",
+     0.222
+    ],
+    [
+     "6182",
+     0.215
+    ],
+    [
+     "3045",
+     0.214
+    ],
+    [
+     "2456",
+     0.21
+    ],
+    [
+     "3033",
+     0.176
+    ],
+    [
+     "3633",
+     0.173
+    ],
+    [
+     "2445",
+     0.162
+    ],
+    [
+     "30136",
+     0.149
+    ],
+    [
+     "3037",
+     0.134
+    ],
+    [
+     "3298",
+     0.133
+    ],
+    [
+     "3068b",
+     0.129
+    ],
+    [
+     "41539",
+     0.115
+    ],
+    [
+     "2465",
+     0.11
+    ],
+    [
+     "4161",
+     0.106
+    ],
+    [
+     "3043",
+     0.105
+    ],
+    [
+     "3007",
+     0.096
+    ],
+    [
+     "54200",
+     0.094
+    ],
+    [
+     "6636",
+     0.094
+    ],
+    [
+     "4740",
+     0.081
+    ],
+    [
+     "3794b",
+     0.078
+    ],
+    [
+     "3185",
+     0.071
+    ],
+    [
+     "3070b",
+     0.066
+    ],
+    [
+     "6091",
+     0.059
+    ],
+    [
+     "2653",
+     0.053
+    ],
+    [
+     "60596",
+     0.045
+    ],
+    [
+     "2450",
+     0.045
+    ],
+    [
+     "3006",
+     0.038
+    ],
+    [
+     "87081",
+     0.038
+    ],
+    [
+     "3038",
+     0.038
+    ],
+    [
+     "3747b",
+     0.036
+    ],
+    [
+     "4215b",
+     0.035
+    ],
+    [
+     "3046a",
+     0.027
+    ],
+    [
+     "30165",
+     0.026
+    ],
+    [
+     "4150",
+     0.025
+    ],
+    [
+     "4216",
+     0.024
+    ],
+    [
+     "3811",
+     0.023
+    ],
+    [
+     "30363",
+     0.023
+    ],
+    [
+     "2877",
+     0.022
+    ],
+    [
+     "3867",
+     0.022
+    ],
+    [
+     "44728",
+     0.018
+    ],
+    [
+     "2432",
+     0.017
+    ],
+    [
+     "6064",
+     0.017
+    ],
+    [
+     "3297",
+     0.013
+    ],
+    [
+     "2453b",
+     0.012
+    ],
+    [
+     "3300",
+     0.012
+    ],
+    [
+     "3245c",
+     0.011
+    ],
+    [
+     "98283",
+     0.01
+    ],
+    [
+     "60479",
+     0.007
+    ],
+    [
+     "85984",
+     0.007
+    ],
+    [
+     "87087",
+     0.006
+    ],
+    [
+     "60594",
+     0.006
+    ],
+    [
+     "2412b",
+     0.006
+    ],
+    [
+     "85080",
+     0.006
+    ],
+    [
+     "3471",
+     0.005
+    ],
+    [
+     "87079",
+     0.005
+    ],
+    [
+     "3942c",
+     0.005
+    ],
+    [
+     "50950",
+     0.005
+    ],
+    [
+     "3299",
+     0.004
+    ],
+    [
+     "63864",
+     0.004
+    ],
+    [
+     "98138",
+     0.003
+    ],
+    [
+     "41769",
+     0.003
+    ],
+    [
+     "41770",
+     0.003
+    ],
+    [
+     "60593",
+     0.002
+    ],
+    [
+     "33291",
+     0.002
+    ],
+    [
+     "30367c",
+     0.002
+    ],
+    [
+     "4865b",
+     0.001
+    ],
+    [
+     "93273",
+     0.001
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "4495a",
+     "name": "Flag 4 x 1 Wavy [First Wave Left]",
+     "inLibrary": false,
+     "share": 0.512,
+     "lift": 23.7
+    },
+    {
+     "id": "6066",
+     "name": "Castle Turret Top 4 x 8 x 2 1/3",
+     "inLibrary": false,
+     "share": 0.291,
+     "lift": 51.9
+    },
+    {
+     "id": "6126a",
+     "name": "Wave / Flame Rounded with Base Pegs",
+     "inLibrary": false,
+     "share": 0.37,
+     "lift": 17.4
+    },
+    {
+     "id": "4460a",
+     "name": "Brick Sloped 75° 2 x 1 x 3 with Open Stud",
+     "inLibrary": false,
+     "share": 0.346,
+     "lift": 16.1
+    },
+    {
+     "id": "3957a",
+     "name": "Antenna 1 x 4 with Rounded Top",
+     "inLibrary": true,
+     "share": 0.465,
+     "lift": 6.8
+    },
+    {
+     "id": "4444",
+     "name": "Panel 2 x 5 x 6 Wall with Arched Window",
+     "inLibrary": false,
+     "share": 0.22,
+     "lift": 60
+    },
+    {
+     "id": "3048c",
+     "name": "Brick Sloped 45° 2 x 1 Triple with Ovoid Bottom Pin",
+     "inLibrary": true,
+     "share": 0.339,
+     "lift": 12.9
+    },
+    {
+     "id": "2339",
+     "name": "Brick Arch 1 x 5 x 4 [Continuous Bow]",
+     "inLibrary": true,
+     "share": 0.276,
+     "lift": 20.7
+    },
+    {
+     "id": "3308",
+     "name": "Brick Arch 1 x 8 x 2",
+     "inLibrary": true,
+     "share": 0.291,
+     "lift": 17
+    },
+    {
+     "id": "3684",
+     "name": "Brick Sloped 75° 2 x 2 x 3 [Hollow Studs]",
+     "inLibrary": false,
+     "share": 0.299,
+     "lift": 12.8
+    },
+    {
+     "id": "3004",
+     "name": "Brick 1 x 2",
+     "inLibrary": true,
+     "share": 0.843,
+     "lift": 1.5
+    },
+    {
+     "id": "3794a",
+     "name": "Plate Special 1 x 2 with 1 Stud without Groove (Jumper)",
+     "inLibrary": false,
+     "share": 0.465,
+     "lift": 4.3
+    },
+    {
+     "id": "3455",
+     "name": "Brick Arch 1 x 6",
+     "inLibrary": true,
+     "share": 0.283,
+     "lift": 13.9
+    },
+    {
+     "id": "4085c",
+     "name": "Plate Special 1 x 1 with Clip Vertical [Thick U Clip]",
+     "inLibrary": false,
+     "share": 0.37,
+     "lift": 5.8
+    },
+    {
+     "id": "3660",
+     "name": "Brick Sloped Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+     "inLibrary": true,
+     "share": 0.575,
+     "lift": 2.4
+    },
+    {
+     "id": "2345",
+     "name": "Panel 3 x 3 x 6 Corner Wall",
+     "inLibrary": false,
+     "share": 0.181,
+     "lift": 44.8
+    },
+    {
+     "id": "30237a",
+     "name": "Brick Special 1 x 2 with Vertical Clip [Thick U Clip]",
+     "inLibrary": false,
+     "share": 0.268,
+     "lift": 11.4
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.835,
+     "lift": 1.2
+    },
+    {
+     "id": "3659",
+     "name": "Brick Arch 1 x 4",
+     "inLibrary": true,
+     "share": 0.394,
+     "lift": 4
+    },
+    {
+     "id": "3665",
+     "name": "Brick Sloped Inverted 45° 2 x 1",
+     "inLibrary": true,
+     "share": 0.543,
+     "lift": 2.2
+    },
+    {
+     "id": "3307",
+     "name": "Brick Arch 1 x 6 x 2 - Thick Top with Reinforced Underside",
+     "inLibrary": true,
+     "share": 0.244,
+     "lift": 11.9
+    },
+    {
+     "id": "2454a",
+     "name": "Brick 1 x 2 x 5 with Blocked Open Studs and Bottom Stud Holder with Asymmetric Ridges",
+     "inLibrary": true,
+     "share": 0.276,
+     "lift": 7.6
+    },
+    {
+     "id": "4070",
+     "name": "Brick Special 1 x 1 with Headlight",
+     "inLibrary": true,
+     "share": 0.528,
+     "lift": 2.1
+    },
+    {
+     "id": "3040b",
+     "name": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+     "inLibrary": true,
+     "share": 0.567,
+     "lift": 1.8
+    },
+    {
+     "id": "3062b",
+     "name": "Brick Round 1 x 1 Open Stud",
+     "inLibrary": true,
+     "share": 0.598,
+     "lift": 1.6
+    },
+    {
+     "id": "4739a",
+     "name": "Treasure Chest Lid [Thick Hinge]",
+     "inLibrary": false,
+     "share": 0.252,
+     "lift": 8.5
+    },
+    {
+     "id": "3005",
+     "name": "Brick 1 x 1",
+     "inLibrary": true,
+     "share": 0.638,
+     "lift": 1.4
+    },
+    {
+     "id": "3622",
+     "name": "Brick 1 x 3",
+     "inLibrary": true,
+     "share": 0.535,
+     "lift": 1.9
+    },
+    {
+     "id": "2453a",
+     "name": "Brick 1 x 1 x 5 with Blocked Open or Hollow Stud",
+     "inLibrary": false,
+     "share": 0.236,
+     "lift": 9.4
+    },
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.709,
+     "lift": 1.2
+    },
+    {
+     "id": "3581",
+     "name": "Brick Special 1 x 1 x 2 with Shutter Holder",
+     "inLibrary": false,
+     "share": 0.205,
+     "lift": 13.4
+    },
+    {
+     "id": "4738b",
+     "name": "Treasure Chest Bottom with Rear Slots, with Groove",
+     "inLibrary": false,
+     "share": 0.205,
+     "lift": 12.9
+    },
+    {
+     "id": "4589",
+     "name": "Cone 1 x 1 [No Top Groove]",
+     "inLibrary": true,
+     "share": 0.315,
+     "lift": 4.4
+    },
+    {
+     "id": "2489",
+     "name": "Barrel 2 x 2 x 2",
+     "inLibrary": false,
+     "share": 0.252,
+     "lift": 7.1
+    },
+    {
+     "id": "30045",
+     "name": "Window 1 x 2 x 2 & 2/3 Pane Twisted Bar with Rounded Top",
+     "inLibrary": false,
+     "share": 0.134,
+     "lift": 40.4
+    },
+    {
+     "id": "3010",
+     "name": "Brick 1 x 4",
+     "inLibrary": true,
+     "share": 0.575,
+     "lift": 1.3
+    },
+    {
+     "id": "3700",
+     "name": "Technic Brick 1 x 2 [1 Pin Hole]",
+     "inLibrary": false,
+     "share": 0.48,
+     "lift": 1.7
+    },
+    {
+     "id": "3830",
+     "name": "Hinge Brick 1 x 4 [Upper]",
+     "inLibrary": false,
+     "share": 0.252,
+     "lift": 5.7
+    },
+    {
+     "id": "3831",
+     "name": "Hinge Brick 1 x 4 [Lower]",
+     "inLibrary": false,
+     "share": 0.252,
+     "lift": 5.7
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.567,
+     "lift": 1.3
+    },
+    {
+     "id": "4490",
+     "name": "Brick Arch 1 x 3",
+     "inLibrary": true,
+     "share": 0.22,
+     "lift": 7.1
+    },
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.654,
+     "lift": 1
+    },
+    {
+     "id": "30275",
+     "name": "Launcher, with 1 x 8 Plate with Pin Hole and Bucket (Catapult)",
+     "inLibrary": false,
+     "share": 0.11,
+     "lift": 63.1
+    },
+    {
+     "id": "2555",
+     "name": "Tile Special 1 x 1 with Clip and Straight Tips",
+     "inLibrary": false,
+     "share": 0.268,
+     "lift": 4.5
+    },
+    {
+     "id": "4623",
+     "name": "Plate Special 1 x 2 with Bar Up [Horizontal Arm 6mm]",
+     "inLibrary": false,
+     "share": 0.22,
+     "lift": 6.9
+    },
+    {
+     "id": "3795",
+     "name": "Plate 2 x 6",
+     "inLibrary": true,
+     "share": 0.567,
+     "lift": 1.2
+    },
+    {
+     "id": "3688",
+     "name": "Brick Sloped 75° 2 x 2 x 2 Quadruple Convex",
+     "inLibrary": false,
+     "share": 0.15,
+     "lift": 18.5
+    },
+    {
+     "id": "30246",
+     "name": "Panel 3 x 4 x 6 with Arched Window",
+     "inLibrary": false,
+     "share": 0.126,
+     "lift": 30.5
+    },
+    {
+     "id": "2357",
+     "name": "Brick 2 x 2 Corner",
+     "inLibrary": true,
+     "share": 0.394,
+     "lift": 1.9
+    },
+    {
+     "id": "4489a",
+     "name": "Wheel Wagon Large (33mm D.), Round Hole For Wheel Holder Pin",
+     "inLibrary": false,
+     "share": 0.102,
+     "lift": 58.6
+    },
+    {
+     "id": "3034",
+     "name": "Plate 2 x 8",
+     "inLibrary": true,
+     "share": 0.472,
+     "lift": 1.3
+    },
+    {
+     "id": "3022",
+     "name": "Plate 2 x 2",
+     "inLibrary": true,
+     "share": 0.591,
+     "lift": 1
+    },
+    {
+     "id": "3623",
+     "name": "Plate 1 x 3",
+     "inLibrary": true,
+     "share": 0.496,
+     "lift": 1.2
+    },
+    {
+     "id": "3039",
+     "name": "Brick Sloped 45° 2 x 2",
+     "inLibrary": true,
+     "share": 0.433,
+     "lift": 1.5
+    },
+    {
+     "id": "3009",
+     "name": "Brick 1 x 6",
+     "inLibrary": true,
+     "share": 0.433,
+     "lift": 1.4
+    },
+    {
+     "id": "4738a",
+     "name": "Treasure Chest Bottom without Rear Slots",
+     "inLibrary": false,
+     "share": 0.102,
+     "lift": 38.4
+    },
+    {
+     "id": "6108",
+     "name": "Brick Arch 1 x 12 x 3",
+     "inLibrary": false,
+     "share": 0.126,
+     "lift": 17.6
+    },
+    {
+     "id": "6019",
+     "name": "Plate Special 1 x 1 with Clip Horizontal [Thick U Clip]",
+     "inLibrary": false,
+     "share": 0.228,
+     "lift": 4
+    },
+    {
+     "id": "2458",
+     "name": "Brick Special 1 x 2 with Pin",
+     "inLibrary": false,
+     "share": 0.228,
+     "lift": 4
+    },
+    {
+     "id": "3460",
+     "name": "Plate 1 x 8",
+     "inLibrary": true,
+     "share": 0.417,
+     "lift": 1.3
+    },
+    {
+     "id": "6082",
+     "name": "Rock Panel Rectangular 4 x 10 x 6",
+     "inLibrary": false,
+     "share": 0.118,
+     "lift": 16.3
+    },
+    {
+     "id": "2540",
+     "name": "Plate Special 1 x 2 Side Handle [Free Ends]",
+     "inLibrary": false,
+     "share": 0.339,
+     "lift": 1.7
+    },
+    {
+     "id": "3032",
+     "name": "Plate 4 x 6",
+     "inLibrary": true,
+     "share": 0.378,
+     "lift": 1.4
+    },
+    {
+     "id": "30055",
+     "name": "Fence Spindled 1 x 4 x 2 [2 Top Studs]",
+     "inLibrary": true,
+     "share": 0.134,
+     "lift": 10.7
+    },
+    {
+     "id": "6222",
+     "name": "Brick Round 4 x 4 with 4 Side Pin Holes and Center Axle Hole",
+     "inLibrary": false,
+     "share": 0.15,
+     "lift": 7.2
+    },
+    {
+     "id": "3036",
+     "name": "Plate 6 x 8",
+     "inLibrary": true,
+     "share": 0.291,
+     "lift": 1.9
+    },
+    {
+     "id": "3003",
+     "name": "Brick 2 x 2",
+     "inLibrary": true,
+     "share": 0.425,
+     "lift": 1.1
+    },
+    {
+     "id": "6020",
+     "name": "Bar 7 x 3 with Double Clips (Ladder) [Straight Clips]",
+     "inLibrary": false,
+     "share": 0.165,
+     "lift": 5.4
+    },
+    {
+     "id": "4488",
+     "name": "Plate Special 2 x 2 with Wheel Holder",
+     "inLibrary": false,
+     "share": 0.165,
+     "lift": 5.3
+    },
+    {
+     "id": "4286",
+     "name": "Brick Sloped 33° 3 x 1",
+     "inLibrary": true,
+     "share": 0.299,
+     "lift": 1.8
+    },
+    {
+     "id": "6056",
+     "name": "Brick Special 2 x 2 x 6 with Groove",
+     "inLibrary": false,
+     "share": 0.071,
+     "lift": 70.1
+    },
+    {
+     "id": "2449",
+     "name": "Brick Sloped Inverted 75° 2 x 1 x 3",
+     "inLibrary": false,
+     "share": 0.189,
+     "lift": 3.9
+    },
+    {
+     "id": "2462",
+     "name": "Brick Wedged 3 x 3 Facet",
+     "inLibrary": false,
+     "share": 0.15,
+     "lift": 6.2
+    },
+    {
+     "id": "2470",
+     "name": "Wheel Wagon Small (27mm D.)",
+     "inLibrary": false,
+     "share": 0.079,
+     "lift": 40.8
+    },
+    {
+     "id": "6083",
+     "name": "Rock Panel Triangular 3 x 8 x 7",
+     "inLibrary": false,
+     "share": 0.11,
+     "lift": 13.2
+    },
+    {
+     "id": "6141",
+     "name": "Plate Round 1 x 1 with Solid Stud",
+     "inLibrary": true,
+     "share": 0.48,
+     "lift": 0.8
+    },
+    {
+     "id": "2566",
+     "name": "Bar, 4 Top Bars, Palm Tree Top",
+     "inLibrary": false,
+     "share": 0.142,
+     "lift": 6.7
+    },
+    {
+     "id": "3009b",
+     "name": "Brick 1 x 6 with Bottom Tubes and 2 Lowered Cross Supports",
+     "inLibrary": false,
+     "share": 0.094,
+     "lift": 20.2
+    },
+    {
+     "id": "251",
+     "name": "Turntable 2 x 2 Plate with Hinge, Base [3 Fingers]",
+     "inLibrary": false,
+     "share": 0.079,
+     "lift": 35.7
+    },
+    {
+     "id": "6046",
+     "name": "Bar 9 x 13 Grille",
+     "inLibrary": false,
+     "share": 0.079,
+     "lift": 34.3
+    }
+   ],
+   "colors": [
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.24
+    },
+    {
+     "id": 7,
+     "name": "Light Gray",
+     "share": 0.142
+    },
+    {
+     "id": 71,
+     "name": "Light Bluish Gray",
+     "share": 0.133
+    },
+    {
+     "id": 72,
+     "name": "Dark Bluish Gray",
+     "share": 0.097
+    },
+    {
+     "id": 70,
+     "name": "Reddish Brown",
+     "share": 0.078
+    },
+    {
+     "id": 14,
+     "name": "Yellow",
+     "share": 0.04
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.038
+    },
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.037
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.025
+    },
+    {
+     "id": 6,
+     "name": "Brown",
+     "share": 0.02
+    },
+    {
+     "id": 320,
+     "name": "Dark Red",
+     "share": 0.016
+    },
+    {
+     "id": 19,
+     "name": "Tan",
+     "share": 0.015
+    },
+    {
+     "id": 8,
+     "name": "Dark Gray",
+     "share": 0.014
+    },
+    {
+     "id": 2,
+     "name": "Green",
+     "share": 0.014
+    }
+   ]
+  },
+  "space": {
+   "sets": 185,
+   "libraryScores": [
+    [
+     "4589",
+     1.762
+    ],
+    [
+     "3957a",
+     1.494
+    ],
+    [
+     "4740",
+     1.217
+    ],
+    [
+     "3023",
+     1.163
+    ],
+    [
+     "3020",
+     1.058
+    ],
+    [
+     "3022",
+     0.945
+    ],
+    [
+     "3795",
+     0.943
+    ],
+    [
+     "3021",
+     0.89
+    ],
+    [
+     "3039",
+     0.866
+    ],
+    [
+     "6141",
+     0.819
+    ],
+    [
+     "3710",
+     0.814
+    ],
+    [
+     "3034",
+     0.811
+    ],
+    [
+     "3004",
+     0.759
+    ],
+    [
+     "3832",
+     0.718
+    ],
+    [
+     "4070",
+     0.706
+    ],
+    [
+     "3666",
+     0.681
+    ],
+    [
+     "3941",
+     0.676
+    ],
+    [
+     "3660",
+     0.653
+    ],
+    [
+     "3040b",
+     0.637
+    ],
+    [
+     "3024",
+     0.61
+    ],
+    [
+     "4032a",
+     0.551
+    ],
+    [
+     "4286",
+     0.541
+    ],
+    [
+     "2412b",
+     0.535
+    ],
+    [
+     "3062b",
+     0.517
+    ],
+    [
+     "3069b",
+     0.505
+    ],
+    [
+     "3298",
+     0.498
+    ],
+    [
+     "3068b",
+     0.489
+    ],
+    [
+     "3460",
+     0.469
+    ],
+    [
+     "4150",
+     0.446
+    ],
+    [
+     "2432",
+     0.434
+    ],
+    [
+     "3001",
+     0.429
+    ],
+    [
+     "3623",
+     0.42
+    ],
+    [
+     "3665",
+     0.391
+    ],
+    [
+     "3943b",
+     0.383
+    ],
+    [
+     "3622",
+     0.343
+    ],
+    [
+     "2420",
+     0.338
+    ],
+    [
+     "3031",
+     0.321
+    ],
+    [
+     "3010",
+     0.308
+    ],
+    [
+     "3035",
+     0.303
+    ],
+    [
+     "3003",
+     0.281
+    ],
+    [
+     "2431",
+     0.277
+    ],
+    [
+     "3009",
+     0.269
+    ],
+    [
+     "3939",
+     0.267
+    ],
+    [
+     "3032",
+     0.26
+    ],
+    [
+     "2357",
+     0.256
+    ],
+    [
+     "3005",
+     0.249
+    ],
+    [
+     "4477",
+     0.241
+    ],
+    [
+     "3002",
+     0.237
+    ],
+    [
+     "2450",
+     0.214
+    ],
+    [
+     "4162",
+     0.209
+    ],
+    [
+     "3070b",
+     0.196
+    ],
+    [
+     "3942c",
+     0.192
+    ],
+    [
+     "2456",
+     0.187
+    ],
+    [
+     "2445",
+     0.181
+    ],
+    [
+     "3008",
+     0.175
+    ],
+    [
+     "3037",
+     0.161
+    ],
+    [
+     "3036",
+     0.152
+    ],
+    [
+     "3030",
+     0.149
+    ],
+    [
+     "2465",
+     0.146
+    ],
+    [
+     "2877",
+     0.145
+    ],
+    [
+     "3958",
+     0.134
+    ],
+    [
+     "3029",
+     0.129
+    ],
+    [
+     "50950",
+     0.124
+    ],
+    [
+     "3006",
+     0.109
+    ],
+    [
+     "3747b",
+     0.108
+    ],
+    [
+     "3028",
+     0.101
+    ],
+    [
+     "3007",
+     0.097
+    ],
+    [
+     "3033",
+     0.093
+    ],
+    [
+     "54200",
+     0.092
+    ],
+    [
+     "3811",
+     0.09
+    ],
+    [
+     "44728",
+     0.086
+    ],
+    [
+     "3794b",
+     0.077
+    ],
+    [
+     "6091",
+     0.075
+    ],
+    [
+     "3297",
+     0.075
+    ],
+    [
+     "61678",
+     0.066
+    ],
+    [
+     "2653",
+     0.066
+    ],
+    [
+     "3633",
+     0.062
+    ],
+    [
+     "3038",
+     0.055
+    ],
+    [
+     "41769",
+     0.052
+    ],
+    [
+     "41770",
+     0.052
+    ],
+    [
+     "6112",
+     0.051
+    ],
+    [
+     "6636",
+     0.043
+    ],
+    [
+     "6111",
+     0.039
+    ],
+    [
+     "3185",
+     0.038
+    ],
+    [
+     "3045",
+     0.036
+    ],
+    [
+     "43723",
+     0.033
+    ],
+    [
+     "3048c",
+     0.028
+    ],
+    [
+     "43722",
+     0.027
+    ],
+    [
+     "60479",
+     0.022
+    ],
+    [
+     "2454a",
+     0.022
+    ],
+    [
+     "4215b",
+     0.019
+    ],
+    [
+     "4460b",
+     0.018
+    ],
+    [
+     "63864",
+     0.018
+    ],
+    [
+     "4864b",
+     0.017
+    ],
+    [
+     "85984",
+     0.015
+    ],
+    [
+     "3046a",
+     0.014
+    ],
+    [
+     "6191",
+     0.012
+    ],
+    [
+     "87079",
+     0.012
+    ],
+    [
+     "30363",
+     0.012
+    ],
+    [
+     "2339",
+     0.009
+    ],
+    [
+     "30136",
+     0.009
+    ],
+    [
+     "87087",
+     0.009
+    ],
+    [
+     "99781",
+     0.008
+    ],
+    [
+     "87081",
+     0.008
+    ],
+    [
+     "3299",
+     0.007
+    ],
+    [
+     "98138",
+     0.007
+    ],
+    [
+     "3455",
+     0.007
+    ],
+    [
+     "3659",
+     0.006
+    ],
+    [
+     "3300",
+     0.006
+    ],
+    [
+     "4216",
+     0.006
+    ],
+    [
+     "93273",
+     0.006
+    ],
+    [
+     "6182",
+     0.005
+    ],
+    [
+     "99780",
+     0.005
+    ],
+    [
+     "4161",
+     0.004
+    ],
+    [
+     "30055",
+     0.003
+    ],
+    [
+     "85080",
+     0.003
+    ],
+    [
+     "3308",
+     0.002
+    ],
+    [
+     "3307",
+     0.002
+    ],
+    [
+     "4865b",
+     0.001
+    ],
+    [
+     "4490",
+     0.001
+    ],
+    [
+     "60593",
+     0.001
+    ],
+    [
+     "60601",
+     0.001
+    ],
+    [
+     "60594",
+     0.001
+    ],
+    [
+     "60592",
+     0.001
+    ],
+    [
+     "41539",
+     0.001
+    ],
+    [
+     "11477",
+     0
+    ],
+    [
+     "15573",
+     0
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "4589",
+     "name": "Cone 1 x 1 [No Top Groove]",
+     "inLibrary": true,
+     "share": 0.562,
+     "lift": 7.8
+    },
+    {
+     "id": "3957a",
+     "name": "Antenna 1 x 4 with Rounded Top",
+     "inLibrary": true,
+     "share": 0.492,
+     "lift": 7.2
+    },
+    {
+     "id": "4590",
+     "name": "Plate Special 1 x 4 Offset with Bar Holes",
+     "inLibrary": false,
+     "share": 0.389,
+     "lift": 12
+    },
+    {
+     "id": "3938",
+     "name": "Hinge Brick 1 x 2 Top Plate Thin",
+     "inLibrary": false,
+     "share": 0.497,
+     "lift": 5.6
+    },
+    {
+     "id": "4229",
+     "name": "Engine, Strakes, 2 x 2 Thin Top Plate",
+     "inLibrary": false,
+     "share": 0.232,
+     "lift": 49.6
+    },
+    {
+     "id": "3956",
+     "name": "Bracket 2 x 2 - 2 x 2",
+     "inLibrary": false,
+     "share": 0.351,
+     "lift": 10.6
+    },
+    {
+     "id": "4740",
+     "name": "Dish 2 x 2 Inverted [Radar]",
+     "inLibrary": true,
+     "share": 0.6,
+     "lift": 3.1
+    },
+    {
+     "id": "3794a",
+     "name": "Plate Special 1 x 2 with 1 Stud without Groove (Jumper)",
+     "inLibrary": false,
+     "share": 0.486,
+     "lift": 4.5
+    },
+    {
+     "id": "3937",
+     "name": "Hinge Brick 1 x 2 Base",
+     "inLibrary": false,
+     "share": 0.578,
+     "lift": 3.2
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.951,
+     "lift": 1.3
+    },
+    {
+     "id": "2569",
+     "name": "Antenna 8H Whip",
+     "inLibrary": false,
+     "share": 0.335,
+     "lift": 9
+    },
+    {
+     "id": "4598",
+     "name": "Bracket 3 x 2 - 2 x 2 [aka Space Seat]",
+     "inLibrary": false,
+     "share": 0.238,
+     "lift": 23.1
+    },
+    {
+     "id": "4315",
+     "name": "Hinge Vehicle Roof Holder 1 x 4",
+     "inLibrary": false,
+     "share": 0.297,
+     "lift": 11
+    },
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.859,
+     "lift": 1.3
+    },
+    {
+     "id": "3747a",
+     "name": "Brick Sloped Inverted 33° 3 x 2, No Connections between Studs, Ovoid Bottom Pin",
+     "inLibrary": false,
+     "share": 0.308,
+     "lift": 9.7
+    },
+    {
+     "id": "3839b",
+     "name": "Plate Special 1 x 2 with Handles [Flat Ends / Low Attachment]",
+     "inLibrary": false,
+     "share": 0.373,
+     "lift": 5.8
+    },
+    {
+     "id": "4276b",
+     "name": "Hinge Plate 1 x 2 with 2 Fingers and Hollow Studs",
+     "inLibrary": false,
+     "share": 0.27,
+     "lift": 12.7
+    },
+    {
+     "id": "3479",
+     "name": "Tail 4 x 2 x 2",
+     "inLibrary": false,
+     "share": 0.189,
+     "lift": 36.1
+    },
+    {
+     "id": "2419",
+     "name": "Wedge Plate 3 x 6 Cut Corners",
+     "inLibrary": false,
+     "share": 0.384,
+     "lift": 4.8
+    },
+    {
+     "id": "3022",
+     "name": "Plate 2 x 2",
+     "inLibrary": true,
+     "share": 0.795,
+     "lift": 1.3
+    },
+    {
+     "id": "3795",
+     "name": "Plate 2 x 6",
+     "inLibrary": true,
+     "share": 0.708,
+     "lift": 1.5
+    },
+    {
+     "id": "3933a",
+     "name": "Wedge, Plate 8 x 4 Wing Left without Underside Stud Notch",
+     "inLibrary": false,
+     "share": 0.157,
+     "lift": 55
+    },
+    {
+     "id": "3934a",
+     "name": "Wedge Plate 8 x 4 Wing Right without Stud Notch",
+     "inLibrary": false,
+     "share": 0.157,
+     "lift": 55
+    },
+    {
+     "id": "4275b",
+     "name": "Hinge Plate 1 x 2 with 3 Fingers [Hollow Studs]",
+     "inLibrary": false,
+     "share": 0.243,
+     "lift": 12.4
+    },
+    {
+     "id": "3936",
+     "name": "Wedge Plate 4 x 4 Wing Left",
+     "inLibrary": false,
+     "share": 0.184,
+     "lift": 28.2
+    },
+    {
+     "id": "4859",
+     "name": "Wedge Plate 3 x 4 without Stud Notches",
+     "inLibrary": false,
+     "share": 0.243,
+     "lift": 11.7
+    },
+    {
+     "id": "3935",
+     "name": "Wedge Plate 4 x 4 Wing Right",
+     "inLibrary": false,
+     "share": 0.184,
+     "lift": 27.8
+    },
+    {
+     "id": "3021",
+     "name": "Plate 2 x 3",
+     "inLibrary": true,
+     "share": 0.724,
+     "lift": 1.3
+    },
+    {
+     "id": "3475b",
+     "name": "Engine - Smooth, Small 1 x 2 Side Plate [With Axle Holders]",
+     "inLibrary": false,
+     "share": 0.2,
+     "lift": 20.1
+    },
+    {
+     "id": "3963",
+     "name": "Brick Special 1 x 1 with 3 Speakers / Loudspeakers / Space Positioning Rockets",
+     "inLibrary": false,
+     "share": 0.205,
+     "lift": 18
+    },
+    {
+     "id": "3039",
+     "name": "Brick Sloped 45° 2 x 2",
+     "inLibrary": true,
+     "share": 0.562,
+     "lift": 1.9
+    },
+    {
+     "id": "3960",
+     "name": "Dish 4 x 4 Inverted [Radar]",
+     "inLibrary": false,
+     "share": 0.292,
+     "lift": 6.2
+    },
+    {
+     "id": "6141",
+     "name": "Plate Round 1 x 1 with Solid Stud",
+     "inLibrary": true,
+     "share": 0.708,
+     "lift": 1.2
+    },
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.719,
+     "lift": 1.2
+    },
+    {
+     "id": "3034",
+     "name": "Plate 2 x 8",
+     "inLibrary": true,
+     "share": 0.578,
+     "lift": 1.6
+    },
+    {
+     "id": "2466",
+     "name": "Panel 3 x 2 x 6",
+     "inLibrary": false,
+     "share": 0.146,
+     "lift": 38.7
+    },
+    {
+     "id": "4596",
+     "name": "Plate Special 1 x 2 with Long Stud Receptacle (Space Wing)",
+     "inLibrary": false,
+     "share": 0.168,
+     "lift": 23.1
+    },
+    {
+     "id": "3004",
+     "name": "Brick 1 x 2",
+     "inLibrary": true,
+     "share": 0.665,
+     "lift": 1.2
+    },
+    {
+     "id": "4595",
+     "name": "Brick Special 1 x 2 x 2/3 with Studs on Sides",
+     "inLibrary": false,
+     "share": 0.238,
+     "lift": 7.8
+    },
+    {
+     "id": "4730",
+     "name": "Brick Special 2 x 2 with Pin and No Axle Hole",
+     "inLibrary": false,
+     "share": 0.151,
+     "lift": 28.4
+    },
+    {
+     "id": "4591",
+     "name": "Brick Round 2 x 2 x 2 with Axle Hole and Fins",
+     "inLibrary": false,
+     "share": 0.13,
+     "lift": 45.5
+    },
+    {
+     "id": "3832",
+     "name": "Plate 2 x 10",
+     "inLibrary": true,
+     "share": 0.443,
+     "lift": 2.1
+    },
+    {
+     "id": "4070",
+     "name": "Brick Special 1 x 1 with Headlight",
+     "inLibrary": true,
+     "share": 0.47,
+     "lift": 1.8
+    },
+    {
+     "id": "4588",
+     "name": "Brick Round 1 x 1 with Fins, Open Stud",
+     "inLibrary": false,
+     "share": 0.195,
+     "lift": 10.5
+    },
+    {
+     "id": "4474",
+     "name": "Windscreen 6 x 4 x 2 Canopy",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 32.7
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.573,
+     "lift": 1.3
+    },
+    {
+     "id": "3941",
+     "name": "Brick Round 2 x 2 with Axle Hole",
+     "inLibrary": true,
+     "share": 0.476,
+     "lift": 1.7
+    },
+    {
+     "id": "3940a",
+     "name": "Support Round 2 x 2 x 2 Stand with Blocked Center Hole",
+     "inLibrary": false,
+     "share": 0.119,
+     "lift": 49.7
+    },
+    {
+     "id": "4081b",
+     "name": "Plate Special 1 x 1 with Clip Light, Bar Hole [Thick Ring]",
+     "inLibrary": false,
+     "share": 0.368,
+     "lift": 2.5
+    },
+    {
+     "id": "6118",
+     "name": "Wheel Hard Plastic Small (22mm D. x 24mm)",
+     "inLibrary": false,
+     "share": 0.13,
+     "lift": 32.8
+    },
+    {
+     "id": "3660",
+     "name": "Brick Sloped Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+     "inLibrary": true,
+     "share": 0.438,
+     "lift": 1.8
+    },
+    {
+     "id": "3040b",
+     "name": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+     "inLibrary": true,
+     "share": 0.476,
+     "lift": 1.5
+    },
+    {
+     "id": "4732",
+     "name": "Bracket 8 x 2 x 1 1/3",
+     "inLibrary": false,
+     "share": 0.124,
+     "lift": 31.4
+    },
+    {
+     "id": "3024",
+     "name": "Plate 1 x 1",
+     "inLibrary": true,
+     "share": 0.541,
+     "lift": 1.2
+    },
+    {
+     "id": "3680",
+     "name": "Turntable 2 x 2 Plate, Base",
+     "inLibrary": false,
+     "share": 0.303,
+     "lift": 3
+    },
+    {
+     "id": "3679",
+     "name": "Turntable 2 x 2 Plate - Top",
+     "inLibrary": false,
+     "share": 0.303,
+     "lift": 3
+    },
+    {
+     "id": "4085b",
+     "name": "Plate Special 1 x 1 with Clip Vertical [Thin U Clip]",
+     "inLibrary": false,
+     "share": 0.146,
+     "lift": 15.1
+    },
+    {
+     "id": "4531",
+     "name": "Hinge Tile 1 x 2 1/2 with 2 Fingers on Top",
+     "inLibrary": false,
+     "share": 0.157,
+     "lift": 11.6
+    },
+    {
+     "id": "3700",
+     "name": "Technic Brick 1 x 2 [1 Pin Hole]",
+     "inLibrary": false,
+     "share": 0.427,
+     "lift": 1.5
+    },
+    {
+     "id": "3641",
+     "name": "Tyre 15 x 6 Offset Tread Small",
+     "inLibrary": false,
+     "share": 0.195,
+     "lift": 6.6
+    },
+    {
+     "id": "4285a",
+     "name": "Dish 6 x 6 Inverted, Radar / Webbed [No Anti-studs]",
+     "inLibrary": false,
+     "share": 0.103,
+     "lift": 44.7
+    },
+    {
+     "id": "2433",
+     "name": "Hinge Bar with 3 Fingers and End Stud (Control Lever)",
+     "inLibrary": false,
+     "share": 0.13,
+     "lift": 18.8
+    },
+    {
+     "id": "4735",
+     "name": "Bar 1 x 3 [Clip / Anti-Stud]",
+     "inLibrary": false,
+     "share": 0.184,
+     "lift": 7.1
+    },
+    {
+     "id": "2452",
+     "name": "Hinge Plate 1 x 2 with 3 Fingers On Side",
+     "inLibrary": false,
+     "share": 0.141,
+     "lift": 14.2
+    },
+    {
+     "id": "4032a",
+     "name": "Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)",
+     "inLibrary": true,
+     "share": 0.47,
+     "lift": 1.3
+    },
+    {
+     "id": "4286",
+     "name": "Brick Sloped 33° 3 x 1",
+     "inLibrary": true,
+     "share": 0.341,
+     "lift": 2
+    },
+    {
+     "id": "2412b",
+     "name": "Tile Special 1 x 2 Grille with Bottom Groove",
+     "inLibrary": true,
+     "share": 0.454,
+     "lift": 1.3
+    },
+    {
+     "id": "4476b",
+     "name": "Support 2 x 4 x 5 Stanchion Inclined [5mm Wide Posts]",
+     "inLibrary": false,
+     "share": 0.141,
+     "lift": 13
+    },
+    {
+     "id": "2507",
+     "name": "Windscreen 10 x 4 x 2 1/3 Canopy",
+     "inLibrary": false,
+     "share": 0.103,
+     "lift": 33.9
+    },
+    {
+     "id": "3062b",
+     "name": "Brick Round 1 x 1 Open Stud",
+     "inLibrary": true,
+     "share": 0.449,
+     "lift": 1.2
+    },
+    {
+     "id": "6019",
+     "name": "Plate Special 1 x 1 with Clip Horizontal [Thick U Clip]",
+     "inLibrary": false,
+     "share": 0.222,
+     "lift": 3.9
+    },
+    {
+     "id": "3069b",
+     "name": "Tile 1 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.503,
+     "lift": 1
+    },
+    {
+     "id": "3298",
+     "name": "Brick Sloped 33° 3 x 2",
+     "inLibrary": true,
+     "share": 0.297,
+     "lift": 2.2
+    },
+    {
+     "id": "2444",
+     "name": "Plate Special 2 x 2 with 1 Pin Hole [Split Underside Ribs]",
+     "inLibrary": false,
+     "share": 0.195,
+     "lift": 4.8
+    },
+    {
+     "id": "3068b",
+     "name": "Tile 2 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.438,
+     "lift": 1.2
+    },
+    {
+     "id": "4746",
+     "name": "Tail 4 x 2 x 2, Rocket",
+     "inLibrary": false,
+     "share": 0.092,
+     "lift": 38.4
+    },
+    {
+     "id": "3460",
+     "name": "Plate 1 x 8",
+     "inLibrary": true,
+     "share": 0.4,
+     "lift": 1.3
+    },
+    {
+     "id": "4287a",
+     "name": "Brick Sloped Inverted 34° 3 x 1 without Internal Stopper",
+     "inLibrary": false,
+     "share": 0.162,
+     "lift": 6.4
+    },
+    {
+     "id": "2340",
+     "name": "Wing, Tail 4 x 1 x 3",
+     "inLibrary": false,
+     "share": 0.141,
+     "lift": 8.9
+    },
+    {
+     "id": "2555",
+     "name": "Tile Special 1 x 1 with Clip and Straight Tips",
+     "inLibrary": false,
+     "share": 0.211,
+     "lift": 3.5
+    }
+   ],
+   "colors": [
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.304
+    },
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.156
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.11
+    },
+    {
+     "id": 7,
+     "name": "Light Gray",
+     "share": 0.107
+    },
+    {
+     "id": 71,
+     "name": "Light Bluish Gray",
+     "share": 0.051
+    },
+    {
+     "id": 72,
+     "name": "Dark Bluish Gray",
+     "share": 0.046
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.036
+    },
+    {
+     "id": 42,
+     "name": "Trans-Neon Green",
+     "share": 0.028
+    },
+    {
+     "id": 36,
+     "name": "Trans-Red",
+     "share": 0.028
+    },
+    {
+     "id": 8,
+     "name": "Dark Gray",
+     "share": 0.017
+    },
+    {
+     "id": 14,
+     "name": "Yellow",
+     "share": 0.014
+    },
+    {
+     "id": 33,
+     "name": "Trans-Dark Blue",
+     "share": 0.013
+    },
+    {
+     "id": 25,
+     "name": "Orange",
+     "share": 0.012
+    },
+    {
+     "id": 27,
+     "name": "Lime",
+     "share": 0.011
+    }
+   ]
+  },
+  "homes": {
+   "sets": 484,
+   "libraryScores": [
+    [
+     "3020",
+     1.024
+    ],
+    [
+     "3022",
+     0.993
+    ],
+    [
+     "3021",
+     0.97
+    ],
+    [
+     "3023",
+     0.918
+    ],
+    [
+     "3710",
+     0.916
+    ],
+    [
+     "3004",
+     0.904
+    ],
+    [
+     "6141",
+     0.861
+    ],
+    [
+     "3024",
+     0.829
+    ],
+    [
+     "3795",
+     0.803
+    ],
+    [
+     "54200",
+     0.789
+    ],
+    [
+     "3005",
+     0.695
+    ],
+    [
+     "2420",
+     0.691
+    ],
+    [
+     "2412b",
+     0.677
+    ],
+    [
+     "3623",
+     0.665
+    ],
+    [
+     "3040b",
+     0.654
+    ],
+    [
+     "3010",
+     0.651
+    ],
+    [
+     "3666",
+     0.635
+    ],
+    [
+     "3001",
+     0.607
+    ],
+    [
+     "3069b",
+     0.604
+    ],
+    [
+     "3665",
+     0.58
+    ],
+    [
+     "3660",
+     0.575
+    ],
+    [
+     "4032a",
+     0.54
+    ],
+    [
+     "11477",
+     0.529
+    ],
+    [
+     "3034",
+     0.515
+    ],
+    [
+     "2431",
+     0.508
+    ],
+    [
+     "44728",
+     0.506
+    ],
+    [
+     "3039",
+     0.506
+    ],
+    [
+     "4070",
+     0.503
+    ],
+    [
+     "3460",
+     0.488
+    ],
+    [
+     "3070b",
+     0.48
+    ],
+    [
+     "6091",
+     0.477
+    ],
+    [
+     "3003",
+     0.476
+    ],
+    [
+     "3622",
+     0.457
+    ],
+    [
+     "43722",
+     0.455
+    ],
+    [
+     "4286",
+     0.455
+    ],
+    [
+     "3009",
+     0.452
+    ],
+    [
+     "3068b",
+     0.44
+    ],
+    [
+     "3002",
+     0.436
+    ],
+    [
+     "43723",
+     0.432
+    ],
+    [
+     "15573",
+     0.427
+    ],
+    [
+     "41770",
+     0.416
+    ],
+    [
+     "15068",
+     0.414
+    ],
+    [
+     "85984",
+     0.414
+    ],
+    [
+     "6636",
+     0.411
+    ],
+    [
+     "3062b",
+     0.408
+    ],
+    [
+     "41769",
+     0.407
+    ],
+    [
+     "3832",
+     0.379
+    ],
+    [
+     "99780",
+     0.352
+    ],
+    [
+     "3008",
+     0.329
+    ],
+    [
+     "3747b",
+     0.322
+    ],
+    [
+     "3941",
+     0.319
+    ],
+    [
+     "3298",
+     0.308
+    ],
+    [
+     "87087",
+     0.307
+    ],
+    [
+     "99781",
+     0.292
+    ],
+    [
+     "50950",
+     0.286
+    ],
+    [
+     "98138",
+     0.284
+    ],
+    [
+     "4162",
+     0.283
+    ],
+    [
+     "4477",
+     0.283
+    ],
+    [
+     "3032",
+     0.277
+    ],
+    [
+     "2456",
+     0.277
+    ],
+    [
+     "63864",
+     0.272
+    ],
+    [
+     "2357",
+     0.262
+    ],
+    [
+     "4740",
+     0.234
+    ],
+    [
+     "3031",
+     0.226
+    ],
+    [
+     "3035",
+     0.209
+    ],
+    [
+     "3037",
+     0.207
+    ],
+    [
+     "2877",
+     0.199
+    ],
+    [
+     "87079",
+     0.197
+    ],
+    [
+     "3007",
+     0.195
+    ],
+    [
+     "2445",
+     0.192
+    ],
+    [
+     "30136",
+     0.155
+    ],
+    [
+     "60479",
+     0.153
+    ],
+    [
+     "3794b",
+     0.152
+    ],
+    [
+     "93273",
+     0.147
+    ],
+    [
+     "2450",
+     0.145
+    ],
+    [
+     "2432",
+     0.137
+    ],
+    [
+     "60623",
+     0.133
+    ],
+    [
+     "3942c",
+     0.133
+    ],
+    [
+     "30363",
+     0.129
+    ],
+    [
+     "60594",
+     0.127
+    ],
+    [
+     "60596",
+     0.124
+    ],
+    [
+     "26601",
+     0.123
+    ],
+    [
+     "30165",
+     0.122
+    ],
+    [
+     "3029",
+     0.117
+    ],
+    [
+     "3030",
+     0.107
+    ],
+    [
+     "3957a",
+     0.107
+    ],
+    [
+     "30367c",
+     0.104
+    ],
+    [
+     "60592",
+     0.104
+    ],
+    [
+     "60601",
+     0.101
+    ],
+    [
+     "3659",
+     0.1
+    ],
+    [
+     "4589",
+     0.099
+    ],
+    [
+     "3958",
+     0.098
+    ],
+    [
+     "3038",
+     0.096
+    ],
+    [
+     "3036",
+     0.095
+    ],
+    [
+     "4865b",
+     0.091
+    ],
+    [
+     "60603",
+     0.09
+    ],
+    [
+     "60602",
+     0.088
+    ],
+    [
+     "6111",
+     0.086
+    ],
+    [
+     "14769",
+     0.085
+    ],
+    [
+     "60593",
+     0.081
+    ],
+    [
+     "4490",
+     0.068
+    ],
+    [
+     "85080",
+     0.067
+    ],
+    [
+     "6112",
+     0.065
+    ],
+    [
+     "61678",
+     0.065
+    ],
+    [
+     "26603",
+     0.062
+    ],
+    [
+     "3043",
+     0.061
+    ],
+    [
+     "3033",
+     0.061
+    ],
+    [
+     "41539",
+     0.058
+    ],
+    [
+     "3297",
+     0.058
+    ],
+    [
+     "4150",
+     0.056
+    ],
+    [
+     "3048c",
+     0.052
+    ],
+    [
+     "3633",
+     0.049
+    ],
+    [
+     "3045",
+     0.049
+    ],
+    [
+     "3046a",
+     0.048
+    ],
+    [
+     "3028",
+     0.047
+    ],
+    [
+     "2653",
+     0.045
+    ],
+    [
+     "4864b",
+     0.045
+    ],
+    [
+     "2437",
+     0.044
+    ],
+    [
+     "14716",
+     0.042
+    ],
+    [
+     "4460b",
+     0.042
+    ],
+    [
+     "2465",
+     0.039
+    ],
+    [
+     "98283",
+     0.035
+    ],
+    [
+     "2453b",
+     0.033
+    ],
+    [
+     "6182",
+     0.031
+    ],
+    [
+     "33291",
+     0.029
+    ],
+    [
+     "6191",
+     0.029
+    ],
+    [
+     "3006",
+     0.028
+    ],
+    [
+     "2454a",
+     0.028
+    ],
+    [
+     "3943b",
+     0.024
+    ],
+    [
+     "3245c",
+     0.02
+    ],
+    [
+     "3811",
+     0.02
+    ],
+    [
+     "4215b",
+     0.019
+    ],
+    [
+     "4161",
+     0.018
+    ],
+    [
+     "3185",
+     0.018
+    ],
+    [
+     "4216",
+     0.016
+    ],
+    [
+     "2339",
+     0.015
+    ],
+    [
+     "3455",
+     0.014
+    ],
+    [
+     "3300",
+     0.013
+    ],
+    [
+     "3471",
+     0.012
+    ],
+    [
+     "6064",
+     0.012
+    ],
+    [
+     "3307",
+     0.008
+    ],
+    [
+     "30055",
+     0.006
+    ],
+    [
+     "22388",
+     0.005
+    ],
+    [
+     "3299",
+     0.004
+    ],
+    [
+     "15533",
+     0.003
+    ],
+    [
+     "3044c",
+     0.003
+    ],
+    [
+     "3308",
+     0.003
+    ],
+    [
+     "87081",
+     0.002
+    ],
+    [
+     "3867",
+     0.001
+    ],
+    [
+     "22886",
+     0
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.843,
+     "lift": 1.3
+    },
+    {
+     "id": "3022",
+     "name": "Plate 2 x 2",
+     "inLibrary": true,
+     "share": 0.818,
+     "lift": 1.3
+    },
+    {
+     "id": "3021",
+     "name": "Plate 2 x 3",
+     "inLibrary": true,
+     "share": 0.762,
+     "lift": 1.4
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.826,
+     "lift": 1.2
+    },
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.771,
+     "lift": 1.3
+    },
+    {
+     "id": "3004",
+     "name": "Brick 1 x 2",
+     "inLibrary": true,
+     "share": 0.738,
+     "lift": 1.3
+    },
+    {
+     "id": "6141",
+     "name": "Plate Round 1 x 1 with Solid Stud",
+     "inLibrary": true,
+     "share": 0.729,
+     "lift": 1.3
+    },
+    {
+     "id": "3024",
+     "name": "Plate 1 x 1",
+     "inLibrary": true,
+     "share": 0.649,
+     "lift": 1.4
+    },
+    {
+     "id": "3795",
+     "name": "Plate 2 x 6",
+     "inLibrary": true,
+     "share": 0.643,
+     "lift": 1.4
+    },
+    {
+     "id": "54200",
+     "name": "Brick Sloped 30° 1 x 1 x 2/3 (Cheese Slope)",
+     "inLibrary": true,
+     "share": 0.607,
+     "lift": 1.5
+    },
+    {
+     "id": "3005",
+     "name": "Brick 1 x 1",
+     "inLibrary": true,
+     "share": 0.579,
+     "lift": 1.3
+    },
+    {
+     "id": "2420",
+     "name": "Plate 2 x 2 Corner",
+     "inLibrary": true,
+     "share": 0.512,
+     "lift": 1.5
+    },
+    {
+     "id": "2412b",
+     "name": "Tile Special 1 x 2 Grille with Bottom Groove",
+     "inLibrary": true,
+     "share": 0.523,
+     "lift": 1.5
+    },
+    {
+     "id": "3623",
+     "name": "Plate 1 x 3",
+     "inLibrary": true,
+     "share": 0.545,
+     "lift": 1.3
+    },
+    {
+     "id": "3040b",
+     "name": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+     "inLibrary": true,
+     "share": 0.483,
+     "lift": 1.6
+    },
+    {
+     "id": "3010",
+     "name": "Brick 1 x 4",
+     "inLibrary": true,
+     "share": 0.552,
+     "lift": 1.3
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.55,
+     "lift": 1.2
+    },
+    {
+     "id": "3001",
+     "name": "Brick 2 x 4",
+     "inLibrary": true,
+     "share": 0.492,
+     "lift": 1.4
+    },
+    {
+     "id": "3069b",
+     "name": "Tile 1 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.558,
+     "lift": 1.1
+    },
+    {
+     "id": "3665",
+     "name": "Brick Sloped Inverted 45° 2 x 1",
+     "inLibrary": true,
+     "share": 0.411,
+     "lift": 1.7
+    },
+    {
+     "id": "3660",
+     "name": "Brick Sloped Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+     "inLibrary": true,
+     "share": 0.405,
+     "lift": 1.7
+    },
+    {
+     "id": "4032a",
+     "name": "Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)",
+     "inLibrary": true,
+     "share": 0.465,
+     "lift": 1.2
+    },
+    {
+     "id": "11477",
+     "name": "Brick Curved 2 x 1 No Studs [1/2 Bow]",
+     "inLibrary": true,
+     "share": 0.413,
+     "lift": 1.4
+    },
+    {
+     "id": "3034",
+     "name": "Plate 2 x 8",
+     "inLibrary": true,
+     "share": 0.44,
+     "lift": 1.3
+    },
+    {
+     "id": "2431",
+     "name": "Tile 1 x 4 with Groove",
+     "inLibrary": true,
+     "share": 0.461,
+     "lift": 1.1
+    },
+    {
+     "id": "44728",
+     "name": "Bracket 1 x 2 - 2 x 2",
+     "inLibrary": true,
+     "share": 0.362,
+     "lift": 1.6
+    },
+    {
+     "id": "3039",
+     "name": "Brick Sloped 45° 2 x 2",
+     "inLibrary": true,
+     "share": 0.405,
+     "lift": 1.4
+    },
+    {
+     "id": "4070",
+     "name": "Brick Special 1 x 1 with Headlight",
+     "inLibrary": true,
+     "share": 0.382,
+     "lift": 1.5
+    },
+    {
+     "id": "3460",
+     "name": "Plate 1 x 8",
+     "inLibrary": true,
+     "share": 0.409,
+     "lift": 1.3
+    },
+    {
+     "id": "48336",
+     "name": "Plate Special 1 x 2 [Side Handle Closed Ends]",
+     "inLibrary": false,
+     "share": 0.347,
+     "lift": 1.6
+    },
+    {
+     "id": "3070b",
+     "name": "Tile 1 x 1 with Groove",
+     "inLibrary": true,
+     "share": 0.409,
+     "lift": 1.3
+    },
+    {
+     "id": "4081b",
+     "name": "Plate Special 1 x 1 with Clip Light, Bar Hole [Thick Ring]",
+     "inLibrary": false,
+     "share": 0.298,
+     "lift": 2.1
+    },
+    {
+     "id": "6091",
+     "name": "Brick Curved 1 x 2 x 1 1/3 with Curved Top",
+     "inLibrary": true,
+     "share": 0.318,
+     "lift": 1.8
+    },
+    {
+     "id": "3003",
+     "name": "Brick 2 x 2",
+     "inLibrary": true,
+     "share": 0.44,
+     "lift": 1.1
+    },
+    {
+     "id": "3622",
+     "name": "Brick 1 x 3",
+     "inLibrary": true,
+     "share": 0.378,
+     "lift": 1.3
+    },
+    {
+     "id": "60478",
+     "name": "Plate Special 1 x 2 with Handle on End [Closed Ends]",
+     "inLibrary": false,
+     "share": 0.314,
+     "lift": 1.7
+    },
+    {
+     "id": "43722",
+     "name": "Wedge Plate 3 x 2 Right",
+     "inLibrary": true,
+     "share": 0.277,
+     "lift": 2.1
+    },
+    {
+     "id": "4286",
+     "name": "Brick Sloped 33° 3 x 1",
+     "inLibrary": true,
+     "share": 0.306,
+     "lift": 1.8
+    },
+    {
+     "id": "3009",
+     "name": "Brick 1 x 6",
+     "inLibrary": true,
+     "share": 0.388,
+     "lift": 1.2
+    },
+    {
+     "id": "3068b",
+     "name": "Tile 2 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.411,
+     "lift": 1.1
+    },
+    {
+     "id": "3002",
+     "name": "Brick 2 x 3",
+     "inLibrary": true,
+     "share": 0.341,
+     "lift": 1.4
+    },
+    {
+     "id": "43723",
+     "name": "Wedge Plate 3 x 2 Left",
+     "inLibrary": true,
+     "share": 0.267,
+     "lift": 2.1
+    },
+    {
+     "id": "2654",
+     "name": "Plate Round 2 x 2 with Rounded Bottom [Boat Stud]",
+     "inLibrary": false,
+     "share": 0.333,
+     "lift": 1.4
+    },
+    {
+     "id": "15573",
+     "name": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+     "inLibrary": true,
+     "share": 0.376,
+     "lift": 1.2
+    },
+    {
+     "id": "41770",
+     "name": "Wedge Plate 4 x 2 Left",
+     "inLibrary": true,
+     "share": 0.258,
+     "lift": 2.1
+    },
+    {
+     "id": "15068",
+     "name": "Brick Curved 2 x 2 x 2/3",
+     "inLibrary": true,
+     "share": 0.341,
+     "lift": 1.3
+    },
+    {
+     "id": "85984",
+     "name": "Brick Sloped 30° 1 x 2 x 2/3",
+     "inLibrary": true,
+     "share": 0.368,
+     "lift": 1.2
+    },
+    {
+     "id": "6636",
+     "name": "Tile 1 x 6 with Groove",
+     "inLibrary": true,
+     "share": 0.347,
+     "lift": 1.3
+    },
+    {
+     "id": "3062b",
+     "name": "Brick Round 1 x 1 Open Stud",
+     "inLibrary": true,
+     "share": 0.39,
+     "lift": 1.1
+    },
+    {
+     "id": "41769",
+     "name": "Wedge Plate 4 x 2 Right",
+     "inLibrary": true,
+     "share": 0.254,
+     "lift": 2
+    },
+    {
+     "id": "3832",
+     "name": "Plate 2 x 10",
+     "inLibrary": true,
+     "share": 0.3,
+     "lift": 1.4
+    },
+    {
+     "id": "6541",
+     "name": "Technic Brick 1 x 1 with Pin Hole",
+     "inLibrary": false,
+     "share": 0.256,
+     "lift": 1.6
+    },
+    {
+     "id": "99780",
+     "name": "Bracket 1 x 2 - 1 x 2 Inverted",
+     "inLibrary": true,
+     "share": 0.287,
+     "lift": 1.3
+    },
+    {
+     "id": "3700",
+     "name": "Technic Brick 1 x 2 [1 Pin Hole]",
+     "inLibrary": false,
+     "share": 0.318,
+     "lift": 1.1
+    },
+    {
+     "id": "2540",
+     "name": "Plate Special 1 x 2 Side Handle [Free Ends]",
+     "inLibrary": false,
+     "share": 0.277,
+     "lift": 1.4
+    },
+    {
+     "id": "3008",
+     "name": "Brick 1 x 8",
+     "inLibrary": true,
+     "share": 0.267,
+     "lift": 1.4
+    },
+    {
+     "id": "3747b",
+     "name": "Brick Sloped Inverted 33° 3 x 2, Connections between Studs, Ovoid Bottom Pin",
+     "inLibrary": true,
+     "share": 0.198,
+     "lift": 2.1
+    },
+    {
+     "id": "3941",
+     "name": "Brick Round 2 x 2 with Axle Hole",
+     "inLibrary": true,
+     "share": 0.304,
+     "lift": 1.1
+    },
+    {
+     "id": "3298",
+     "name": "Brick Sloped 33° 3 x 2",
+     "inLibrary": true,
+     "share": 0.221,
+     "lift": 1.6
+    },
+    {
+     "id": "87087",
+     "name": "Brick Special 1 x 1 with Stud on 1 Side",
+     "inLibrary": true,
+     "share": 0.267,
+     "lift": 1.2
+    },
+    {
+     "id": "44302a",
+     "name": "Hinge Plate 1 x 2 Locking with 2 Fingers On End, with Groove, 9 Teeth",
+     "inLibrary": false,
+     "share": 0.153,
+     "lift": 3
+    },
+    {
+     "id": "63868",
+     "name": "Plate Special 1 x 2 with Clip Horizontal on End",
+     "inLibrary": false,
+     "share": 0.231,
+     "lift": 1.5
+    },
+    {
+     "id": "59900",
+     "name": "Cone 1 x 1 [Top Groove]",
+     "inLibrary": false,
+     "share": 0.281,
+     "lift": 1.1
+    },
+    {
+     "id": "32028",
+     "name": "Plate Special 1 x 2 with Door Rail",
+     "inLibrary": false,
+     "share": 0.24,
+     "lift": 1.4
+    },
+    {
+     "id": "3065",
+     "name": "Brick 1 x 2 without Bottom Tube",
+     "inLibrary": false,
+     "share": 0.176,
+     "lift": 2.2
+    },
+    {
+     "id": "60470b",
+     "name": "Plate Special 1 x 2 with Clips Horizontal [Open O Clips]",
+     "inLibrary": false,
+     "share": 0.221,
+     "lift": 1.5
+    },
+    {
+     "id": "99781",
+     "name": "Bracket 1 x 2 - 1 x 2",
+     "inLibrary": true,
+     "share": 0.233,
+     "lift": 1.4
+    },
+    {
+     "id": "60897",
+     "name": "Plate Special 1 x 1 with Clip Vertical [Thick Open O Clip]",
+     "inLibrary": false,
+     "share": 0.231,
+     "lift": 1.4
+    },
+    {
+     "id": "49668",
+     "name": "Plate Special 1 x 1 with Tooth",
+     "inLibrary": false,
+     "share": 0.171,
+     "lift": 2.2
+    },
+    {
+     "id": "50950",
+     "name": "Brick Curved 3 x 1 No Studs",
+     "inLibrary": true,
+     "share": 0.221,
+     "lift": 1.5
+    },
+    {
+     "id": "98138",
+     "name": "Tile Round 1 x 1",
+     "inLibrary": true,
+     "share": 0.283,
+     "lift": 1
+    },
+    {
+     "id": "4162",
+     "name": "Tile 1 x 8 with Groove",
+     "inLibrary": true,
+     "share": 0.252,
+     "lift": 1.2
+    },
+    {
+     "id": "4477",
+     "name": "Plate 1 x 10",
+     "inLibrary": true,
+     "share": 0.244,
+     "lift": 1.2
+    },
+    {
+     "id": "30414",
+     "name": "Brick Special 1 x 4 with 4 Studs on One Side",
+     "inLibrary": false,
+     "share": 0.231,
+     "lift": 1.3
+    },
+    {
+     "id": "30374",
+     "name": "Bar 4L (Lightsaber Blade / Wand)",
+     "inLibrary": false,
+     "share": 0.24,
+     "lift": 1.2
+    },
+    {
+     "id": "3032",
+     "name": "Plate 4 x 6",
+     "inLibrary": true,
+     "share": 0.275,
+     "lift": 1
+    },
+    {
+     "id": "2456",
+     "name": "Brick 2 x 6",
+     "inLibrary": true,
+     "share": 0.231,
+     "lift": 1.3
+    },
+    {
+     "id": "63864",
+     "name": "Tile 1 x 3",
+     "inLibrary": true,
+     "share": 0.244,
+     "lift": 1.2
+    },
+    {
+     "id": "99207",
+     "name": "Bracket 1 x 2 - 2 x 2 Inverted",
+     "inLibrary": false,
+     "share": 0.229,
+     "lift": 1.2
+    },
+    {
+     "id": "2357",
+     "name": "Brick 2 x 2 Corner",
+     "inLibrary": true,
+     "share": 0.236,
+     "lift": 1.2
+    }
+   ],
+   "colors": [
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.172
+    },
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.133
+    },
+    {
+     "id": 71,
+     "name": "Light Bluish Gray",
+     "share": 0.108
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.077
+    },
+    {
+     "id": 72,
+     "name": "Dark Bluish Gray",
+     "share": 0.074
+    },
+    {
+     "id": 19,
+     "name": "Tan",
+     "share": 0.065
+    },
+    {
+     "id": 14,
+     "name": "Yellow",
+     "share": 0.05
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.05
+    },
+    {
+     "id": 70,
+     "name": "Reddish Brown",
+     "share": 0.032
+    },
+    {
+     "id": 2,
+     "name": "Green",
+     "share": 0.027
+    },
+    {
+     "id": 272,
+     "name": "Dark Blue",
+     "share": 0.016
+    },
+    {
+     "id": 47,
+     "name": "Trans-Clear",
+     "share": 0.015
+    },
+    {
+     "id": 25,
+     "name": "Orange",
+     "share": 0.013
+    },
+    {
+     "id": 28,
+     "name": "Dark Tan",
+     "share": 0.012
+    }
+   ]
+  },
+  "racing": {
+   "sets": 252,
+   "libraryScores": [
+    [
+     "3023",
+     0.849
+    ],
+    [
+     "54200",
+     0.849
+    ],
+    [
+     "3710",
+     0.844
+    ],
+    [
+     "6141",
+     0.816
+    ],
+    [
+     "3020",
+     0.774
+    ],
+    [
+     "2420",
+     0.771
+    ],
+    [
+     "3069b",
+     0.751
+    ],
+    [
+     "3022",
+     0.738
+    ],
+    [
+     "2431",
+     0.738
+    ],
+    [
+     "2412b",
+     0.697
+    ],
+    [
+     "3021",
+     0.691
+    ],
+    [
+     "3666",
+     0.686
+    ],
+    [
+     "3070b",
+     0.679
+    ],
+    [
+     "3795",
+     0.667
+    ],
+    [
+     "3024",
+     0.654
+    ],
+    [
+     "6636",
+     0.584
+    ],
+    [
+     "3068b",
+     0.58
+    ],
+    [
+     "3623",
+     0.544
+    ],
+    [
+     "50950",
+     0.536
+    ],
+    [
+     "4070",
+     0.491
+    ],
+    [
+     "99780",
+     0.478
+    ],
+    [
+     "11477",
+     0.438
+    ],
+    [
+     "43723",
+     0.43
+    ],
+    [
+     "43722",
+     0.426
+    ],
+    [
+     "3031",
+     0.409
+    ],
+    [
+     "85984",
+     0.387
+    ],
+    [
+     "44728",
+     0.375
+    ],
+    [
+     "3001",
+     0.373
+    ],
+    [
+     "61678",
+     0.35
+    ],
+    [
+     "15573",
+     0.348
+    ],
+    [
+     "4162",
+     0.342
+    ],
+    [
+     "3004",
+     0.333
+    ],
+    [
+     "3034",
+     0.32
+    ],
+    [
+     "99781",
+     0.318
+    ],
+    [
+     "15068",
+     0.315
+    ],
+    [
+     "63864",
+     0.315
+    ],
+    [
+     "3460",
+     0.296
+    ],
+    [
+     "4865b",
+     0.283
+    ],
+    [
+     "87079",
+     0.27
+    ],
+    [
+     "3010",
+     0.256
+    ],
+    [
+     "2432",
+     0.253
+    ],
+    [
+     "3005",
+     0.247
+    ],
+    [
+     "3003",
+     0.23
+    ],
+    [
+     "41769",
+     0.22
+    ],
+    [
+     "41770",
+     0.22
+    ],
+    [
+     "3002",
+     0.198
+    ],
+    [
+     "3040b",
+     0.195
+    ],
+    [
+     "93273",
+     0.177
+    ],
+    [
+     "87087",
+     0.173
+    ],
+    [
+     "3009",
+     0.167
+    ],
+    [
+     "3062b",
+     0.167
+    ],
+    [
+     "98138",
+     0.164
+    ],
+    [
+     "3660",
+     0.16
+    ],
+    [
+     "3832",
+     0.151
+    ],
+    [
+     "3032",
+     0.141
+    ],
+    [
+     "3957a",
+     0.12
+    ],
+    [
+     "3665",
+     0.118
+    ],
+    [
+     "4477",
+     0.112
+    ],
+    [
+     "3622",
+     0.11
+    ],
+    [
+     "6091",
+     0.106
+    ],
+    [
+     "3035",
+     0.102
+    ],
+    [
+     "26603",
+     0.1
+    ],
+    [
+     "2357",
+     0.099
+    ],
+    [
+     "26601",
+     0.098
+    ],
+    [
+     "2465",
+     0.095
+    ],
+    [
+     "4032a",
+     0.092
+    ],
+    [
+     "3039",
+     0.09
+    ],
+    [
+     "4864b",
+     0.087
+    ],
+    [
+     "3008",
+     0.086
+    ],
+    [
+     "6112",
+     0.085
+    ],
+    [
+     "6111",
+     0.083
+    ],
+    [
+     "2456",
+     0.077
+    ],
+    [
+     "2445",
+     0.072
+    ],
+    [
+     "4286",
+     0.071
+    ],
+    [
+     "2877",
+     0.068
+    ],
+    [
+     "3037",
+     0.065
+    ],
+    [
+     "4150",
+     0.06
+    ],
+    [
+     "3794b",
+     0.058
+    ],
+    [
+     "4589",
+     0.058
+    ],
+    [
+     "3941",
+     0.057
+    ],
+    [
+     "30363",
+     0.047
+    ],
+    [
+     "2450",
+     0.045
+    ],
+    [
+     "6191",
+     0.043
+    ],
+    [
+     "4460b",
+     0.042
+    ],
+    [
+     "3036",
+     0.04
+    ],
+    [
+     "3747b",
+     0.037
+    ],
+    [
+     "30136",
+     0.036
+    ],
+    [
+     "3308",
+     0.03
+    ],
+    [
+     "2454a",
+     0.029
+    ],
+    [
+     "3030",
+     0.027
+    ],
+    [
+     "60479",
+     0.027
+    ],
+    [
+     "30165",
+     0.026
+    ],
+    [
+     "3028",
+     0.026
+    ],
+    [
+     "41539",
+     0.025
+    ],
+    [
+     "3298",
+     0.024
+    ],
+    [
+     "3029",
+     0.024
+    ],
+    [
+     "3006",
+     0.023
+    ],
+    [
+     "2653",
+     0.021
+    ],
+    [
+     "3007",
+     0.021
+    ],
+    [
+     "4740",
+     0.02
+    ],
+    [
+     "4215b",
+     0.018
+    ],
+    [
+     "4161",
+     0.017
+    ],
+    [
+     "85080",
+     0.016
+    ],
+    [
+     "3038",
+     0.016
+    ],
+    [
+     "3958",
+     0.013
+    ],
+    [
+     "2437",
+     0.012
+    ],
+    [
+     "3245c",
+     0.011
+    ],
+    [
+     "3033",
+     0.009
+    ],
+    [
+     "3297",
+     0.009
+    ],
+    [
+     "3045",
+     0.009
+    ],
+    [
+     "3299",
+     0.008
+    ],
+    [
+     "3811",
+     0.007
+    ],
+    [
+     "3942c",
+     0.005
+    ],
+    [
+     "3044c",
+     0.004
+    ],
+    [
+     "87081",
+     0.004
+    ],
+    [
+     "14769",
+     0.004
+    ],
+    [
+     "3659",
+     0.003
+    ],
+    [
+     "60592",
+     0.003
+    ],
+    [
+     "2453b",
+     0.003
+    ],
+    [
+     "3939",
+     0.003
+    ],
+    [
+     "3185",
+     0.003
+    ],
+    [
+     "4490",
+     0.003
+    ],
+    [
+     "30055",
+     0.002
+    ],
+    [
+     "3633",
+     0.002
+    ],
+    [
+     "98283",
+     0.001
+    ],
+    [
+     "60596",
+     0.001
+    ],
+    [
+     "3046a",
+     0.001
+    ],
+    [
+     "3043",
+     0.001
+    ],
+    [
+     "3455",
+     0.001
+    ],
+    [
+     "3307",
+     0.001
+    ],
+    [
+     "3300",
+     0.001
+    ],
+    [
+     "15533",
+     0.001
+    ],
+    [
+     "6182",
+     0.001
+    ],
+    [
+     "30367c",
+     0
+    ],
+    [
+     "14716",
+     0
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "30029",
+     "name": "Vehicle Base 4 x 10 x 2/3 with 4 x 2 Recessed Center with Smooth Underside",
+     "inLibrary": false,
+     "share": 0.23,
+     "lift": 24.1
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.79,
+     "lift": 1.1
+    },
+    {
+     "id": "54200",
+     "name": "Brick Sloped 30° 1 x 1 x 2/3 (Cheese Slope)",
+     "inLibrary": true,
+     "share": 0.635,
+     "lift": 1.5
+    },
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.734,
+     "lift": 1.2
+    },
+    {
+     "id": "6141",
+     "name": "Plate Round 1 x 1 with Solid Stud",
+     "inLibrary": true,
+     "share": 0.706,
+     "lift": 1.2
+    },
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.714,
+     "lift": 1.1
+    },
+    {
+     "id": "2420",
+     "name": "Plate 2 x 2 Corner",
+     "inLibrary": true,
+     "share": 0.548,
+     "lift": 1.7
+    },
+    {
+     "id": "3069b",
+     "name": "Tile 1 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.635,
+     "lift": 1.3
+    },
+    {
+     "id": "3022",
+     "name": "Plate 2 x 2",
+     "inLibrary": true,
+     "share": 0.687,
+     "lift": 1.1
+    },
+    {
+     "id": "2431",
+     "name": "Tile 1 x 4 with Groove",
+     "inLibrary": true,
+     "share": 0.575,
+     "lift": 1.4
+    },
+    {
+     "id": "18977",
+     "name": "Tyre 24 x 12 Low Profile",
+     "inLibrary": false,
+     "share": 0.175,
+     "lift": 16.2
+    },
+    {
+     "id": "2412b",
+     "name": "Tile Special 1 x 2 Grille with Bottom Groove",
+     "inLibrary": true,
+     "share": 0.532,
+     "lift": 1.5
+    },
+    {
+     "id": "3021",
+     "name": "Plate 2 x 3",
+     "inLibrary": true,
+     "share": 0.623,
+     "lift": 1.2
+    },
+    {
+     "id": "18974",
+     "name": "Wheel Arch, Mudguard 4 x 2 1/2 x 2 1/3",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 33.4
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.575,
+     "lift": 1.3
+    },
+    {
+     "id": "3070b",
+     "name": "Tile 1 x 1 with Groove",
+     "inLibrary": true,
+     "share": 0.504,
+     "lift": 1.5
+    },
+    {
+     "id": "3795",
+     "name": "Plate 2 x 6",
+     "inLibrary": true,
+     "share": 0.575,
+     "lift": 1.2
+    },
+    {
+     "id": "3024",
+     "name": "Plate 1 x 1",
+     "inLibrary": true,
+     "share": 0.563,
+     "lift": 1.2
+    },
+    {
+     "id": "18976",
+     "name": "Wheel 18 x 12 with Axle Hole and Stud",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 21.6
+    },
+    {
+     "id": "6636",
+     "name": "Tile 1 x 6 with Groove",
+     "inLibrary": true,
+     "share": 0.429,
+     "lift": 1.6
+    },
+    {
+     "id": "3068b",
+     "name": "Tile 2 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.484,
+     "lift": 1.3
+    },
+    {
+     "id": "3623",
+     "name": "Plate 1 x 3",
+     "inLibrary": true,
+     "share": 0.484,
+     "lift": 1.2
+    },
+    {
+     "id": "50950",
+     "name": "Brick Curved 3 x 1 No Studs",
+     "inLibrary": true,
+     "share": 0.325,
+     "lift": 2.1
+    },
+    {
+     "id": "4070",
+     "name": "Brick Special 1 x 1 with Headlight",
+     "inLibrary": true,
+     "share": 0.377,
+     "lift": 1.5
+    },
+    {
+     "id": "29119",
+     "name": "Brick Wedged, Curved 2 x 1 with Stud Notch Right",
+     "inLibrary": false,
+     "share": 0.266,
+     "lift": 2.6
+    },
+    {
+     "id": "6231",
+     "name": "Panel 1 x 1 x 1 Corner",
+     "inLibrary": false,
+     "share": 0.234,
+     "lift": 3.3
+    },
+    {
+     "id": "29120",
+     "name": "Brick Wedged, Curved 2 x 1 with Stud Notch Left",
+     "inLibrary": false,
+     "share": 0.266,
+     "lift": 2.6
+    },
+    {
+     "id": "99780",
+     "name": "Bracket 1 x 2 - 1 x 2 Inverted",
+     "inLibrary": true,
+     "share": 0.345,
+     "lift": 1.6
+    },
+    {
+     "id": "36841",
+     "name": "Bracket 1 x 1 - 1 x 1",
+     "inLibrary": false,
+     "share": 0.242,
+     "lift": 2.8
+    },
+    {
+     "id": "3385",
+     "name": "Vehicle Base 6 x 12 x 1 with Holes, 6 Studs On Sides, 1 x 2 Cutouts on Ends",
+     "inLibrary": false,
+     "share": 0.087,
+     "lift": 39.6
+    },
+    {
+     "id": "72206",
+     "name": "Wheel Rim 24 x 12 with Black Tyre",
+     "inLibrary": false,
+     "share": 0.103,
+     "lift": 21.2
+    },
+    {
+     "id": "24299",
+     "name": "Wedge Plate 2 x 2 Left",
+     "inLibrary": false,
+     "share": 0.226,
+     "lift": 3.1
+    },
+    {
+     "id": "24307",
+     "name": "Wedge Plate 2 x 2 Right",
+     "inLibrary": false,
+     "share": 0.226,
+     "lift": 3
+    },
+    {
+     "id": "18975",
+     "name": "Brick Special 2 x 4 x 1 1/3 with Pin Holes and 2 x 2 Recessed",
+     "inLibrary": false,
+     "share": 0.103,
+     "lift": 18.4
+    },
+    {
+     "id": "3668",
+     "name": "Brick Special 2 x 6 x 1 1/3 with Axle Holes and 2 x 4 Recessed, Ridges at Underside",
+     "inLibrary": false,
+     "share": 0.107,
+     "lift": 16.2
+    },
+    {
+     "id": "11477",
+     "name": "Brick Curved 2 x 1 No Studs [1/2 Bow]",
+     "inLibrary": true,
+     "share": 0.369,
+     "lift": 1.3
+    },
+    {
+     "id": "50951",
+     "name": "Tyre 14 x 6 Solid Smooth",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 8.4
+    },
+    {
+     "id": "43723",
+     "name": "Wedge Plate 3 x 2 Left",
+     "inLibrary": true,
+     "share": 0.266,
+     "lift": 2.1
+    },
+    {
+     "id": "2436",
+     "name": "Bracket 1 x 2 - 1 x 4 [Square Corners]",
+     "inLibrary": false,
+     "share": 0.19,
+     "lift": 3.8
+    },
+    {
+     "id": "43722",
+     "name": "Wedge Plate 3 x 2 Right",
+     "inLibrary": true,
+     "share": 0.266,
+     "lift": 2
+    },
+    {
+     "id": "3031",
+     "name": "Plate 4 x 4",
+     "inLibrary": true,
+     "share": 0.361,
+     "lift": 1.2
+    },
+    {
+     "id": "36840",
+     "name": "Bracket 1 x 1 - 1 x 1 Inverted",
+     "inLibrary": false,
+     "share": 0.238,
+     "lift": 2.2
+    },
+    {
+     "id": "25269",
+     "name": "Tile Round 1 x 1 Quarter",
+     "inLibrary": false,
+     "share": 0.286,
+     "lift": 1.7
+    },
+    {
+     "id": "48336",
+     "name": "Plate Special 1 x 2 [Side Handle Closed Ends]",
+     "inLibrary": false,
+     "share": 0.31,
+     "lift": 1.5
+    },
+    {
+     "id": "99207",
+     "name": "Bracket 1 x 2 - 2 x 2 Inverted",
+     "inLibrary": false,
+     "share": 0.29,
+     "lift": 1.5
+    },
+    {
+     "id": "85984",
+     "name": "Brick Sloped 30° 1 x 2 x 2/3",
+     "inLibrary": true,
+     "share": 0.353,
+     "lift": 1.1
+    },
+    {
+     "id": "55982",
+     "name": "Wheel 18mm x 14mm with Axle Hole, Fake Bolts and Shallow Spokes",
+     "inLibrary": false,
+     "share": 0.131,
+     "lift": 6.4
+    },
+    {
+     "id": "44728",
+     "name": "Bracket 1 x 2 - 2 x 2",
+     "inLibrary": true,
+     "share": 0.302,
+     "lift": 1.4
+    },
+    {
+     "id": "3001",
+     "name": "Brick 2 x 4",
+     "inLibrary": true,
+     "share": 0.369,
+     "lift": 1
+    },
+    {
+     "id": "5091",
+     "name": "Tile 1 x 2 with Stud Notch Left",
+     "inLibrary": false,
+     "share": 0.147,
+     "lift": 4.8
+    },
+    {
+     "id": "73825",
+     "name": "Bracket 1 x 1 - 1 x 2 Inverted",
+     "inLibrary": false,
+     "share": 0.194,
+     "lift": 2.7
+    },
+    {
+     "id": "5092",
+     "name": "Tile 1 x 2 with Stud Notch Right",
+     "inLibrary": false,
+     "share": 0.147,
+     "lift": 4.7
+    },
+    {
+     "id": "65635",
+     "name": "Brick Special 2 x 6 x 1 1/3 with Axle Holes and 2 x 4 Recessed, Bar at Underside",
+     "inLibrary": false,
+     "share": 0.075,
+     "lift": 27.3
+    },
+    {
+     "id": "6157",
+     "name": "Plate Special 2 x 2 with Wheels Holder Wide",
+     "inLibrary": false,
+     "share": 0.143,
+     "lift": 4.8
+    },
+    {
+     "id": "65634",
+     "name": "Vehicle Base 6 x 12 x 1 with Holes, 5 x 4 Recessed Center, 6 Studs On sides, 1 x 2 Cutouts on Ends",
+     "inLibrary": false,
+     "share": 0.071,
+     "lift": 31.1
+    },
+    {
+     "id": "6632",
+     "name": "Technic Beam 1 x 3 Thin",
+     "inLibrary": false,
+     "share": 0.194,
+     "lift": 2.5
+    },
+    {
+     "id": "61678",
+     "name": "Brick Curved 4 x 1 No Studs [Stud Holder with Asymmetric Ridges]",
+     "inLibrary": true,
+     "share": 0.115,
+     "lift": 7.2
+    },
+    {
+     "id": "15573",
+     "name": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+     "inLibrary": true,
+     "share": 0.333,
+     "lift": 1.1
+    },
+    {
+     "id": "4162",
+     "name": "Tile 1 x 8 with Groove",
+     "inLibrary": true,
+     "share": 0.282,
+     "lift": 1.3
+    },
+    {
+     "id": "41669",
+     "name": "Technic Tooth 1 x 3 with Axle Hole [Rounded Underside]",
+     "inLibrary": false,
+     "share": 0.127,
+     "lift": 5.2
+    },
+    {
+     "id": "3004",
+     "name": "Brick 1 x 2",
+     "inLibrary": true,
+     "share": 0.413,
+     "lift": 0.7
+    },
+    {
+     "id": "35480",
+     "name": "Plate Special 1 x 2 Rounded with 2 Open Studs",
+     "inLibrary": false,
+     "share": 0.254,
+     "lift": 1.4
+    },
+    {
+     "id": "32140",
+     "name": "Technic Beam 2 x 4 L-Shape Thick",
+     "inLibrary": false,
+     "share": 0.179,
+     "lift": 2.5
+    },
+    {
+     "id": "3034",
+     "name": "Plate 2 x 8",
+     "inLibrary": true,
+     "share": 0.333,
+     "lift": 0.9
+    },
+    {
+     "id": "99781",
+     "name": "Bracket 1 x 2 - 1 x 2",
+     "inLibrary": true,
+     "share": 0.246,
+     "lift": 1.5
+    },
+    {
+     "id": "15068",
+     "name": "Brick Curved 2 x 2 x 2/3",
+     "inLibrary": true,
+     "share": 0.29,
+     "lift": 1.1
+    },
+    {
+     "id": "63864",
+     "name": "Tile 1 x 3",
+     "inLibrary": true,
+     "share": 0.266,
+     "lift": 1.3
+    },
+    {
+     "id": "41677",
+     "name": "Technic Beam 1 x 2 Thin",
+     "inLibrary": false,
+     "share": 0.183,
+     "lift": 2.3
+    },
+    {
+     "id": "3387",
+     "name": "Wheel Arch, Mudguard 4 x 2 x 2 1/2",
+     "inLibrary": false,
+     "share": 0.083,
+     "lift": 12.4
+    },
+    {
+     "id": "44674",
+     "name": "Mudguard 2 x 4 with Molded Headlights",
+     "inLibrary": false,
+     "share": 0.099,
+     "lift": 7.7
+    },
+    {
+     "id": "3460",
+     "name": "Plate 1 x 8",
+     "inLibrary": true,
+     "share": 0.306,
+     "lift": 1
+    },
+    {
+     "id": "50947",
+     "name": "Wheel Arch, Mudguard 1 x 4 1/2",
+     "inLibrary": false,
+     "share": 0.071,
+     "lift": 15.9
+    },
+    {
+     "id": "32526",
+     "name": "Technic Beam 3 x 5 L-Shape Thick",
+     "inLibrary": false,
+     "share": 0.155,
+     "lift": 2.6
+    },
+    {
+     "id": "4865b",
+     "name": "Panel 1 x 2 x 1 [Rounded Corners]",
+     "inLibrary": true,
+     "share": 0.198,
+     "lift": 1.7
+    },
+    {
+     "id": "32534",
+     "name": "Technic Panel Fairing # 7 Small Long, Large Hole, Side A",
+     "inLibrary": false,
+     "share": 0.063,
+     "lift": 20.9
+    },
+    {
+     "id": "32535",
+     "name": "Technic Panel Fairing # 8 Small Long, Large Hole, Side B",
+     "inLibrary": false,
+     "share": 0.063,
+     "lift": 20.9
+    },
+    {
+     "id": "5093",
+     "name": "Brick Wedged, Curved 2 x 2 with Stud Notch Right",
+     "inLibrary": false,
+     "share": 0.091,
+     "lift": 7.5
+    },
+    {
+     "id": "5095",
+     "name": "Brick Wedged, Curved 2 x 2 with Stud Notch Left",
+     "inLibrary": false,
+     "share": 0.091,
+     "lift": 7.3
+    },
+    {
+     "id": "50943",
+     "name": "Engine / Air Scoop 2 x 2",
+     "inLibrary": false,
+     "share": 0.111,
+     "lift": 4.6
+    },
+    {
+     "id": "85861",
+     "name": "Plate Round 1 x 1 with Open Stud",
+     "inLibrary": false,
+     "share": 0.242,
+     "lift": 1.2
+    }
+   ],
+   "colors": [
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.369
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.141
+    },
+    {
+     "id": 71,
+     "name": "Light Bluish Gray",
+     "share": 0.103
+    },
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.07
+    },
+    {
+     "id": 72,
+     "name": "Dark Bluish Gray",
+     "share": 0.064
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.047
+    },
+    {
+     "id": 14,
+     "name": "Yellow",
+     "share": 0.043
+    },
+    {
+     "id": 7,
+     "name": "Light Gray",
+     "share": 0.02
+    },
+    {
+     "id": 19,
+     "name": "Tan",
+     "share": 0.014
+    },
+    {
+     "id": 25,
+     "name": "Orange",
+     "share": 0.014
+    },
+    {
+     "id": 27,
+     "name": "Lime",
+     "share": 0.013
+    },
+    {
+     "id": 2,
+     "name": "Green",
+     "share": 0.01
+    },
+    {
+     "id": 36,
+     "name": "Trans-Red",
+     "share": 0.008
+    },
+    {
+     "id": 47,
+     "name": "Trans-Clear",
+     "share": 0.006
+    }
+   ]
+  },
+  "trains": {
+   "sets": 137,
+   "libraryScores": [
+    [
+     "3009",
+     1.349
+    ],
+    [
+     "3004",
+     1.186
+    ],
+    [
+     "3010",
+     1.105
+    ],
+    [
+     "3020",
+     1.062
+    ],
+    [
+     "3005",
+     1.022
+    ],
+    [
+     "3023",
+     0.928
+    ],
+    [
+     "3034",
+     0.875
+    ],
+    [
+     "3037",
+     0.819
+    ],
+    [
+     "3008",
+     0.798
+    ],
+    [
+     "3022",
+     0.711
+    ],
+    [
+     "3021",
+     0.7
+    ],
+    [
+     "3297",
+     0.621
+    ],
+    [
+     "3032",
+     0.59
+    ],
+    [
+     "3795",
+     0.559
+    ],
+    [
+     "3710",
+     0.546
+    ],
+    [
+     "3039",
+     0.544
+    ],
+    [
+     "3024",
+     0.501
+    ],
+    [
+     "3660",
+     0.501
+    ],
+    [
+     "3035",
+     0.433
+    ],
+    [
+     "4070",
+     0.42
+    ],
+    [
+     "3031",
+     0.402
+    ],
+    [
+     "3666",
+     0.394
+    ],
+    [
+     "3460",
+     0.388
+    ],
+    [
+     "3622",
+     0.388
+    ],
+    [
+     "3623",
+     0.371
+    ],
+    [
+     "4215b",
+     0.351
+    ],
+    [
+     "3832",
+     0.348
+    ],
+    [
+     "3038",
+     0.344
+    ],
+    [
+     "3068b",
+     0.334
+    ],
+    [
+     "3040b",
+     0.329
+    ],
+    [
+     "6141",
+     0.327
+    ],
+    [
+     "3185",
+     0.315
+    ],
+    [
+     "4162",
+     0.304
+    ],
+    [
+     "2877",
+     0.289
+    ],
+    [
+     "3069b",
+     0.289
+    ],
+    [
+     "2412b",
+     0.284
+    ],
+    [
+     "3029",
+     0.283
+    ],
+    [
+     "3298",
+     0.271
+    ],
+    [
+     "3633",
+     0.271
+    ],
+    [
+     "3001",
+     0.26
+    ],
+    [
+     "4589",
+     0.252
+    ],
+    [
+     "3665",
+     0.248
+    ],
+    [
+     "3036",
+     0.238
+    ],
+    [
+     "4477",
+     0.236
+    ],
+    [
+     "3941",
+     0.225
+    ],
+    [
+     "4161",
+     0.219
+    ],
+    [
+     "3062b",
+     0.215
+    ],
+    [
+     "3028",
+     0.201
+    ],
+    [
+     "4032a",
+     0.201
+    ],
+    [
+     "3006",
+     0.196
+    ],
+    [
+     "2431",
+     0.172
+    ],
+    [
+     "3007",
+     0.162
+    ],
+    [
+     "2456",
+     0.16
+    ],
+    [
+     "3455",
+     0.136
+    ],
+    [
+     "3045",
+     0.135
+    ],
+    [
+     "2420",
+     0.133
+    ],
+    [
+     "6111",
+     0.133
+    ],
+    [
+     "3030",
+     0.129
+    ],
+    [
+     "3033",
+     0.127
+    ],
+    [
+     "3070b",
+     0.126
+    ],
+    [
+     "4864b",
+     0.11
+    ],
+    [
+     "3002",
+     0.11
+    ],
+    [
+     "4286",
+     0.109
+    ],
+    [
+     "4150",
+     0.106
+    ],
+    [
+     "3003",
+     0.1
+    ],
+    [
+     "2357",
+     0.095
+    ],
+    [
+     "2432",
+     0.092
+    ],
+    [
+     "6112",
+     0.086
+    ],
+    [
+     "2465",
+     0.069
+    ],
+    [
+     "2454a",
+     0.05
+    ],
+    [
+     "6636",
+     0.047
+    ],
+    [
+     "3300",
+     0.034
+    ],
+    [
+     "3957a",
+     0.031
+    ],
+    [
+     "3471",
+     0.031
+    ],
+    [
+     "3958",
+     0.028
+    ],
+    [
+     "2445",
+     0.028
+    ],
+    [
+     "3939",
+     0.028
+    ],
+    [
+     "3299",
+     0.024
+    ],
+    [
+     "30136",
+     0.022
+    ],
+    [
+     "4490",
+     0.017
+    ],
+    [
+     "6091",
+     0.014
+    ],
+    [
+     "2653",
+     0.014
+    ],
+    [
+     "2437",
+     0.011
+    ],
+    [
+     "3048c",
+     0.009
+    ],
+    [
+     "3811",
+     0.006
+    ],
+    [
+     "4740",
+     0.006
+    ],
+    [
+     "30055",
+     0.005
+    ],
+    [
+     "3043",
+     0.003
+    ],
+    [
+     "3307",
+     0.003
+    ],
+    [
+     "3659",
+     0.003
+    ],
+    [
+     "30165",
+     0.002
+    ],
+    [
+     "3942c",
+     0.001
+    ],
+    [
+     "54200",
+     0
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "4022",
+     "name": "Train Buffer Beam",
+     "inLibrary": false,
+     "share": 0.467,
+     "lift": 67.7
+    },
+    {
+     "id": "458",
+     "name": "Tyre for Train Wheel for Electric Train Motor 12V",
+     "inLibrary": false,
+     "share": 0.277,
+     "lift": 79.4
+    },
+    {
+     "id": "3009",
+     "name": "Brick 1 x 6",
+     "inLibrary": true,
+     "share": 0.759,
+     "lift": 2.4
+    },
+    {
+     "id": "4025",
+     "name": "Tile Special 6 x 4 with Beveled Edges and 5mm Pin (Train Bogie Plate)",
+     "inLibrary": false,
+     "share": 0.226,
+     "lift": 38.5
+    },
+    {
+     "id": "3004",
+     "name": "Brick 1 x 2",
+     "inLibrary": true,
+     "share": 0.869,
+     "lift": 1.6
+    },
+    {
+     "id": "3027",
+     "name": "Plate 6 x 16",
+     "inLibrary": false,
+     "share": 0.358,
+     "lift": 8.6
+    },
+    {
+     "id": "4079",
+     "name": "Seat / Chair 2 x 2",
+     "inLibrary": false,
+     "share": 0.365,
+     "lift": 7.8
+    },
+    {
+     "id": "3003a",
+     "name": "Brick 2 x 2 without Inside Ridges",
+     "inLibrary": false,
+     "share": 0.343,
+     "lift": 8.8
+    },
+    {
+     "id": "3010",
+     "name": "Brick 1 x 4",
+     "inLibrary": true,
+     "share": 0.759,
+     "lift": 1.7
+    },
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.861,
+     "lift": 1.4
+    },
+    {
+     "id": "3001a",
+     "name": "Brick 2 x 4 without Cross Supports",
+     "inLibrary": false,
+     "share": 0.314,
+     "lift": 9.4
+    },
+    {
+     "id": "4175",
+     "name": "Plate Special 1 x 2 with Ladder",
+     "inLibrary": false,
+     "share": 0.328,
+     "lift": 8.1
+    },
+    {
+     "id": "4183",
+     "name": "Glass for Train Door Lip On Top and Bottom",
+     "inLibrary": false,
+     "share": 0.19,
+     "lift": 43
+    },
+    {
+     "id": "3005",
+     "name": "Brick 1 x 1",
+     "inLibrary": true,
+     "share": 0.73,
+     "lift": 1.6
+    },
+    {
+     "id": "upn0383a",
+     "name": "Train Wheel Spoked for Motor",
+     "inLibrary": false,
+     "share": 0.161,
+     "lift": 75.9
+    },
+    {
+     "id": "3229a",
+     "name": "Vehicle Track, Train, Tapered Rail Curved Outside",
+     "inLibrary": false,
+     "share": 0.153,
+     "lift": 72.5
+    },
+    {
+     "id": "3230a",
+     "name": "Vehicle Track, Train, Tapered Rail Curved Inside",
+     "inLibrary": false,
+     "share": 0.153,
+     "lift": 72.5
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.832,
+     "lift": 1.2
+    },
+    {
+     "id": "3040a",
+     "name": "Brick Sloped 45° 2 x 1 without Bottom Pin",
+     "inLibrary": false,
+     "share": 0.219,
+     "lift": 17.5
+    },
+    {
+     "id": "3034",
+     "name": "Plate 2 x 8",
+     "inLibrary": true,
+     "share": 0.606,
+     "lift": 1.7
+    },
+    {
+     "id": "3228a",
+     "name": "Vehicle Track, Train, Tapered Rail Straight 16L",
+     "inLibrary": false,
+     "share": 0.153,
+     "lift": 45.1
+    },
+    {
+     "id": "3062a",
+     "name": "Brick Round 1 x 1 Solid Stud",
+     "inLibrary": false,
+     "share": 0.234,
+     "lift": 11.2
+    },
+    {
+     "id": "3037",
+     "name": "Brick Sloped 45° 2 x 4",
+     "inLibrary": true,
+     "share": 0.387,
+     "lift": 3.3
+    },
+    {
+     "id": "3008",
+     "name": "Brick 1 x 8",
+     "inLibrary": true,
+     "share": 0.46,
+     "lift": 2.3
+    },
+    {
+     "id": "3488",
+     "name": "Train Buffer Single",
+     "inLibrary": false,
+     "share": 0.124,
+     "lift": 79.4
+    },
+    {
+     "id": "4033",
+     "name": "Window 1 x 4 x 3 Train with All Studs Hollow",
+     "inLibrary": false,
+     "share": 0.161,
+     "lift": 26.1
+    },
+    {
+     "id": "4036",
+     "name": "Glass for Train Window 1 x 2 x 3",
+     "inLibrary": false,
+     "share": 0.124,
+     "lift": 64.3
+    },
+    {
+     "id": "4034",
+     "name": "Glass for Train Window 1 x 4 x 3",
+     "inLibrary": false,
+     "share": 0.131,
+     "lift": 47.6
+    },
+    {
+     "id": "3022",
+     "name": "Plate 2 x 2",
+     "inLibrary": true,
+     "share": 0.672,
+     "lift": 1.1
+    },
+    {
+     "id": "3021",
+     "name": "Plate 2 x 3",
+     "inLibrary": true,
+     "share": 0.628,
+     "lift": 1.2
+    },
+    {
+     "id": "3228b",
+     "name": "Vehicle Track, Train, Slotted Rail Straight",
+     "inLibrary": false,
+     "share": 0.117,
+     "lift": 57.7
+    },
+    {
+     "id": "3297",
+     "name": "Brick Sloped 33° 3 x 4",
+     "inLibrary": true,
+     "share": 0.248,
+     "lift": 4.7
+    },
+    {
+     "id": "6584",
+     "name": "Vehicle Base, Train 6 x 24 with Two 1 x 2 Cutouts and 3 Round Holes Each End",
+     "inLibrary": false,
+     "share": 0.109,
+     "lift": 49.6
+    },
+    {
+     "id": "4035",
+     "name": "Window 1 x 2 x 3 Train",
+     "inLibrary": false,
+     "share": 0.124,
+     "lift": 29.3
+    },
+    {
+     "id": "3058b",
+     "name": "Plate Special 6 x 16 with Motor Opening Wide",
+     "inLibrary": false,
+     "share": 0.102,
+     "lift": 61.8
+    },
+    {
+     "id": "3032",
+     "name": "Plate 4 x 6",
+     "inLibrary": true,
+     "share": 0.431,
+     "lift": 1.6
+    },
+    {
+     "id": "2871a",
+     "name": "Train Motor Decorative Side 10 x 2 x 2 with Closed Hub Points (for 9V Train Motor)",
+     "inLibrary": false,
+     "share": 0.095,
+     "lift": 64.5
+    },
+    {
+     "id": "3795",
+     "name": "Plate 2 x 6",
+     "inLibrary": true,
+     "share": 0.518,
+     "lift": 1.1
+    },
+    {
+     "id": "4166",
+     "name": "Vehicle Track, Train, Sleeper Plate 2 x 8 with Cable Grooves",
+     "inLibrary": false,
+     "share": 0.088,
+     "lift": 79.4
+    },
+    {
+     "id": "3794a",
+     "name": "Plate Special 1 x 2 with 1 Stud without Groove (Jumper)",
+     "inLibrary": false,
+     "share": 0.292,
+     "lift": 2.7
+    },
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.569,
+     "lift": 0.9
+    },
+    {
+     "id": "3039",
+     "name": "Brick Sloped 45° 2 x 2",
+     "inLibrary": true,
+     "share": 0.423,
+     "lift": 1.4
+    },
+    {
+     "id": "4182",
+     "name": "Door 1 x 4 x 5 Train Right",
+     "inLibrary": false,
+     "share": 0.102,
+     "lift": 34.7
+    },
+    {
+     "id": "4181",
+     "name": "Door 1 x 4 x 5 Train Left",
+     "inLibrary": false,
+     "share": 0.102,
+     "lift": 34.7
+    },
+    {
+     "id": "6583",
+     "name": "Plate Special 1 x 6 with Train Wagon End Fence",
+     "inLibrary": false,
+     "share": 0.146,
+     "lift": 9.9
+    },
+    {
+     "id": "3024",
+     "name": "Plate 1 x 1",
+     "inLibrary": true,
+     "share": 0.482,
+     "lift": 1.1
+    },
+    {
+     "id": "3660",
+     "name": "Brick Sloped Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+     "inLibrary": true,
+     "share": 0.372,
+     "lift": 1.5
+    },
+    {
+     "id": "4509",
+     "name": "Brick Sloped 33° 6 x 6 Double (Train Roof)",
+     "inLibrary": false,
+     "share": 0.088,
+     "lift": 47.6
+    },
+    {
+     "id": "upn0384a",
+     "name": "Train Wheel with 2 x 2 Stud Center, Traction Teeth",
+     "inLibrary": false,
+     "share": 0.08,
+     "lift": 67.2
+    },
+    {
+     "id": "3229b",
+     "name": "Vehicle Track, Train, Slotted Rail Curved Outside",
+     "inLibrary": false,
+     "share": 0.073,
+     "lift": 79.4
+    },
+    {
+     "id": "3230b",
+     "name": "Vehicle Track, Train, Slotted Rail Curved Inside",
+     "inLibrary": false,
+     "share": 0.073,
+     "lift": 79.4
+    },
+    {
+     "id": "3087c",
+     "name": "Window 1 x 1 x 1 Classic, Short Sill, Hollow Stud, No Glass",
+     "inLibrary": false,
+     "share": 0.088,
+     "lift": 35.3
+    },
+    {
+     "id": "3035",
+     "name": "Plate 4 x 8",
+     "inLibrary": true,
+     "share": 0.321,
+     "lift": 1.5
+    },
+    {
+     "id": "4070",
+     "name": "Brick Special 1 x 1 with Headlight",
+     "inLibrary": true,
+     "share": 0.343,
+     "lift": 1.3
+    },
+    {
+     "id": "867",
+     "name": "Wheel Train for 12V Electric Motor",
+     "inLibrary": false,
+     "share": 0.066,
+     "lift": 79.4
+    },
+    {
+     "id": "upn0384b",
+     "name": "Train Wheel with 2 x 2 Stud Center, Beveled Tread and Cam Axle for Motor",
+     "inLibrary": false,
+     "share": 0.066,
+     "lift": 79.4
+    },
+    {
+     "id": "4092",
+     "name": "Tile Special 6 x 4 with Beveled Edges and 7mm Pin (Train Bogie Plate)",
+     "inLibrary": false,
+     "share": 0.066,
+     "lift": 79.4
+    },
+    {
+     "id": "3031",
+     "name": "Plate 4 x 4",
+     "inLibrary": true,
+     "share": 0.358,
+     "lift": 1.2
+    },
+    {
+     "id": "2921",
+     "name": "Brick Special 1 x 1 with Handle",
+     "inLibrary": false,
+     "share": 0.182,
+     "lift": 3.6
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.416,
+     "lift": 0.9
+    },
+    {
+     "id": "3460",
+     "name": "Plate 1 x 8",
+     "inLibrary": true,
+     "share": 0.358,
+     "lift": 1.1
+    },
+    {
+     "id": "3622",
+     "name": "Brick 1 x 3",
+     "inLibrary": true,
+     "share": 0.343,
+     "lift": 1.2
+    },
+    {
+     "id": "4531",
+     "name": "Hinge Tile 1 x 2 1/2 with 2 Fingers on Top",
+     "inLibrary": false,
+     "share": 0.117,
+     "lift": 8.6
+    },
+    {
+     "id": "4865a",
+     "name": "Panel 1 x 2 x 1 [Square Corners]",
+     "inLibrary": false,
+     "share": 0.197,
+     "lift": 2.7
+    },
+    {
+     "id": "3623",
+     "name": "Plate 1 x 3",
+     "inLibrary": true,
+     "share": 0.387,
+     "lift": 0.9
+    },
+    {
+     "id": "4178",
+     "name": "Vehicle Base, Train 6 x 16",
+     "inLibrary": false,
+     "share": 0.058,
+     "lift": 79.4
+    },
+    {
+     "id": "3218",
+     "name": "Train Direction Switch - 4.5V 2 x 3",
+     "inLibrary": false,
+     "share": 0.058,
+     "lift": 79.4
+    },
+    {
+     "id": "upn0262",
+     "name": "Train Signal Post",
+     "inLibrary": false,
+     "share": 0.058,
+     "lift": 79.4
+    },
+    {
+     "id": "upn0387",
+     "name": "Train Signal Circuit-Breaker Bar",
+     "inLibrary": false,
+     "share": 0.058,
+     "lift": 79.4
+    },
+    {
+     "id": "2873",
+     "name": "Hinge Train Gate 2 x 4",
+     "inLibrary": false,
+     "share": 0.08,
+     "lift": 22.4
+    },
+    {
+     "id": "3359",
+     "name": "Fence Gate 1 x 3 x 2 Base",
+     "inLibrary": false,
+     "share": 0.066,
+     "lift": 44.7
+    },
+    {
+     "id": "73090a",
+     "name": "Brick Special 2 x 6 x 2 Weight with Bottom Openings and Center Seams on Ends",
+     "inLibrary": false,
+     "share": 0.066,
+     "lift": 42
+    },
+    {
+     "id": "3002a",
+     "name": "Brick 2 x 3 without Cross Supports",
+     "inLibrary": false,
+     "share": 0.131,
+     "lift": 5.5
+    },
+    {
+     "id": "4215b",
+     "name": "Panel 1 x 4 x 3 [Hollow Studs]",
+     "inLibrary": true,
+     "share": 0.109,
+     "lift": 8.2
+    },
+    {
+     "id": "3832",
+     "name": "Plate 2 x 10",
+     "inLibrary": true,
+     "share": 0.285,
+     "lift": 1.3
+    },
+    {
+     "id": "3038",
+     "name": "Brick Sloped 45° 2 x 3",
+     "inLibrary": true,
+     "share": 0.153,
+     "lift": 3.7
+    },
+    {
+     "id": "3068b",
+     "name": "Tile 2 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.35,
+     "lift": 0.9
+    },
+    {
+     "id": "4510",
+     "name": "Plate Special 1 x 8 with Door Rail",
+     "inLibrary": false,
+     "share": 0.161,
+     "lift": 3.2
+    },
+    {
+     "id": "2875",
+     "name": "Brick Sloped 45° 2 x 6 x 2/3",
+     "inLibrary": false,
+     "share": 0.058,
+     "lift": 48.9
+    },
+    {
+     "id": "3040b",
+     "name": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+     "inLibrary": true,
+     "share": 0.321,
+     "lift": 1
+    }
+   ],
+   "colors": [
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.328
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.176
+    },
+    {
+     "id": 7,
+     "name": "Light Gray",
+     "share": 0.138
+    },
+    {
+     "id": 14,
+     "name": "Yellow",
+     "share": 0.09
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.085
+    },
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.072
+    },
+    {
+     "id": 8,
+     "name": "Dark Gray",
+     "share": 0.033
+    },
+    {
+     "id": 47,
+     "name": "Trans-Clear",
+     "share": 0.026
+    },
+    {
+     "id": 2,
+     "name": "Green",
+     "share": 0.009
+    },
+    {
+     "id": 6,
+     "name": "Brown",
+     "share": 0.007
+    },
+    {
+     "id": 41,
+     "name": "Trans-Light Blue",
+     "share": 0.007
+    },
+    {
+     "id": 46,
+     "name": "Trans-Yellow",
+     "share": 0.005
+    },
+    {
+     "id": 36,
+     "name": "Trans-Red",
+     "share": 0.005
+    },
+    {
+     "id": 135,
+     "name": "Pearl Light Gray",
+     "share": 0.004
+    }
+   ]
+  },
+  "pirates": {
+   "sets": 52,
+   "libraryScores": [
+    [
+     "3455",
+     2.336
+    ],
+    [
+     "3957a",
+     2.317
+    ],
+    [
+     "3062b",
+     1.512
+    ],
+    [
+     "4589",
+     1.493
+    ],
+    [
+     "3659",
+     1.382
+    ],
+    [
+     "2339",
+     1.298
+    ],
+    [
+     "3004",
+     1.222
+    ],
+    [
+     "2357",
+     1.122
+    ],
+    [
+     "3023",
+     1.106
+    ],
+    [
+     "4032a",
+     1.091
+    ],
+    [
+     "4070",
+     1.033
+    ],
+    [
+     "3005",
+     1.024
+    ],
+    [
+     "3622",
+     1.015
+    ],
+    [
+     "4286",
+     0.932
+    ],
+    [
+     "3040b",
+     0.92
+    ],
+    [
+     "3460",
+     0.907
+    ],
+    [
+     "3020",
+     0.878
+    ],
+    [
+     "3003",
+     0.878
+    ],
+    [
+     "3010",
+     0.865
+    ],
+    [
+     "3024",
+     0.839
+    ],
+    [
+     "3710",
+     0.837
+    ],
+    [
+     "3307",
+     0.834
+    ],
+    [
+     "3666",
+     0.767
+    ],
+    [
+     "3660",
+     0.76
+    ],
+    [
+     "6141",
+     0.716
+    ],
+    [
+     "4490",
+     0.711
+    ],
+    [
+     "3001",
+     0.706
+    ],
+    [
+     "3008",
+     0.699
+    ],
+    [
+     "4477",
+     0.699
+    ],
+    [
+     "30055",
+     0.674
+    ],
+    [
+     "3002",
+     0.668
+    ],
+    [
+     "3009",
+     0.646
+    ],
+    [
+     "3665",
+     0.607
+    ],
+    [
+     "3308",
+     0.601
+    ],
+    [
+     "3034",
+     0.597
+    ],
+    [
+     "3795",
+     0.561
+    ],
+    [
+     "3022",
+     0.547
+    ],
+    [
+     "2431",
+     0.546
+    ],
+    [
+     "3036",
+     0.544
+    ],
+    [
+     "3039",
+     0.544
+    ],
+    [
+     "3623",
+     0.538
+    ],
+    [
+     "3021",
+     0.474
+    ],
+    [
+     "3069b",
+     0.468
+    ],
+    [
+     "2454a",
+     0.437
+    ],
+    [
+     "2420",
+     0.428
+    ],
+    [
+     "3033",
+     0.389
+    ],
+    [
+     "6064",
+     0.373
+    ],
+    [
+     "3028",
+     0.368
+    ],
+    [
+     "3941",
+     0.362
+    ],
+    [
+     "3029",
+     0.358
+    ],
+    [
+     "3832",
+     0.356
+    ],
+    [
+     "3031",
+     0.345
+    ],
+    [
+     "2465",
+     0.335
+    ],
+    [
+     "3035",
+     0.323
+    ],
+    [
+     "2432",
+     0.295
+    ],
+    [
+     "3633",
+     0.294
+    ],
+    [
+     "6091",
+     0.281
+    ],
+    [
+     "3958",
+     0.269
+    ],
+    [
+     "3032",
+     0.268
+    ],
+    [
+     "3068b",
+     0.266
+    ],
+    [
+     "30136",
+     0.229
+    ],
+    [
+     "3038",
+     0.223
+    ],
+    [
+     "3185",
+     0.215
+    ],
+    [
+     "3298",
+     0.205
+    ],
+    [
+     "3030",
+     0.186
+    ],
+    [
+     "3794b",
+     0.176
+    ],
+    [
+     "3811",
+     0.167
+    ],
+    [
+     "6112",
+     0.159
+    ],
+    [
+     "2456",
+     0.137
+    ],
+    [
+     "4740",
+     0.129
+    ],
+    [
+     "4460b",
+     0.123
+    ],
+    [
+     "4162",
+     0.12
+    ],
+    [
+     "3037",
+     0.115
+    ],
+    [
+     "60594",
+     0.1
+    ],
+    [
+     "6636",
+     0.099
+    ],
+    [
+     "3048c",
+     0.097
+    ],
+    [
+     "2445",
+     0.095
+    ],
+    [
+     "6191",
+     0.09
+    ],
+    [
+     "3867",
+     0.088
+    ],
+    [
+     "3070b",
+     0.086
+    ],
+    [
+     "2653",
+     0.074
+    ],
+    [
+     "6111",
+     0.073
+    ],
+    [
+     "54200",
+     0.07
+    ],
+    [
+     "3747b",
+     0.066
+    ],
+    [
+     "3046a",
+     0.061
+    ],
+    [
+     "98283",
+     0.05
+    ],
+    [
+     "50950",
+     0.045
+    ],
+    [
+     "2450",
+     0.038
+    ],
+    [
+     "60479",
+     0.038
+    ],
+    [
+     "3007",
+     0.035
+    ],
+    [
+     "3245c",
+     0.034
+    ],
+    [
+     "41769",
+     0.032
+    ],
+    [
+     "41770",
+     0.031
+    ],
+    [
+     "15068",
+     0.029
+    ],
+    [
+     "3006",
+     0.027
+    ],
+    [
+     "14716",
+     0.025
+    ],
+    [
+     "4215b",
+     0.025
+    ],
+    [
+     "85984",
+     0.025
+    ],
+    [
+     "4864b",
+     0.023
+    ],
+    [
+     "61678",
+     0.022
+    ],
+    [
+     "2412b",
+     0.022
+    ],
+    [
+     "3043",
+     0.019
+    ],
+    [
+     "60602",
+     0.017
+    ],
+    [
+     "15573",
+     0.014
+    ],
+    [
+     "6182",
+     0.013
+    ],
+    [
+     "60593",
+     0.013
+    ],
+    [
+     "93273",
+     0.011
+    ],
+    [
+     "87081",
+     0.011
+    ],
+    [
+     "30363",
+     0.009
+    ],
+    [
+     "2453b",
+     0.008
+    ],
+    [
+     "98138",
+     0.007
+    ],
+    [
+     "11477",
+     0.007
+    ],
+    [
+     "60596",
+     0.007
+    ],
+    [
+     "14769",
+     0.003
+    ],
+    [
+     "99780",
+     0.002
+    ],
+    [
+     "87087",
+     0.002
+    ],
+    [
+     "44728",
+     0.002
+    ],
+    [
+     "87079",
+     0.002
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "2527",
+     "name": "Launcher Base, Weapon Cannon Base 2 x 4",
+     "inLibrary": false,
+     "share": 0.673,
+     "lift": 116.2
+    },
+    {
+     "id": "2551",
+     "name": "Boat / Rowing Boat 14 x 5 x 2 with Oarlocks [2 Hollow Inside Studs]",
+     "inLibrary": false,
+     "share": 0.577,
+     "lift": 145.9
+    },
+    {
+     "id": "84943",
+     "name": "Launcher, Weapon Cannon Shooting",
+     "inLibrary": false,
+     "share": 0.558,
+     "lift": 102.8
+    },
+    {
+     "id": "2566",
+     "name": "Bar, 4 Top Bars, Palm Tree Top",
+     "inLibrary": false,
+     "share": 0.577,
+     "lift": 27.3
+    },
+    {
+     "id": "4739a",
+     "name": "Treasure Chest Lid [Thick Hinge]",
+     "inLibrary": false,
+     "share": 0.596,
+     "lift": 20.2
+    },
+    {
+     "id": "3455",
+     "name": "Brick Arch 1 x 6",
+     "inLibrary": true,
+     "share": 0.5,
+     "lift": 24.5
+    },
+    {
+     "id": "3957a",
+     "name": "Antenna 1 x 4 with Rounded Top",
+     "inLibrary": true,
+     "share": 0.673,
+     "lift": 9.9
+    },
+    {
+     "id": "2489",
+     "name": "Barrel 2 x 2 x 2",
+     "inLibrary": false,
+     "share": 0.538,
+     "lift": 15.1
+    },
+    {
+     "id": "4738a",
+     "name": "Treasure Chest Bottom without Rear Slots",
+     "inLibrary": false,
+     "share": 0.308,
+     "lift": 115.4
+    },
+    {
+     "id": "2518",
+     "name": "Plant, Palm Leaf Large 10 x 5",
+     "inLibrary": false,
+     "share": 0.308,
+     "lift": 93
+    },
+    {
+     "id": "2563",
+     "name": "Plant, Palm Tree Base",
+     "inLibrary": false,
+     "share": 0.308,
+     "lift": 63.1
+    },
+    {
+     "id": "4738b",
+     "name": "Treasure Chest Bottom with Rear Slots, with Groove",
+     "inLibrary": false,
+     "share": 0.385,
+     "lift": 24.2
+    },
+    {
+     "id": "4085c",
+     "name": "Plate Special 1 x 1 with Clip Vertical [Thick U Clip]",
+     "inLibrary": false,
+     "share": 0.538,
+     "lift": 8.4
+    },
+    {
+     "id": "4319",
+     "name": "Hinge Bar 8L with 3 Fingers and Open End Stud",
+     "inLibrary": false,
+     "share": 0.25,
+     "lift": 104.6
+    },
+    {
+     "id": "2555",
+     "name": "Tile Special 1 x 1 with Clip and Straight Tips",
+     "inLibrary": false,
+     "share": 0.5,
+     "lift": 8.4
+    },
+    {
+     "id": "6067",
+     "name": "Boat, Mast Section Base, Plate 4 x 4 x 1 2/3",
+     "inLibrary": false,
+     "share": 0.212,
+     "lift": 177
+    },
+    {
+     "id": "2539",
+     "name": "Plate Special 6 x 6 Octagonal with Square Hole and 4 Clips (Boat Mast Platform)",
+     "inLibrary": false,
+     "share": 0.212,
+     "lift": 153.4
+    },
+    {
+     "id": "3062b",
+     "name": "Brick Round 1 x 1 Open Stud",
+     "inLibrary": true,
+     "share": 0.865,
+     "lift": 2.4
+    },
+    {
+     "id": "4790",
+     "name": "Boat / Ship Wheel / Helm",
+     "inLibrary": false,
+     "share": 0.231,
+     "lift": 89.6
+    },
+    {
+     "id": "4589",
+     "name": "Cone 1 x 1 [No Top Groove]",
+     "inLibrary": true,
+     "share": 0.5,
+     "lift": 6.9
+    },
+    {
+     "id": "4276b",
+     "name": "Hinge Plate 1 x 2 with 2 Fingers and Hollow Studs",
+     "inLibrary": false,
+     "share": 0.346,
+     "lift": 16.3
+    },
+    {
+     "id": "2452",
+     "name": "Hinge Plate 1 x 2 with 3 Fingers On Side",
+     "inLibrary": false,
+     "share": 0.288,
+     "lift": 29.1
+    },
+    {
+     "id": "3794a",
+     "name": "Plate Special 1 x 2 with 1 Stud without Groove (Jumper)",
+     "inLibrary": false,
+     "share": 0.538,
+     "lift": 5
+    },
+    {
+     "id": "3659",
+     "name": "Brick Arch 1 x 4",
+     "inLibrary": true,
+     "share": 0.519,
+     "lift": 5.3
+    },
+    {
+     "id": "2453a",
+     "name": "Brick 1 x 1 x 5 with Blocked Open or Hollow Stud",
+     "inLibrary": false,
+     "share": 0.346,
+     "lift": 13.7
+    },
+    {
+     "id": "4504",
+     "name": "Hinge Plate 1 x 6 with 2 and 3 Fingers On Ends",
+     "inLibrary": false,
+     "share": 0.231,
+     "lift": 53.4
+    },
+    {
+     "id": "4623",
+     "name": "Plate Special 1 x 2 with Bar Up [Horizontal Arm 6mm]",
+     "inLibrary": false,
+     "share": 0.365,
+     "lift": 11.4
+    },
+    {
+     "id": "4460a",
+     "name": "Brick Sloped 75° 2 x 1 x 3 with Open Stud",
+     "inLibrary": false,
+     "share": 0.327,
+     "lift": 15.2
+    },
+    {
+     "id": "2538b",
+     "name": "Boat, Mast Section Top 16 H with 4 Stud Holes at Bottom, With Bottom Nubs",
+     "inLibrary": false,
+     "share": 0.173,
+     "lift": 188.3
+    },
+    {
+     "id": "2339",
+     "name": "Brick Arch 1 x 5 x 4 [Continuous Bow]",
+     "inLibrary": true,
+     "share": 0.288,
+     "lift": 21.6
+    },
+    {
+     "id": "6148",
+     "name": "Plant, Palm Leaf Small",
+     "inLibrary": false,
+     "share": 0.25,
+     "lift": 32.4
+    },
+    {
+     "id": "3004",
+     "name": "Brick 1 x 2",
+     "inLibrary": true,
+     "share": 0.885,
+     "lift": 1.6
+    },
+    {
+     "id": "2541",
+     "name": "Boat, Mast Rigging Long 27 x 5",
+     "inLibrary": false,
+     "share": 0.154,
+     "lift": 209.2
+    },
+    {
+     "id": "2357",
+     "name": "Brick 2 x 2 Corner",
+     "inLibrary": true,
+     "share": 0.577,
+     "lift": 2.8
+    },
+    {
+     "id": "2560",
+     "name": "Boat Hull Section, Large Middle 8 x 16 x 2 1/3 with 8 or 9 Holes",
+     "inLibrary": false,
+     "share": 0.154,
+     "lift": 152.1
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.923,
+     "lift": 1.3
+    },
+    {
+     "id": "3184",
+     "name": "Plate Special 1 x 4 with Towball",
+     "inLibrary": false,
+     "share": 0.25,
+     "lift": 20
+    },
+    {
+     "id": "4032a",
+     "name": "Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)",
+     "inLibrary": true,
+     "share": 0.712,
+     "lift": 1.9
+    },
+    {
+     "id": "4287a",
+     "name": "Brick Sloped Inverted 34° 3 x 1 without Internal Stopper",
+     "inLibrary": false,
+     "share": 0.288,
+     "lift": 11.4
+    },
+    {
+     "id": "4070",
+     "name": "Brick Special 1 x 1 with Headlight",
+     "inLibrary": true,
+     "share": 0.596,
+     "lift": 2.3
+    },
+    {
+     "id": "3005",
+     "name": "Brick 1 x 1",
+     "inLibrary": true,
+     "share": 0.731,
+     "lift": 1.6
+    },
+    {
+     "id": "3622",
+     "name": "Brick 1 x 3",
+     "inLibrary": true,
+     "share": 0.615,
+     "lift": 2.1
+    },
+    {
+     "id": "2537b",
+     "name": "Boat, Mast Section Middle 13 2/3 H, With Bottom Connector Prong",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 183
+    },
+    {
+     "id": "2536a",
+     "name": "Plant, Palm Tree Trunk - Long Indented Connector",
+     "inLibrary": false,
+     "share": 0.173,
+     "lift": 55.4
+    },
+    {
+     "id": "2540",
+     "name": "Plate Special 1 x 2 Side Handle [Free Ends]",
+     "inLibrary": false,
+     "share": 0.538,
+     "lift": 2.6
+    },
+    {
+     "id": "4318",
+     "name": "Boat, Mast 2 x 2 x 9 2/3 Bar with Slot on Top and 2 Finger Hinge on Two Sides",
+     "inLibrary": false,
+     "share": 0.154,
+     "lift": 83.7
+    },
+    {
+     "id": "2335",
+     "name": "Flag 2 x 2 Square [Thin Clips]",
+     "inLibrary": false,
+     "share": 0.231,
+     "lift": 17.9
+    },
+    {
+     "id": "2462",
+     "name": "Brick Wedged 3 x 3 Facet",
+     "inLibrary": false,
+     "share": 0.269,
+     "lift": 11.2
+    },
+    {
+     "id": "4275b",
+     "name": "Hinge Plate 1 x 2 with 3 Fingers [Hollow Studs]",
+     "inLibrary": false,
+     "share": 0.25,
+     "lift": 12.7
+    },
+    {
+     "id": "4286",
+     "name": "Brick Sloped 33° 3 x 1",
+     "inLibrary": true,
+     "share": 0.481,
+     "lift": 2.8
+    },
+    {
+     "id": "3040b",
+     "name": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+     "inLibrary": true,
+     "share": 0.596,
+     "lift": 1.9
+    },
+    {
+     "id": "3460",
+     "name": "Plate 1 x 8",
+     "inLibrary": true,
+     "share": 0.596,
+     "lift": 1.9
+    },
+    {
+     "id": "6057",
+     "name": "Boat, Mast Rigging Short 16 x 5",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 104.6
+    },
+    {
+     "id": "6019",
+     "name": "Plate Special 1 x 1 with Clip Horizontal [Thick U Clip]",
+     "inLibrary": false,
+     "share": 0.327,
+     "lift": 5.7
+    },
+    {
+     "id": "2449",
+     "name": "Brick Sloped Inverted 75° 2 x 1 x 3",
+     "inLibrary": false,
+     "share": 0.308,
+     "lift": 6.4
+    },
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.769,
+     "lift": 1.2
+    },
+    {
+     "id": "3003",
+     "name": "Brick 2 x 2",
+     "inLibrary": true,
+     "share": 0.635,
+     "lift": 1.6
+    },
+    {
+     "id": "2554",
+     "name": "Door, Gate 1 x 3 x 6 Curved Top",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 86.1
+    },
+    {
+     "id": "3010",
+     "name": "Brick 1 x 4",
+     "inLibrary": true,
+     "share": 0.654,
+     "lift": 1.5
+    },
+    {
+     "id": "3024",
+     "name": "Plate 1 x 1",
+     "inLibrary": true,
+     "share": 0.654,
+     "lift": 1.4
+    },
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.731,
+     "lift": 1.2
+    },
+    {
+     "id": "2564",
+     "name": "Boat, Anchor - Single Top Hole",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 73.2
+    },
+    {
+     "id": "3307",
+     "name": "Brick Arch 1 x 6 x 2 - Thick Top with Reinforced Underside",
+     "inLibrary": true,
+     "share": 0.231,
+     "lift": 11.3
+    },
+    {
+     "id": "4444",
+     "name": "Panel 2 x 5 x 6 Wall with Arched Window",
+     "inLibrary": false,
+     "share": 0.154,
+     "lift": 41.8
+    },
+    {
+     "id": "4624",
+     "name": "Wheel 8 x 6",
+     "inLibrary": false,
+     "share": 0.269,
+     "lift": 7
+    },
+    {
+     "id": "4213",
+     "name": "Hinge Vehicle Roof 4 x 4",
+     "inLibrary": false,
+     "share": 0.231,
+     "lift": 10.1
+    },
+    {
+     "id": "6104",
+     "name": "Wedge Plate 8 x 8 with 3 x 4 Cutout",
+     "inLibrary": false,
+     "share": 0.135,
+     "lift": 61
+    },
+    {
+     "id": "6020",
+     "name": "Bar 7 x 3 with Double Clips (Ladder) [Straight Clips]",
+     "inLibrary": false,
+     "share": 0.25,
+     "lift": 8.1
+    },
+    {
+     "id": "2375",
+     "name": "Hinge Bar 12L with 3 Fingers and Open End Stud",
+     "inLibrary": false,
+     "share": 0.115,
+     "lift": 104.6
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.615,
+     "lift": 1.4
+    },
+    {
+     "id": "2549",
+     "name": "Rope Bridge",
+     "inLibrary": false,
+     "share": 0.115,
+     "lift": 96.5
+    },
+    {
+     "id": "3660",
+     "name": "Brick Sloped Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]",
+     "inLibrary": true,
+     "share": 0.481,
+     "lift": 2
+    },
+    {
+     "id": "4600",
+     "name": "Plate Special 2 x 2 with Wheel Holders",
+     "inLibrary": false,
+     "share": 0.269,
+     "lift": 5.8
+    },
+    {
+     "id": "3127",
+     "name": "Hook, Plate 1 x 2 with Crane Hook Left",
+     "inLibrary": false,
+     "share": 0.154,
+     "lift": 25.7
+    },
+    {
+     "id": "2529",
+     "name": "Window 1 x 2 x 3 Pane Latticed",
+     "inLibrary": false,
+     "share": 0.115,
+     "lift": 78.4
+    },
+    {
+     "id": "3581",
+     "name": "Brick Special 1 x 1 x 2 with Shutter Holder",
+     "inLibrary": false,
+     "share": 0.192,
+     "lift": 12.6
+    },
+    {
+     "id": "30047",
+     "name": "Boat, Mast Section Top 11 2/3 H with 6 Studs at Top",
+     "inLibrary": false,
+     "share": 0.096,
+     "lift": 174.3
+    },
+    {
+     "id": "6141",
+     "name": "Plate Round 1 x 1 with Solid Stud",
+     "inLibrary": true,
+     "share": 0.654,
+     "lift": 1.1
+    },
+    {
+     "id": "4490",
+     "name": "Brick Arch 1 x 3",
+     "inLibrary": true,
+     "share": 0.231,
+     "lift": 7.5
+    },
+    {
+     "id": "3001",
+     "name": "Brick 2 x 4",
+     "inLibrary": true,
+     "share": 0.538,
+     "lift": 1.5
+    }
+   ],
+   "colors": [
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.353
+    },
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.119
+    },
+    {
+     "id": 7,
+     "name": "Light Gray",
+     "share": 0.089
+    },
+    {
+     "id": 70,
+     "name": "Reddish Brown",
+     "share": 0.057
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.054
+    },
+    {
+     "id": 14,
+     "name": "Yellow",
+     "share": 0.053
+    },
+    {
+     "id": 6,
+     "name": "Brown",
+     "share": 0.047
+    },
+    {
+     "id": 71,
+     "name": "Light Bluish Gray",
+     "share": 0.037
+    },
+    {
+     "id": 72,
+     "name": "Dark Bluish Gray",
+     "share": 0.025
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.022
+    },
+    {
+     "id": 2,
+     "name": "Green",
+     "share": 0.022
+    },
+    {
+     "id": 19,
+     "name": "Tan",
+     "share": 0.022
+    },
+    {
+     "id": 308,
+     "name": "Dark Brown",
+     "share": 0.019
+    },
+    {
+     "id": 8,
+     "name": "Dark Gray",
+     "share": 0.016
+    }
+   ]
+  },
+  "ninjas": {
+   "sets": 356,
+   "libraryScores": [
+    [
+     "54200",
+     1.041
+    ],
+    [
+     "3023",
+     0.981
+    ],
+    [
+     "11477",
+     0.975
+    ],
+    [
+     "99780",
+     0.946
+    ],
+    [
+     "6141",
+     0.925
+    ],
+    [
+     "15068",
+     0.893
+    ],
+    [
+     "3022",
+     0.885
+    ],
+    [
+     "3021",
+     0.874
+    ],
+    [
+     "3020",
+     0.836
+    ],
+    [
+     "85984",
+     0.803
+    ],
+    [
+     "99781",
+     0.799
+    ],
+    [
+     "4032a",
+     0.754
+    ],
+    [
+     "44728",
+     0.734
+    ],
+    [
+     "3710",
+     0.715
+    ],
+    [
+     "15573",
+     0.687
+    ],
+    [
+     "30136",
+     0.674
+    ],
+    [
+     "3795",
+     0.668
+    ],
+    [
+     "43723",
+     0.65
+    ],
+    [
+     "43722",
+     0.629
+    ],
+    [
+     "2420",
+     0.621
+    ],
+    [
+     "3034",
+     0.608
+    ],
+    [
+     "98138",
+     0.6
+    ],
+    [
+     "3623",
+     0.591
+    ],
+    [
+     "93273",
+     0.565
+    ],
+    [
+     "14769",
+     0.557
+    ],
+    [
+     "3666",
+     0.546
+    ],
+    [
+     "41769",
+     0.516
+    ],
+    [
+     "3069b",
+     0.505
+    ],
+    [
+     "41770",
+     0.491
+    ],
+    [
+     "26601",
+     0.489
+    ],
+    [
+     "2450",
+     0.454
+    ],
+    [
+     "3068b",
+     0.448
+    ],
+    [
+     "3062b",
+     0.444
+    ],
+    [
+     "3040b",
+     0.441
+    ],
+    [
+     "2412b",
+     0.44
+    ],
+    [
+     "50950",
+     0.43
+    ],
+    [
+     "87079",
+     0.4
+    ],
+    [
+     "3004",
+     0.399
+    ],
+    [
+     "3031",
+     0.39
+    ],
+    [
+     "3003",
+     0.378
+    ],
+    [
+     "3001",
+     0.376
+    ],
+    [
+     "3039",
+     0.356
+    ],
+    [
+     "3747b",
+     0.355
+    ],
+    [
+     "2431",
+     0.354
+    ],
+    [
+     "3660",
+     0.351
+    ],
+    [
+     "3941",
+     0.35
+    ],
+    [
+     "4286",
+     0.345
+    ],
+    [
+     "87087",
+     0.33
+    ],
+    [
+     "63864",
+     0.328
+    ],
+    [
+     "4740",
+     0.326
+    ],
+    [
+     "3460",
+     0.326
+    ],
+    [
+     "3832",
+     0.323
+    ],
+    [
+     "3024",
+     0.323
+    ],
+    [
+     "3002",
+     0.315
+    ],
+    [
+     "3032",
+     0.308
+    ],
+    [
+     "3665",
+     0.307
+    ],
+    [
+     "3005",
+     0.29
+    ],
+    [
+     "6091",
+     0.28
+    ],
+    [
+     "4070",
+     0.26
+    ],
+    [
+     "2432",
+     0.254
+    ],
+    [
+     "6636",
+     0.248
+    ],
+    [
+     "3622",
+     0.248
+    ],
+    [
+     "22388",
+     0.242
+    ],
+    [
+     "3070b",
+     0.222
+    ],
+    [
+     "26603",
+     0.221
+    ],
+    [
+     "3010",
+     0.216
+    ],
+    [
+     "3035",
+     0.213
+    ],
+    [
+     "2357",
+     0.212
+    ],
+    [
+     "4460b",
+     0.199
+    ],
+    [
+     "60479",
+     0.196
+    ],
+    [
+     "98283",
+     0.187
+    ],
+    [
+     "4865b",
+     0.182
+    ],
+    [
+     "4477",
+     0.177
+    ],
+    [
+     "3245c",
+     0.173
+    ],
+    [
+     "3298",
+     0.169
+    ],
+    [
+     "2877",
+     0.149
+    ],
+    [
+     "60596",
+     0.146
+    ],
+    [
+     "4162",
+     0.145
+    ],
+    [
+     "2445",
+     0.138
+    ],
+    [
+     "3659",
+     0.135
+    ],
+    [
+     "2456",
+     0.134
+    ],
+    [
+     "3030",
+     0.128
+    ],
+    [
+     "3009",
+     0.124
+    ],
+    [
+     "3044c",
+     0.12
+    ],
+    [
+     "14716",
+     0.116
+    ],
+    [
+     "3958",
+     0.111
+    ],
+    [
+     "2653",
+     0.102
+    ],
+    [
+     "87081",
+     0.101
+    ],
+    [
+     "3036",
+     0.098
+    ],
+    [
+     "3008",
+     0.09
+    ],
+    [
+     "3045",
+     0.088
+    ],
+    [
+     "2453b",
+     0.087
+    ],
+    [
+     "60592",
+     0.082
+    ],
+    [
+     "61678",
+     0.071
+    ],
+    [
+     "3037",
+     0.07
+    ],
+    [
+     "4150",
+     0.069
+    ],
+    [
+     "3794b",
+     0.067
+    ],
+    [
+     "60594",
+     0.064
+    ],
+    [
+     "60593",
+     0.063
+    ],
+    [
+     "30363",
+     0.063
+    ],
+    [
+     "6111",
+     0.062
+    ],
+    [
+     "6112",
+     0.059
+    ],
+    [
+     "3046a",
+     0.056
+    ],
+    [
+     "3043",
+     0.055
+    ],
+    [
+     "30367c",
+     0.054
+    ],
+    [
+     "3028",
+     0.052
+    ],
+    [
+     "3033",
+     0.052
+    ],
+    [
+     "3029",
+     0.048
+    ],
+    [
+     "85080",
+     0.047
+    ],
+    [
+     "3048c",
+     0.046
+    ],
+    [
+     "4216",
+     0.043
+    ],
+    [
+     "3633",
+     0.038
+    ],
+    [
+     "3297",
+     0.035
+    ],
+    [
+     "3007",
+     0.03
+    ],
+    [
+     "30165",
+     0.029
+    ],
+    [
+     "3038",
+     0.029
+    ],
+    [
+     "41539",
+     0.026
+    ],
+    [
+     "3811",
+     0.026
+    ],
+    [
+     "60601",
+     0.025
+    ],
+    [
+     "2454a",
+     0.023
+    ],
+    [
+     "4490",
+     0.022
+    ],
+    [
+     "60623",
+     0.018
+    ],
+    [
+     "22886",
+     0.018
+    ],
+    [
+     "60602",
+     0.018
+    ],
+    [
+     "3942c",
+     0.015
+    ],
+    [
+     "6182",
+     0.014
+    ],
+    [
+     "2465",
+     0.01
+    ],
+    [
+     "2339",
+     0.01
+    ],
+    [
+     "15533",
+     0.009
+    ],
+    [
+     "60603",
+     0.008
+    ],
+    [
+     "3299",
+     0.007
+    ],
+    [
+     "3300",
+     0.006
+    ],
+    [
+     "3006",
+     0.006
+    ],
+    [
+     "33291",
+     0.005
+    ],
+    [
+     "6064",
+     0.003
+    ],
+    [
+     "3957a",
+     0.002
+    ],
+    [
+     "3943b",
+     0.002
+    ],
+    [
+     "3185",
+     0.002
+    ],
+    [
+     "4161",
+     0.001
+    ],
+    [
+     "30055",
+     0.001
+    ],
+    [
+     "3307",
+     0.001
+    ],
+    [
+     "2437",
+     0
+    ]
+   ],
+   "topParts": [
+    {
+     "id": "92690",
+     "name": "Bar 1L with Top Stud and Two Side Studs",
+     "inLibrary": false,
+     "share": 0.309,
+     "lift": 9.9
+    },
+    {
+     "id": "54200",
+     "name": "Brick Sloped 30° 1 x 1 x 2/3 (Cheese Slope)",
+     "inLibrary": true,
+     "share": 0.719,
+     "lift": 1.7
+    },
+    {
+     "id": "3023",
+     "name": "Plate 1 x 2",
+     "inLibrary": true,
+     "share": 0.86,
+     "lift": 1.2
+    },
+    {
+     "id": "11477",
+     "name": "Brick Curved 2 x 1 No Studs [1/2 Bow]",
+     "inLibrary": true,
+     "share": 0.601,
+     "lift": 2.1
+    },
+    {
+     "id": "99780",
+     "name": "Bracket 1 x 2 - 1 x 2 Inverted",
+     "inLibrary": true,
+     "share": 0.528,
+     "lift": 2.5
+    },
+    {
+     "id": "6141",
+     "name": "Plate Round 1 x 1 with Solid Stud",
+     "inLibrary": true,
+     "share": 0.761,
+     "lift": 1.3
+    },
+    {
+     "id": "59900",
+     "name": "Cone 1 x 1 [Top Groove]",
+     "inLibrary": false,
+     "share": 0.548,
+     "lift": 2.1
+    },
+    {
+     "id": "15068",
+     "name": "Brick Curved 2 x 2 x 2/3",
+     "inLibrary": true,
+     "share": 0.545,
+     "lift": 2.1
+    },
+    {
+     "id": "3022",
+     "name": "Plate 2 x 2",
+     "inLibrary": true,
+     "share": 0.764,
+     "lift": 1.2
+    },
+    {
+     "id": "3021",
+     "name": "Plate 2 x 3",
+     "inLibrary": true,
+     "share": 0.716,
+     "lift": 1.3
+    },
+    {
+     "id": "47456",
+     "name": "Brick Wedged, Curved 2 x 3 x 2/3 Two Studs, Wing End",
+     "inLibrary": false,
+     "share": 0.272,
+     "lift": 8.2
+    },
+    {
+     "id": "99563",
+     "name": "Tile Special 1 x 2 with Sloped Walls AKA Money / Gold Bar [Ingot]",
+     "inLibrary": false,
+     "share": 0.39,
+     "lift": 3.5
+    },
+    {
+     "id": "3020",
+     "name": "Plate 2 x 4",
+     "inLibrary": true,
+     "share": 0.747,
+     "lift": 1.2
+    },
+    {
+     "id": "15712",
+     "name": "Tile Special 1 x 1 with Clip with Rounded Edges",
+     "inLibrary": false,
+     "share": 0.475,
+     "lift": 2.4
+    },
+    {
+     "id": "60470b",
+     "name": "Plate Special 1 x 2 with Clips Horizontal [Open O Clips]",
+     "inLibrary": false,
+     "share": 0.421,
+     "lift": 2.9
+    },
+    {
+     "id": "14704",
+     "name": "Plate Special 1 x 2 5.9mm Centre Side Towball Socket",
+     "inLibrary": false,
+     "share": 0.346,
+     "lift": 4.1
+    },
+    {
+     "id": "11476",
+     "name": "Plate Special 1 x 2 with Clip Horizontal on Side",
+     "inLibrary": false,
+     "share": 0.407,
+     "lift": 3
+    },
+    {
+     "id": "15672",
+     "name": "Brick Sloped 45° 2 x 1 with 2/3 Cutout [New Version]",
+     "inLibrary": false,
+     "share": 0.388,
+     "lift": 3.2
+    },
+    {
+     "id": "85984",
+     "name": "Brick Sloped 30° 1 x 2 x 2/3",
+     "inLibrary": true,
+     "share": 0.548,
+     "lift": 1.8
+    },
+    {
+     "id": "2654",
+     "name": "Plate Round 2 x 2 with Rounded Bottom [Boat Stud]",
+     "inLibrary": false,
+     "share": 0.489,
+     "lift": 2.1
+    },
+    {
+     "id": "99781",
+     "name": "Bracket 1 x 2 - 1 x 2",
+     "inLibrary": true,
+     "share": 0.435,
+     "lift": 2.6
+    },
+    {
+     "id": "99207",
+     "name": "Bracket 1 x 2 - 2 x 2 Inverted",
+     "inLibrary": false,
+     "share": 0.452,
+     "lift": 2.4
+    },
+    {
+     "id": "51739",
+     "name": "Wedge Plate 2 x 4",
+     "inLibrary": false,
+     "share": 0.346,
+     "lift": 3.8
+    },
+    {
+     "id": "63868",
+     "name": "Plate Special 1 x 2 with Clip Horizontal on End",
+     "inLibrary": false,
+     "share": 0.413,
+     "lift": 2.7
+    },
+    {
+     "id": "4032a",
+     "name": "Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)",
+     "inLibrary": true,
+     "share": 0.567,
+     "lift": 1.5
+    },
+    {
+     "id": "61252",
+     "name": "Plate Special 1 x 1 with Clip Horizontal [Thick Open O Clip]",
+     "inLibrary": false,
+     "share": 0.39,
+     "lift": 2.7
+    },
+    {
+     "id": "47457",
+     "name": "Brick Curved 2 x 2 x 2/3 Two Studs and Curved Slope End",
+     "inLibrary": false,
+     "share": 0.334,
+     "lift": 3.6
+    },
+    {
+     "id": "44728",
+     "name": "Bracket 1 x 2 - 2 x 2",
+     "inLibrary": true,
+     "share": 0.455,
+     "lift": 2.1
+    },
+    {
+     "id": "3710",
+     "name": "Plate 1 x 4",
+     "inLibrary": true,
+     "share": 0.666,
+     "lift": 1.1
+    },
+    {
+     "id": "60897",
+     "name": "Plate Special 1 x 1 with Clip Vertical [Thick Open O Clip]",
+     "inLibrary": false,
+     "share": 0.404,
+     "lift": 2.4
+    },
+    {
+     "id": "2540",
+     "name": "Plate Special 1 x 2 Side Handle [Free Ends]",
+     "inLibrary": false,
+     "share": 0.424,
+     "lift": 2.1
+    },
+    {
+     "id": "15573",
+     "name": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+     "inLibrary": true,
+     "share": 0.5,
+     "lift": 1.6
+    },
+    {
+     "id": "22385",
+     "name": "Tile Special 2 x 3 Pentagonal",
+     "inLibrary": false,
+     "share": 0.275,
+     "lift": 4.6
+    },
+    {
+     "id": "32064a",
+     "name": "Technic Brick 1 x 2 with Axle Hole Type 1 [+ Opening] and Bottom Pin",
+     "inLibrary": false,
+     "share": 0.368,
+     "lift": 2.6
+    },
+    {
+     "id": "63965",
+     "name": "Bar 6L with Stop Ring",
+     "inLibrary": false,
+     "share": 0.351,
+     "lift": 2.8
+    },
+    {
+     "id": "60478",
+     "name": "Plate Special 1 x 2 with Handle on End [Closed Ends]",
+     "inLibrary": false,
+     "share": 0.402,
+     "lift": 2.2
+    },
+    {
+     "id": "30136",
+     "name": "Brick Special 1 x 2 Palisade [aka Log]",
+     "inLibrary": true,
+     "share": 0.374,
+     "lift": 2.5
+    },
+    {
+     "id": "32000",
+     "name": "Technic Brick 1 x 2 [2 Pin Holes]",
+     "inLibrary": false,
+     "share": 0.354,
+     "lift": 2.7
+    },
+    {
+     "id": "3795",
+     "name": "Plate 2 x 6",
+     "inLibrary": true,
+     "share": 0.576,
+     "lift": 1.2
+    },
+    {
+     "id": "48336",
+     "name": "Plate Special 1 x 2 [Side Handle Closed Ends]",
+     "inLibrary": false,
+     "share": 0.419,
+     "lift": 2
+    },
+    {
+     "id": "3700",
+     "name": "Technic Brick 1 x 2 [1 Pin Hole]",
+     "inLibrary": false,
+     "share": 0.463,
+     "lift": 1.7
+    },
+    {
+     "id": "85861",
+     "name": "Plate Round 1 x 1 with Open Stud",
+     "inLibrary": false,
+     "share": 0.41,
+     "lift": 2
+    },
+    {
+     "id": "43723",
+     "name": "Wedge Plate 3 x 2 Left",
+     "inLibrary": true,
+     "share": 0.346,
+     "lift": 2.7
+    },
+    {
+     "id": "57909b",
+     "name": "Technic Brick Special 2 x 2 with Ball and Axle Hole, with 6 Holes in Ball",
+     "inLibrary": false,
+     "share": 0.191,
+     "lift": 9.1
+    },
+    {
+     "id": "30374",
+     "name": "Bar 4L (Lightsaber Blade / Wand)",
+     "inLibrary": false,
+     "share": 0.396,
+     "lift": 2
+    },
+    {
+     "id": "43722",
+     "name": "Wedge Plate 3 x 2 Right",
+     "inLibrary": true,
+     "share": 0.34,
+     "lift": 2.6
+    },
+    {
+     "id": "33909",
+     "name": "Plate Special 2 x 2 with Only 2 Studs",
+     "inLibrary": false,
+     "share": 0.351,
+     "lift": 2.4
+    },
+    {
+     "id": "2420",
+     "name": "Plate 2 x 2 Corner",
+     "inLibrary": true,
+     "share": 0.48,
+     "lift": 1.5
+    },
+    {
+     "id": "3034",
+     "name": "Plate 2 x 8",
+     "inLibrary": true,
+     "share": 0.486,
+     "lift": 1.4
+    },
+    {
+     "id": "98138",
+     "name": "Tile Round 1 x 1",
+     "inLibrary": true,
+     "share": 0.441,
+     "lift": 1.6
+    },
+    {
+     "id": "3623",
+     "name": "Plate 1 x 3",
+     "inLibrary": true,
+     "share": 0.508,
+     "lift": 1.2
+    },
+    {
+     "id": "28192",
+     "name": "Brick Sloped 45° 2 x 1 with 2/3 Inverted Cutout and No Stud",
+     "inLibrary": false,
+     "share": 0.287,
+     "lift": 3.1
+    },
+    {
+     "id": "15706",
+     "name": "Wedge Plate 4 Stud 45° Angle Plate",
+     "inLibrary": false,
+     "share": 0.188,
+     "lift": 7.3
+    },
+    {
+     "id": "61409",
+     "name": "Brick Sloped 18° 2 x 1 x 2/3 with 4 Slots / Grate",
+     "inLibrary": false,
+     "share": 0.309,
+     "lift": 2.6
+    },
+    {
+     "id": "93273",
+     "name": "Brick Curved 4 x 1 Double, No Studs",
+     "inLibrary": true,
+     "share": 0.351,
+     "lift": 2.1
+    },
+    {
+     "id": "14769",
+     "name": "Tile Round 2 x 2 with Bottom Stud Holder",
+     "inLibrary": true,
+     "share": 0.329,
+     "lift": 2.2
+    },
+    {
+     "id": "35480",
+     "name": "Plate Special 1 x 2 Rounded with 2 Open Studs",
+     "inLibrary": false,
+     "share": 0.351,
+     "lift": 2
+    },
+    {
+     "id": "3701",
+     "name": "Technic Brick 1 x 4 [3 Pin Holes]",
+     "inLibrary": false,
+     "share": 0.329,
+     "lift": 2.2
+    },
+    {
+     "id": "3666",
+     "name": "Plate 1 x 6",
+     "inLibrary": true,
+     "share": 0.503,
+     "lift": 1.1
+    },
+    {
+     "id": "15571",
+     "name": "Brick Sloped 45° 2 x 1 Triple with Inside Stud Holder",
+     "inLibrary": false,
+     "share": 0.225,
+     "lift": 4.4
+    },
+    {
+     "id": "11090",
+     "name": "Bar Holder with Clip",
+     "inLibrary": false,
+     "share": 0.272,
+     "lift": 3
+    },
+    {
+     "id": "92280",
+     "name": "Plate Special 1 x 2, Top Clip [Split]",
+     "inLibrary": false,
+     "share": 0.256,
+     "lift": 3.3
+    },
+    {
+     "id": "48729b",
+     "name": "Bar 1L with Clip [Cut Edges and One Side Hole] [Gap in Clip]",
+     "inLibrary": false,
+     "share": 0.25,
+     "lift": 3.3
+    },
+    {
+     "id": "85943",
+     "name": "Technic Brick 1 x 2 with Hole and Dual Beam Extensions",
+     "inLibrary": false,
+     "share": 0.183,
+     "lift": 6.3
+    },
+    {
+     "id": "41769",
+     "name": "Wedge Plate 4 x 2 Right",
+     "inLibrary": true,
+     "share": 0.295,
+     "lift": 2.4
+    },
+    {
+     "id": "44676",
+     "name": "Flag 2 x 2 Trapezoid with Flat Area between Clips",
+     "inLibrary": false,
+     "share": 0.174,
+     "lift": 6.8
+    },
+    {
+     "id": "3069b",
+     "name": "Tile 1 x 2 with Groove",
+     "inLibrary": true,
+     "share": 0.503,
+     "lift": 1
+    },
+    {
+     "id": "26047",
+     "name": "Plate Special 1 x 1 Rounded with Handle",
+     "inLibrary": false,
+     "share": 0.27,
+     "lift": 2.6
+    },
+    {
+     "id": "41770",
+     "name": "Wedge Plate 4 x 2 Left",
+     "inLibrary": true,
+     "share": 0.287,
+     "lift": 2.3
+    },
+    {
+     "id": "96874",
+     "name": "Brick and Axle Separator v2.0",
+     "inLibrary": false,
+     "share": 0.317,
+     "lift": 1.9
+    },
+    {
+     "id": "26601",
+     "name": "Wedge Plate 2 x 2 Cut Corner",
+     "inLibrary": true,
+     "share": 0.272,
+     "lift": 2.5
+    },
+    {
+     "id": "11211",
+     "name": "Brick Special 1 x 2 with 2 Studs on 1 Side",
+     "inLibrary": false,
+     "share": 0.346,
+     "lift": 1.7
+    },
+    {
+     "id": "47458",
+     "name": "Brick Wedged, Curved 1 x 2 x 2/3 No Studs, Wing End",
+     "inLibrary": false,
+     "share": 0.163,
+     "lift": 7
+    },
+    {
+     "id": "11215",
+     "name": "Bracket 5 x 2 x 1 1/3 with Holes, Pin Bottom",
+     "inLibrary": false,
+     "share": 0.211,
+     "lift": 4
+    },
+    {
+     "id": "11153",
+     "name": "Brick Curved 4 x 1 No Studs [Stud Holder with Symmetric Ridges]",
+     "inLibrary": false,
+     "share": 0.253,
+     "lift": 2.8
+    },
+    {
+     "id": "92013",
+     "name": "Technic Brick Special 2 x 2 with Ball Socket Wide and Axle Hole",
+     "inLibrary": false,
+     "share": 0.138,
+     "lift": 10
+    },
+    {
+     "id": "44861",
+     "name": "Plate Special 1 x 2, Top Clip [Open O]",
+     "inLibrary": false,
+     "share": 0.247,
+     "lift": 2.8
+    },
+    {
+     "id": "11458",
+     "name": "Plate Special 1 x 2 with Pin Hole on Top",
+     "inLibrary": false,
+     "share": 0.247,
+     "lift": 2.7
+    },
+    {
+     "id": "60474",
+     "name": "Plate Round 4 x 4 with Pin Hole",
+     "inLibrary": false,
+     "share": 0.292,
+     "lift": 2
+    },
+    {
+     "id": "76919",
+     "name": "Fin Jagged with Axle Hole",
+     "inLibrary": false,
+     "share": 0.093,
+     "lift": 29.7
+    }
+   ],
+   "colors": [
+    {
+     "id": 0,
+     "name": "Black",
+     "share": 0.204
+    },
+    {
+     "id": 72,
+     "name": "Dark Bluish Gray",
+     "share": 0.121
+    },
+    {
+     "id": 71,
+     "name": "Light Bluish Gray",
+     "share": 0.11
+    },
+    {
+     "id": 15,
+     "name": "White",
+     "share": 0.068
+    },
+    {
+     "id": 4,
+     "name": "Red",
+     "share": 0.066
+    },
+    {
+     "id": 70,
+     "name": "Reddish Brown",
+     "share": 0.063
+    },
+    {
+     "id": 297,
+     "name": "Pearl Gold",
+     "share": 0.063
+    },
+    {
+     "id": 19,
+     "name": "Tan",
+     "share": 0.032
+    },
+    {
+     "id": 28,
+     "name": "Dark Tan",
+     "share": 0.029
+    },
+    {
+     "id": 1,
+     "name": "Blue",
+     "share": 0.022
+    },
+    {
+     "id": 41,
+     "name": "Trans-Light Blue",
+     "share": 0.018
+    },
+    {
+     "id": 272,
+     "name": "Dark Blue",
+     "share": 0.017
+    },
+    {
+     "id": 320,
+     "name": "Dark Red",
+     "share": 0.015
+    },
+    {
+     "id": 2,
+     "name": "Green",
+     "share": 0.013
+    }
+   ]
+  }
+ }
+}

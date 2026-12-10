@@ -7,7 +7,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { makeClient } from "./client.ts";
 import { DesignSession, toolDefinitions, type ToolOutcome } from "./tools.ts";
-import { systemPrompt, userPrompt, type DesignMode } from "./prompt.ts";
+import { systemPrompt, themePrompt, userPrompt, type DesignMode } from "./prompt.ts";
 import type { HeadlessRenderer } from "@imagidraft/render";
 
 export const MODEL = "claude-opus-5-5";
@@ -59,7 +59,7 @@ export interface RunResult {
 
 /** Anything that returns the next assistant message: the real API or a scripted stand-in. */
 export interface ModelCaller {
-  next(req: { system: string; tools: ReturnType<typeof toolDefinitions>; messages: Anthropic.Beta.BetaMessageParam[]; mode: ModeConfig }): Promise<Anthropic.Beta.BetaMessage>;
+  next(req: { system: string[]; tools: ReturnType<typeof toolDefinitions>; messages: Anthropic.Beta.BetaMessageParam[]; mode: ModeConfig }): Promise<Anthropic.Beta.BetaMessage>;
 }
 
 export class ApiCaller implements ModelCaller {
@@ -77,7 +77,9 @@ export class ApiCaller implements ModelCaller {
       const stream = this.client.beta.messages.stream({
         model: MODEL,
         max_tokens: req.mode.maxTokens,
-        system: [{ type: "text", text: req.system, cache_control: { type: "ephemeral" } }],
+        // Main prompt and theme block each get a cache breakpoint, so the main
+        // prompt's cache is shared across themes.
+        system: req.system.map((text) => ({ type: "text" as const, text, cache_control: { type: "ephemeral" as const } })),
         tools,
         messages: req.messages,
         thinking: { type: "adaptive" },
@@ -104,6 +106,8 @@ export interface RunOptions {
   description: string;
   mode: DesignMode;
   budgetUsd?: number;
+  /** Theme id from @imagidraft/parts THEMES (city, knights, space...). */
+  theme?: string;
   renderer: HeadlessRenderer | null;
   caller: ModelCaller;
   log?: (line: string) => void;
@@ -112,8 +116,8 @@ export interface RunOptions {
 export async function runDesign(o: RunOptions): Promise<RunResult> {
   const t0 = Date.now();
   const mode = MODES[o.mode];
-  const session = new DesignSession(o.renderer, { title: o.description, description: o.description, budgetUsd: o.budgetUsd });
-  const system = systemPrompt();
+  const session = new DesignSession(o.renderer, { title: o.description, description: o.description, budgetUsd: o.budgetUsd, theme: o.theme });
+  const system = [systemPrompt(), themePrompt(o.theme)];
   const tools = toolDefinitions();
   const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: userPrompt(o.description, o.mode, o.budgetUsd) }];
   const usage: Usage = { input: 0, output: 0, cacheWrite: 0, cacheRead: 0 };

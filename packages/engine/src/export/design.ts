@@ -17,6 +17,7 @@ export interface DesignFile {
   title: string;
   description: string;
   brief?: string;
+  theme?: string;
   createdAt: string;
   units: { stud_mm: 8; plate_mm: 3.2; axes: string };
   partsLibrary: { id: string; version: string };
@@ -41,6 +42,7 @@ export function toDesignFile(model: Model, opts: { id?: string; createdAt?: stri
     title: model.meta.title,
     description: model.meta.description,
     ...(model.meta.brief ? { brief: model.meta.brief } : {}),
+    ...(model.meta.theme ? { theme: model.meta.theme } : {}),
     createdAt: opts.createdAt ?? new Date().toISOString(),
     units: { stud_mm: 8, plate_mm: 3.2, axes: "x east and z south in studs, y up in plates; ground (top of baseplate) is y=0; pos is the min corner of the rotated footprint" },
     partsLibrary: { id: LIBRARY_ID, version: LIBRARY_VERSION },
@@ -60,5 +62,5 @@ export function toDesignFile(model: Model, opts: { id?: string; createdAt?: stri
 export function fromDesignFile(d: DesignFile): Model {
   if (d.format !== "imagidraft.design") throw new Error("Not an ImagiDraft design file");
   const list: Placement[] = d.parts.map((p) => ({ uid: p.uid, part: p.part, color: p.color, x: p.pos[0], y: p.pos[1], z: p.pos[2], rot: p.rot as Placement["rot"], ...(p.group ? { group: p.group } : {}) }));
-  return Model.fromPlacements(list, { title: d.title, description: d.description, brief: d.brief });
+  return Model.fromPlacements(list, { title: d.title, description: d.description, brief: d.brief, theme: d.theme });
 }

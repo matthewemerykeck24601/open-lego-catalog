@@ -113,4 +113,6 @@ export interface PartsLibrary {
   attribution: string;
   parts: PartDef[];
   colors: ColorDef[];
+  /** Themes for the picker at the start of a session. */
+  themes?: Array<{ id: string; label: string; description: string; colors: Array<{ id: number; name: string; rgb: string }> }>;
 }
