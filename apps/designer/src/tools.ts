@@ -342,8 +342,9 @@ export class DesignSession {
   }
 
   private layerText(a: { y: number; x0?: number; z0?: number; x1?: number; z1?: number }): string {
-    const b = this.model.bounds();
-    if (!b) return "Model is empty.";
+    const parts = this.model.list().filter((p) => getPart(p.part).category !== "baseplate");
+    if (!parts.length) return "Model is empty.";
+    const b = Model.fromPlacements(parts).bounds()!;
     const x0 = a.x0 ?? Math.floor(b.min[0]);
     const x1 = a.x1 ?? Math.ceil(b.max[0]) - 1;
     const z0 = a.z0 ?? Math.floor(b.min[2]);

@@ -1,7 +1,7 @@
 /**
  * ImagiDraft design file (format "imagidraft.design", version 1).
  * This is what web and native iOS clients load: they render `parts` with the
- * parts library and step through `steps`. Schema: docs/design-format.schema.json.
+ * parts library and step through `steps`. Schema: packages/engine/schema/design-v1.schema.json.
  */
 import { COLOR_BY_ID, LIBRARY_ID, LIBRARY_VERSION, getPart } from "@imagidraft/parts";
 import { runChecks } from "../checks.ts";
