@@ -44,6 +44,8 @@ export type RenderShape =
   | { kind: "cylinder" } // round brick/plate/tile filling the footprint
   | { kind: "cone"; topRadius: number } // radius at top as a fraction of the footprint radius
   | { kind: "dome" }
+  | { kind: "arch"; openH: number } // arch: legs at the ends, curved opening openH plates tall
+  | { kind: "frame"; door?: boolean } // window/door frame: posts, lintel and sill around an opening
   | { kind: "glass" } // thin transparent pane, centred in the footprint depth
   | { kind: "door" } // thin slab, centred in the footprint depth
   | { kind: "plant"; style: "bush" | "pine" | "flower" | "leaves" }

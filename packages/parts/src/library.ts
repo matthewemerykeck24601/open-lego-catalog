@@ -182,7 +182,7 @@ function arch(id: string, name: string, len: number, h: number, openH: number, n
     cells: grid(len, 1, h, (x, y) => x === 0 || x === len - 1 || y >= openH),
     studs: face(len, 1, h),
     sockets: face(len, 1, 0, (x) => x === 0 || x === len - 1),
-    render: { kind: "cells" },
+    render: { kind: "arch", openH },
     tags: ["arch", "wall", "opening"],
     note: note ?? `Spans an opening ${len - 2} studs wide and ${openH} plates tall. Legs stand on the two end studs.`,
   });
@@ -216,7 +216,7 @@ function frame(id: string, name: string, category: PartCategory, w: number, h: n
     sockets: face(w, 1, 0),
     slot,
     directional: true,
-    render: { kind: "cells" },
+    render: { kind: "frame", door: category === "door-frame" },
     tags,
     note,
   });

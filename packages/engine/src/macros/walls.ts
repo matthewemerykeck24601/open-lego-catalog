@@ -244,3 +244,32 @@ function lintel(model: Model, ctx: WallCtx, at: number, w: number, y: number, co
   placeAll(model, [{ part: parts.get(L)!, x, z, y, rot: ctx.line.axis === "x" ? 0 : 90, color, group: ctx.group }], res);
   refill(model, leftovers, color, ctx.group, res);
 }
+
+export interface OpeningAtSpec extends Omit<Opening, "at" | "sill"> {
+  /** Min corner of the opening in the wall. */
+  x: number;
+  y: number;
+  z: number;
+  /** Direction the wall runs. */
+  axis: "x" | "z";
+  /** Side the window/door faces (outside). */
+  facing?: Facing;
+  /** Color for refilled bricks; default: color of the bricks it replaces. */
+  wallColor?: string | number;
+  group?: string;
+}
+
+/** Cut a window, door, gap or arch into an existing wall at an exact position. */
+export function addOpeningAt(model: Model, s: OpeningAtSpec): MacroResult {
+  const res = emptyResult();
+  const line: Line = s.axis === "x" ? { axis: "x", fixed: s.z, start: s.x, end: s.x + 16 } : { axis: "z", fixed: s.x, start: s.z, end: s.z + 16 };
+  let wallColor = s.wallColor;
+  if (wallColor === undefined) {
+    const probe = s.axis === "x" ? model.inBox([s.x, s.y, s.z], [s.x + 4, s.y + 9, s.z + 1]) : model.inBox([s.x, s.y, s.z], [s.x + 1, s.y + 9, s.z + 4]);
+    const hit = probe.map((u) => model.placements.get(u)!).find((p) => REMOVABLE.has(getPart(p.part).category));
+    wallColor = hit?.color ?? "Light Bluish Gray";
+  }
+  const facing: Facing = s.facing ?? (s.axis === "x" ? "south" : "east");
+  cutOpening(model, { line, y0: s.y, facing, wallColor, group: s.group ?? "opening" }, { ...s, at: 0, sill: 0 }, res);
+  return res;
+}
