@@ -1,0 +1,431 @@
+{
+ "note": "Design-AI eval set v1. features: part families a child would expect to see (see src/eval/score.ts for the mapping). pieces: acceptable piece-count range. budgetUsd: family budget given to the designer. theme: the theme a family would pick in the start-of-session dropdown.",
+ "cases": [
+  {
+   "id": "cottage-garden",
+   "prompt": "cottage with a garden",
+   "features": [
+    "window",
+    "door",
+    "roof",
+    "plant",
+    "fence"
+   ],
+   "pieces": [
+    120,
+    450
+   ],
+   "budgetUsd": 45,
+   "theme": "homes"
+  },
+  {
+   "id": "fire-station",
+   "prompt": "red fire station with two garage doors",
+   "features": [
+    "window",
+    "door",
+    "garage"
+   ],
+   "pieces": [
+    150,
+    550
+   ],
+   "budgetUsd": 55,
+   "theme": "city"
+  },
+  {
+   "id": "medieval-tower",
+   "prompt": "medieval tower with arched windows",
+   "features": [
+    "arch"
+   ],
+   "pieces": [
+    100,
+    450
+   ],
+   "budgetUsd": 40,
+   "theme": "knights"
+  },
+  {
+   "id": "space-shuttle",
+   "prompt": "small space shuttle",
+   "features": [
+    "roof",
+    "wing",
+    "glass"
+   ],
+   "pieces": [
+    25,
+    200
+   ],
+   "budgetUsd": 20,
+   "theme": "space"
+  },
+  {
+   "id": "lighthouse",
+   "prompt": "lighthouse on a rocky island",
+   "features": [
+    "round",
+    "window"
+   ],
+   "pieces": [
+    80,
+    400
+   ],
+   "budgetUsd": 40,
+   "theme": "city"
+  },
+  {
+   "id": "pet-shop",
+   "prompt": "pet shop with a big front window",
+   "features": [
+    "window",
+    "door"
+   ],
+   "pieces": [
+    100,
+    400
+   ],
+   "budgetUsd": 40,
+   "theme": "city"
+  },
+  {
+   "id": "log-cabin",
+   "prompt": "log cabin in the woods",
+   "features": [
+    "door",
+    "roof",
+    "plant"
+   ],
+   "pieces": [
+    120,
+    450
+   ],
+   "budgetUsd": 45,
+   "theme": "homes"
+  },
+  {
+   "id": "race-car",
+   "prompt": "race car",
+   "features": [
+    "wing",
+    "round"
+   ],
+   "pieces": [
+    20,
+    150
+   ],
+   "budgetUsd": 15,
+   "theme": "racing"
+  },
+  {
+   "id": "castle-gate",
+   "prompt": "castle gate with two towers",
+   "features": [
+    "arch",
+    "tower"
+   ],
+   "pieces": [
+    150,
+    600
+   ],
+   "budgetUsd": 60,
+   "theme": "knights"
+  },
+  {
+   "id": "barn",
+   "prompt": "farm barn with a hay loft",
+   "features": [
+    "door",
+    "roof"
+   ],
+   "pieces": [
+    120,
+    450
+   ],
+   "budgetUsd": 45,
+   "theme": "homes"
+  },
+  {
+   "id": "beach-hut",
+   "prompt": "beach hut with a striped awning",
+   "features": [
+    "door",
+    "roof"
+   ],
+   "pieces": [
+    60,
+    250
+   ],
+   "budgetUsd": 25,
+   "theme": "homes"
+  },
+  {
+   "id": "police-station",
+   "prompt": "police station",
+   "features": [
+    "window",
+    "door"
+   ],
+   "pieces": [
+    150,
+    500
+   ],
+   "budgetUsd": 50,
+   "theme": "city"
+  },
+  {
+   "id": "windmill",
+   "prompt": "windmill",
+   "features": [
+    "roof",
+    "door"
+   ],
+   "pieces": [
+    80,
+    400
+   ],
+   "budgetUsd": 40,
+   "theme": "homes"
+  },
+  {
+   "id": "train-engine",
+   "prompt": "small steam train engine",
+   "features": [
+    "round"
+   ],
+   "pieces": [
+    40,
+    220
+   ],
+   "budgetUsd": 25,
+   "theme": "trains"
+  },
+  {
+   "id": "townhouse",
+   "prompt": "two-story townhouse with a balcony",
+   "features": [
+    "window",
+    "door",
+    "fence"
+   ],
+   "pieces": [
+    150,
+    550
+   ],
+   "budgetUsd": 55,
+   "theme": "homes"
+  },
+  {
+   "id": "bakery",
+   "prompt": "bakery with a striped roof",
+   "features": [
+    "window",
+    "door",
+    "roof"
+   ],
+   "pieces": [
+    120,
+    450
+   ],
+   "budgetUsd": 45,
+   "theme": "homes"
+  },
+  {
+   "id": "treehouse",
+   "prompt": "treehouse",
+   "features": [
+    "plant",
+    "fence"
+   ],
+   "pieces": [
+    80,
+    400
+   ],
+   "budgetUsd": 40,
+   "theme": "homes"
+  },
+  {
+   "id": "pirate-ship",
+   "prompt": "small pirate ship",
+   "features": [
+    "roof"
+   ],
+   "pieces": [
+    60,
+    350
+   ],
+   "budgetUsd": 35,
+   "theme": "pirates"
+  },
+  {
+   "id": "gazebo",
+   "prompt": "garden gazebo with a pointed roof",
+   "features": [
+    "roof",
+    "fence"
+   ],
+   "pieces": [
+    60,
+    300
+   ],
+   "budgetUsd": 30,
+   "theme": "homes"
+  },
+  {
+   "id": "schoolhouse",
+   "prompt": "school house with a bell tower",
+   "features": [
+    "window",
+    "door",
+    "roof"
+   ],
+   "pieces": [
+    150,
+    550
+   ],
+   "budgetUsd": 55,
+   "theme": "homes"
+  },
+  {
+   "id": "dragon",
+   "prompt": "small green dragon",
+   "features": [
+    "roof",
+    "wing"
+   ],
+   "pieces": [
+    40,
+    250
+   ],
+   "budgetUsd": 25,
+   "theme": "ninjas"
+  },
+  {
+   "id": "robot",
+   "prompt": "friendly robot",
+   "features": [
+    "round"
+   ],
+   "pieces": [
+    30,
+    200
+   ],
+   "budgetUsd": 20,
+   "theme": "space"
+  },
+  {
+   "id": "dog-house",
+   "prompt": "dog house",
+   "features": [
+    "roof",
+    "opening"
+   ],
+   "pieces": [
+    20,
+    120
+   ],
+   "budgetUsd": 12,
+   "theme": "homes"
+  },
+  {
+   "id": "ice-cream-stand",
+   "prompt": "ice cream stand",
+   "features": [
+    "round",
+    "tile"
+   ],
+   "pieces": [
+    40,
+    250
+   ],
+   "budgetUsd": 25,
+   "theme": "city"
+  },
+  {
+   "id": "modern-house",
+   "prompt": "modern house with a flat roof and big windows",
+   "features": [
+    "window",
+    "door",
+    "tile"
+   ],
+   "pieces": [
+    150,
+    550
+   ],
+   "budgetUsd": 55,
+   "theme": "city"
+  },
+  {
+   "id": "control-tower",
+   "prompt": "airport control tower",
+   "features": [
+    "window",
+    "round"
+   ],
+   "pieces": [
+    80,
+    400
+   ],
+   "budgetUsd": 40,
+   "theme": "city"
+  },
+  {
+   "id": "rocket",
+   "prompt": "rocket on a launch pad",
+   "features": [
+    "cone",
+    "round"
+   ],
+   "pieces": [
+    50,
+    300
+   ],
+   "budgetUsd": 30,
+   "theme": "space"
+  },
+  {
+   "id": "market-stall",
+   "prompt": "market stall with fruit",
+   "features": [
+    "tile",
+    "round"
+   ],
+   "pieces": [
+    40,
+    250
+   ],
+   "budgetUsd": 25,
+   "theme": "city"
+  },
+  {
+   "id": "church",
+   "prompt": "village church with a steeple",
+   "features": [
+    "window",
+    "door",
+    "roof"
+   ],
+   "pieces": [
+    150,
+    550
+   ],
+   "budgetUsd": 55,
+   "theme": "homes"
+  },
+  {
+   "id": "stone-bridge",
+   "prompt": "stone bridge over a river",
+   "features": [
+    "arch"
+   ],
+   "pieces": [
+    60,
+    350
+   ],
+   "budgetUsd": 35,
+   "theme": "knights"
+  }
+ ]
+}

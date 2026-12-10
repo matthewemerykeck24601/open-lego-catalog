@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "noUncheckedIndexedAccess": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@imagidraft/engine": ["packages/engine/src/index.ts"],
+      "@imagidraft/parts": ["packages/parts/src/index.ts"],
+      "@imagidraft/render": ["packages/render/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/src", "packages/*/scripts", "packages/*/test", "apps/*/src"]
+}

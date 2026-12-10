@@ -1,0 +1,14 @@
+{
+  "name": "@imagidraft/designer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "imagidraft-design": "src/cli.ts" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "@imagidraft/engine": "0.1.0",
+    "@imagidraft/parts": "0.1.0",
+    "@imagidraft/render": "0.1.0",
+    "zod": "^4.1.0"
+  }
+}

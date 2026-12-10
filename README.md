@@ -8,6 +8,18 @@ Built from the freely available [Rebrickable](https://rebrickable.com) CSV downl
 
 LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize, or endorse this site. ImagiDraft is an independent, unofficial project.
 
+## Design AI (proof of concept)
+
+The `claude/design-ai-poc` branch adds a TypeScript workspace for the next ImagiDraft: Claude designs a set through tools, and a deterministic engine turns those calls into real, connected parts and checks them. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+```bash
+npm install
+npm test                      # engine and tool tests, no API calls
+npm run demo                  # scripted designs through the real loop, writes runs/demo/*
+npm run design -- "red fire station with two garage doors" --mode full --budget 55   # needs IMAGIDRAFT_ANTHROPIC_API_KEY (or ANTHROPIC_API_KEY locally)
+npm run eval -- --limit 3 --max-usd 5                                                  # needs IMAGIDRAFT_ANTHROPIC_API_KEY (or ANTHROPIC_API_KEY locally)
+```
+
 ## Attribution
 
 All catalog data is provided by [Rebrickable](https://rebrickable.com) and is used under their terms, with attribution:

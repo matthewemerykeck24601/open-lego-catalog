@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://imagidraft.app/schema/design-v1.json",
+  "title": "ImagiDraft design file v1",
+  "description": "A designed brick set for web and native clients. Clients render `parts` with the parts library (packages/parts/data/parts-v1.json) and step through `steps`.",
+  "type": "object",
+  "required": ["format", "version", "id", "title", "units", "partsLibrary", "colors", "parts", "steps", "bom", "stats"],
+  "properties": {
+    "format": { "const": "imagidraft.design" },
+    "version": { "const": 1 },
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "brief": { "type": "string", "description": "The designer's brief (plain text)." },
+    "theme": { "type": "string", "description": "Theme the family picked at the start (id from the parts library's themes list, e.g. city, knights, space)." },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "units": {
+      "type": "object",
+      "description": "x east and z south in studs (8 mm), y up in plates (3.2 mm). Ground (top of the baseplate) is y = 0. A part's pos is the min corner of its footprint after rotation.",
+      "properties": { "stud_mm": { "const": 8 }, "plate_mm": { "const": 3.2 }, "axes": { "type": "string" } }
+    },
+    "partsLibrary": {
+      "type": "object",
+      "required": ["id", "version"],
+      "properties": { "id": { "type": "string" }, "version": { "type": "string" } }
+    },
+    "colors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "rgb", "ldraw", "bricklink"],
+        "properties": {
+          "id": { "type": "integer", "description": "Rebrickable color id" },
+          "name": { "type": "string" },
+          "rgb": { "type": "string", "pattern": "^[0-9A-Fa-f]{6}$" },
+          "ldraw": { "type": "integer" },
+          "bricklink": { "type": "integer" },
+          "transparent": { "type": "boolean" }
+        }
+      }
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["uid", "part", "color", "pos", "rot"],
+        "properties": {
+          "uid": { "type": "string" },
+          "part": { "type": "string", "description": "Rebrickable part number, key into the parts library" },
+          "color": { "type": "integer" },
+          "pos": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3, "description": "[x, y, z]; x and z may be half studs" },
+          "rot": { "enum": [0, 90, 180, 270], "description": "Degrees about +y. 0: front faces +z (south), 90: -x, 180: -z, 270: +x" },
+          "group": { "type": "string", "description": "Macro or sub-assembly label, e.g. room:south, roof:gable" }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "description": "Build order. Every part in a step attaches to the base or to a part from an earlier step. Baseplates are not listed (step 0).",
+      "items": {
+        "type": "object",
+        "required": ["n", "parts", "camera"],
+        "properties": {
+          "n": { "type": "integer" },
+          "parts": { "type": "array", "items": { "type": "string" } },
+          "camera": {
+            "type": "object",
+            "properties": {
+              "azimuth": { "type": "number", "description": "Degrees around +y; 0 looks from +z (front), 90 from +x" },
+              "elevation": { "type": "number" }
+            }
+          },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "bom": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["part", "color", "qty"],
+        "properties": {
+          "part": { "type": "string" },
+          "bricklinkId": { "type": "string" },
+          "name": { "type": "string" },
+          "color": { "type": "integer" },
+          "qty": { "type": "integer" },
+          "unitPriceUsd": { "type": "number" },
+          "priceSource": { "type": "string" }
+        }
+      }
+    },
+    "bounds": {
+      "type": ["object", "null"],
+      "properties": { "min": { "type": "array", "items": { "type": "number" } }, "max": { "type": "array", "items": { "type": "number" } } }
+    },
+    "stats": {
+      "type": "object",
+      "properties": { "pieces": { "type": "integer" }, "lots": { "type": "integer" }, "totalUsd": { "type": "number" }, "priceSource": { "type": "string" } }
+    },
+    "checks": {
+      "type": "object",
+      "properties": { "ok": { "type": "boolean" }, "errors": { "type": "integer" }, "warnings": { "type": "integer" } }
+    }
+  }
+}
