@@ -211,6 +211,8 @@ Each run writes `metrics.json` (turns, tool calls, renders, input / cache read /
 
 A full design costs about $0.30 and takes about 1.5 minutes; grading adds about $0.01. Prompt caching does most of the work: about 90% of input tokens are cache reads. Renders: `docs/img/eval1-*.png`. Weakest area so far: vehicles (the grader wanted engines, cockpit windows and a delta wing).
 
+Second run, same three cases with themes (City, Knights, Space), `find_parts` and side studs in renders (`docs/img/eval2-*.png`): look grades 4/4/4 (first run 4/5/3), scores 0.84/0.86/0.90, $0.35-0.44 and 100-135 s per design. The theme guidance shows (white roller doors and a hose tower; banners and a flag; red engine nozzles), but Claude called `find_parts` at most once per design: with the whole palette already in the prompt, search adds little. One sample per case is also too few to separate real changes from grading noise.
+
 ## Open decisions
 
 1. **BrickLink API terms for brokered ordering.** The BrickLink API is for sellers managing their own store; a third party building carts or orders for buyers may need their approval. The safe first version is a prefilled wanted list the family uploads, or an XML download. Brick Owl has a buyer-side wishlist API; LEGO Pick a Brick has no public API.
