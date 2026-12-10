@@ -2,7 +2,7 @@
 /**
  * Run the design loop for one description.
  *   npx tsx apps/designer/src/cli.ts "red fire station with two garage doors" --mode full --budget 50
- * Needs ANTHROPIC_API_KEY (or another credential the SDK can find).
+ * Needs IMAGIDRAFT_ANTHROPIC_API_KEY (cloud sessions) or ANTHROPIC_API_KEY (local).
  */
 import path from "node:path";
 import { parseArgs } from "node:util";

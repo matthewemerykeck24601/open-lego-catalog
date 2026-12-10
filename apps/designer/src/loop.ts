@@ -5,6 +5,7 @@
  * and hard limits on turns.
  */
 import Anthropic from "@anthropic-ai/sdk";
+import { makeClient } from "./client.ts";
 import { DesignSession, toolDefinitions, type ToolOutcome } from "./tools.ts";
 import { systemPrompt, userPrompt, type DesignMode } from "./prompt.ts";
 import type { HeadlessRenderer } from "@imagidraft/render";
@@ -62,7 +63,7 @@ export interface ModelCaller {
 }
 
 export class ApiCaller implements ModelCaller {
-  private client = new Anthropic();
+  private client = makeClient();
   constructor(private onText?: (t: string) => void) {}
 
   async next(req: Parameters<ModelCaller["next"]>[0]): Promise<Anthropic.Beta.BetaMessage> {

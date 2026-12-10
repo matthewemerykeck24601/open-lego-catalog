@@ -83,6 +83,7 @@ The loop (`apps/designer/src/loop.ts`) is a manual streaming loop on our server 
 - Prompt caching: the system prompt (rules + full palette, ~9k tokens with the tool schemas) is byte-stable and marked for caching; top-level automatic caching covers the growing conversation.
 - Tool inputs stream eagerly and every input is validated with zod before it runs.
 - Server-side refusal fallback is enabled (`fallbacks: "default"`).
+- API key: the designer reads `IMAGIDRAFT_ANTHROPIC_API_KEY` and passes it to the client as `apiKey`; it falls back to `ANTHROPIC_API_KEY` on local machines. Cloud sessions reserve `ANTHROPIC_API_KEY` for Claude Code itself. The key is never logged or committed.
 - `ScriptedCaller` replays fixed tool calls through the same loop: used by tests and `npm run demo` (no API key, no cost). The demo renders in `docs/img/demo-*.png` come from hand-written tool calls, not from Claude; they show what the macros and checks produce.
 
 ## Layer 3: the engine

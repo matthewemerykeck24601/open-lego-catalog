@@ -7,7 +7,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { parseArgs } from "node:util";
-import Anthropic from "@anthropic-ai/sdk";
+import { hasApiKey, makeClient } from "../client.ts";
 import { HeadlessRenderer } from "@imagidraft/render";
 import { fromDesignFile, runChecks } from "@imagidraft/engine";
 import { ApiCaller, costUsd, runDesign } from "../loop.ts";
@@ -32,7 +32,11 @@ const maxUsd = Number(values["max-usd"]);
 const out = values.out ?? path.join("runs", `eval-${new Date().toISOString().replace(/[:.]/g, "-")}-${mode}`);
 fs.mkdirSync(out, { recursive: true });
 
-const client = new Anthropic();
+if (!hasApiKey()) {
+  console.error("Set IMAGIDRAFT_ANTHROPIC_API_KEY (cloud) or ANTHROPIC_API_KEY (local).");
+  process.exit(2);
+}
+const client = makeClient();
 const renderer = new HeadlessRenderer();
 const rows: any[] = [];
 let spent = 0;
